@@ -1,0 +1,3335 @@
+[
+  {
+    "folio": "T-0121",
+    "titulo": "Levantamiento de procesos de ventas",
+    "descripcion": "Entrevistas con el área de ventas para documentar cómo cotizan y facturan",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "levantamiento"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-09": 1
+    },
+    "fecha_creacion": "2026-08-03",
+    "fecha_limite": "2026-08-18",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 38.0,
+    "fecha_cierre": "2026-08-18"
+  },
+  {
+    "folio": "T-0122",
+    "titulo": "Levantamiento de procesos de almacén",
+    "descripcion": "Documentar entradas, salidas y traspasos entre sucursales",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "levantamiento"
+    ],
+    "asignados": [
+      "EMP-007",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-02": 3
+    },
+    "fecha_creacion": "2026-08-06",
+    "fecha_limite": "2026-08-19",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 22.0,
+    "fecha_cierre": "2026-08-19"
+  },
+  {
+    "folio": "T-0123",
+    "titulo": "Configurar plan de cuentas",
+    "descripcion": "Cargar el catálogo de cuentas contables del cliente en Odoo",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En revisión",
+    "prioridad": 1,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 2
+    },
+    "fecha_creacion": "2026-08-09",
+    "fecha_limite": "2026-09-05",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 10.0
+  },
+  {
+    "folio": "T-0124",
+    "titulo": "Configurar impuestos",
+    "descripcion": "Configurar IVA, retenciones e IEPS según el régimen del cliente",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-08-12",
+    "fecha_limite": "2026-09-03",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Documentar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0125",
+    "titulo": "Configurar diarios contables",
+    "descripcion": "Diarios de ventas, compras, bancos y caja",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 2
+    },
+    "fecha_creacion": "2026-08-15",
+    "fecha_limite": "2026-09-18",
+    "horas_estimadas": 8.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 8.0,
+    "fecha_cierre": "2026-09-18"
+  },
+  {
+    "folio": "T-0126",
+    "titulo": "Configurar almacenes y ubicaciones",
+    "descripcion": "Dar de alta las sucursales como almacenes con sus ubicaciones",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "inventario"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-02": 1
+    },
+    "fecha_creacion": "2026-08-18",
+    "fecha_limite": "2026-09-07",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 36.0,
+    "fecha_cierre": "2026-09-07"
+  },
+  {
+    "folio": "T-0127",
+    "titulo": "Migrar catálogo de productos",
+    "descripcion": "Importar productos, unidades de medida y códigos de barras",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "migración",
+      "inventario"
+    ],
+    "asignados": [
+      "EMP-007"
+    ],
+    "habilidades": {
+      "HAB-02": 3,
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-08-22",
+    "fecha_limite": "2026-09-16",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 7.0,
+    "fecha_cierre": "2026-09-16"
+  },
+  {
+    "folio": "T-0128",
+    "titulo": "Migrar clientes y proveedores",
+    "descripcion": "Importar el padrón de clientes y proveedores con su RFC",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "migración"
+    ],
+    "asignados": [
+      "EMP-017"
+    ],
+    "habilidades": {
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-08-25",
+    "fecha_limite": "2026-09-22",
+    "horas_estimadas": 8.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 9.0,
+    "fecha_cierre": "2026-09-22"
+  },
+  {
+    "folio": "T-0129",
+    "titulo": "Migrar saldos iniciales",
+    "descripcion": "Cargar los saldos contables al cierre del mes anterior",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "migración",
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-017",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-01": 2,
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-08-28",
+    "fecha_limite": "2026-09-09",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 27.0,
+    "fecha_cierre": "2026-09-09"
+  },
+  {
+    "folio": "T-0130",
+    "titulo": "Configurar listas de precios",
+    "descripcion": "Precios de mayoreo, menudeo y por sucursal",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "ventas"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-02": 1
+    },
+    "fecha_creacion": "2026-08-31",
+    "fecha_limite": "2026-10-03",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 23.0,
+    "fecha_cierre": "2026-10-02"
+  },
+  {
+    "folio": "T-0131",
+    "titulo": "Configurar facturación electrónica",
+    "descripcion": "Cargar el certificado de sello digital y configurar el timbrado de facturas CFDI 4.0",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-006"
+    ],
+    "habilidades": {
+      "HAB-01": 1,
+      "HAB-03": 3
+    },
+    "fecha_creacion": "2026-09-03",
+    "fecha_limite": "2026-10-09",
+    "horas_estimadas": 6.0,
+    "dependencias": [
+      "T-0125"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 6.0,
+    "fecha_cierre": "2026-10-09"
+  },
+  {
+    "folio": "T-0132",
+    "titulo": "Pruebas de timbrado de facturas",
+    "descripcion": "Timbrar facturas de prueba con el proveedor de certificación y revisar el XML",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "facturación",
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-007"
+    ],
+    "habilidades": {
+      "HAB-03": 3,
+      "HAB-07": 3
+    },
+    "fecha_creacion": "2026-09-07",
+    "fecha_limite": "2026-10-04",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 13.0,
+    "fecha_cierre": "2026-10-02"
+  },
+  {
+    "folio": "T-0133",
+    "titulo": "Complemento de pago",
+    "descripcion": "Configurar el complemento de recepción de pagos para facturas a crédito",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-007",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-03": 2
+    },
+    "fecha_creacion": "2026-09-10",
+    "fecha_limite": "2026-09-23",
+    "horas_estimadas": 12.0,
+    "dependencias": [
+      "T-0132"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 14.0,
+    "fecha_cierre": "2026-09-23"
+  },
+  {
+    "folio": "T-0134",
+    "titulo": "Notas de crédito",
+    "descripcion": "Configurar la emisión de notas de crédito relacionadas a una factura",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-03": 2
+    },
+    "fecha_creacion": "2026-09-13",
+    "fecha_limite": "2026-09-29",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 6.0,
+    "fecha_cierre": "2026-09-29"
+  },
+  {
+    "folio": "T-0135",
+    "titulo": "Cancelación de facturas",
+    "descripcion": "Probar la cancelación de facturas con motivo y folio de sustitución",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "facturación",
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-006",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-03": 2
+    },
+    "fecha_creacion": "2026-09-16",
+    "fecha_limite": "2026-09-30",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 19.0,
+    "fecha_cierre": "2026-09-30"
+  },
+  {
+    "folio": "T-0136",
+    "titulo": "Reporte de ventas por sucursal",
+    "descripcion": "Reporte de ventas diarias por sucursal y vendedor",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En progreso",
+    "prioridad": 2,
+    "etiquetas": [
+      "reportes"
+    ],
+    "asignados": [
+      "EMP-006"
+    ],
+    "habilidades": {
+      "HAB-04": 3
+    },
+    "fecha_creacion": "2026-09-19",
+    "fecha_limite": "2026-11-25",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 19.0
+  },
+  {
+    "folio": "T-0137",
+    "titulo": "Integración con terminal bancaria",
+    "descripcion": "Conectar los cobros con tarjeta al punto de venta",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-011"
+    ],
+    "habilidades": {
+      "HAB-04": 3,
+      "HAB-06": 3
+    },
+    "fecha_creacion": "2026-09-23",
+    "fecha_limite": "2026-10-05",
+    "horas_estimadas": 16.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 16.0,
+    "fecha_cierre": "2026-10-05"
+  },
+  {
+    "folio": "T-0138",
+    "titulo": "Configurar punto de venta",
+    "descripcion": "Cajas, métodos de pago y tickets del punto de venta",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "ventas"
+    ],
+    "asignados": [
+      "EMP-007",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-02": 2
+    },
+    "fecha_creacion": "2026-09-26",
+    "fecha_limite": "2026-10-30",
+    "horas_estimadas": 10.0,
+    "dependencias": [
+      "T-0131"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 12.0,
+    "fecha_cierre": "2026-10-30"
+  },
+  {
+    "folio": "T-0139",
+    "titulo": "Conciliación bancaria",
+    "descripcion": "Importar estados de cuenta y conciliar contra los pagos",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En revisión",
+    "prioridad": 2,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-09-29",
+    "fecha_limite": "2026-11-13",
+    "horas_estimadas": 8.0,
+    "dependencias": [
+      "T-0131"
+    ],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 7.0
+  },
+  {
+    "folio": "T-0140",
+    "titulo": "Pruebas integrales",
+    "descripcion": "Probar el flujo completo de compra, venta, inventario y factura",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-015"
+    ],
+    "habilidades": {
+      "HAB-07": 3
+    },
+    "fecha_creacion": "2026-10-02",
+    "fecha_limite": "2026-10-19",
+    "horas_estimadas": 24.0,
+    "dependencias": [
+      "T-0139"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 32.0,
+    "fecha_cierre": "2026-10-19"
+  },
+  {
+    "folio": "T-0141",
+    "titulo": "Capacitación usuarios de ventas",
+    "descripcion": "Sesiones de capacitación para vendedores y cajeros",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "capacitación"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-10": 3
+    },
+    "fecha_creacion": "2026-10-05",
+    "fecha_limite": "2026-10-15",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0140"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 36.0,
+    "fecha_cierre": "2026-10-15"
+  },
+  {
+    "folio": "T-0142",
+    "titulo": "Pruebas de timbrado de facturas a crédito",
+    "descripcion": "Timbrar facturas a crédito con complemento de pago y revisar el XML que regresa el proveedor de certificación",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En progreso",
+    "prioridad": 3,
+    "etiquetas": [
+      "facturación",
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-01": 3,
+      "HAB-03": 2
+    },
+    "fecha_creacion": "2026-10-26",
+    "fecha_limite": "2026-12-04",
+    "horas_estimadas": 24.0,
+    "dependencias": [
+      "T-0138",
+      "T-0139"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 18.0
+  },
+  {
+    "folio": "T-0143",
+    "titulo": "Servidor de producción",
+    "descripcion": "Preparar el servidor de producción y los respaldos",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-017"
+    ],
+    "habilidades": {
+      "HAB-08": 2
+    },
+    "fecha_creacion": "2026-10-12",
+    "fecha_limite": "2026-11-13",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 23.0,
+    "fecha_cierre": "2026-11-13"
+  },
+  {
+    "folio": "T-0144",
+    "titulo": "Arranque en producción",
+    "descripcion": "Puesta en marcha con acompañamiento en sitio",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En progreso",
+    "prioridad": 3,
+    "etiquetas": [
+      "arranque"
+    ],
+    "asignados": [
+      "EMP-007"
+    ],
+    "habilidades": {
+      "HAB-09": 2
+    },
+    "fecha_creacion": "2026-10-15",
+    "fecha_limite": "2026-12-09",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 10.0
+  },
+  {
+    "folio": "T-0145",
+    "titulo": "Levantamiento de procesos de ventas (segunda fase)",
+    "descripcion": "Entrevistas con el área de ventas para documentar cómo cotizan y facturan",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "levantamiento"
+    ],
+    "asignados": [
+      "EMP-006",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-09": 3
+    },
+    "fecha_creacion": "2026-10-18",
+    "fecha_limite": "2026-12-11",
+    "horas_estimadas": 24.0,
+    "dependencias": [
+      "T-0142"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0146",
+    "titulo": "Levantamiento de procesos de almacén (segunda fase)",
+    "descripcion": "Documentar entradas, salidas y traspasos entre sucursales",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En revisión",
+    "prioridad": 2,
+    "etiquetas": [
+      "levantamiento"
+    ],
+    "asignados": [
+      "EMP-003",
+      "EMP-007"
+    ],
+    "habilidades": {
+      "HAB-02": 1
+    },
+    "fecha_creacion": "2026-10-21",
+    "fecha_limite": "2026-11-13",
+    "horas_estimadas": 16.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 16.0
+  },
+  {
+    "folio": "T-0147",
+    "titulo": "Configurar plan de cuentas (segunda fase)",
+    "descripcion": "Cargar el catálogo de cuentas contables del cliente en Odoo",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-015"
+    ],
+    "habilidades": {
+      "HAB-01": 3
+    },
+    "fecha_creacion": "2026-10-25",
+    "fecha_limite": "2026-12-15",
+    "horas_estimadas": 8.0,
+    "dependencias": [
+      "T-0142"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0148",
+    "titulo": "Configurar impuestos (segunda fase)",
+    "descripcion": "Configurar IVA, retenciones e IEPS según el régimen del cliente",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En revisión",
+    "prioridad": 3,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-007"
+    ],
+    "habilidades": {
+      "HAB-01": 3
+    },
+    "fecha_creacion": "2026-10-28",
+    "fecha_limite": "2026-11-13",
+    "horas_estimadas": 8.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 7.0
+  },
+  {
+    "folio": "T-0149",
+    "titulo": "Configurar diarios contables (segunda fase)",
+    "descripcion": "Diarios de ventas, compras, bancos y caja",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "En progreso",
+    "prioridad": 1,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-10-31",
+    "fecha_limite": "2026-12-16",
+    "horas_estimadas": 16.0,
+    "dependencias": [
+      "T-0148"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 8.0
+  },
+  {
+    "folio": "T-0150",
+    "titulo": "Configurar almacenes y ubicaciones (segunda fase)",
+    "descripcion": "Dar de alta las sucursales como almacenes con sus ubicaciones",
+    "proyecto": "PRJ-2026-001",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "inventario"
+    ],
+    "asignados": [
+      "EMP-007"
+    ],
+    "habilidades": {
+      "HAB-02": 2
+    },
+    "fecha_creacion": "2026-11-03",
+    "fecha_limite": "2026-12-18",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0145"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0151",
+    "titulo": "Diseño de pantallas del portal",
+    "descripcion": "Pantallas de inicio, pedidos, facturas y estado de cuenta",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "diseño"
+    ],
+    "asignados": [
+      "EMP-012",
+      "EMP-006"
+    ],
+    "habilidades": {
+      "HAB-06": 1
+    },
+    "fecha_creacion": "2026-10-05",
+    "fecha_limite": "2026-10-27",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 30.0,
+    "fecha_cierre": "2026-10-27"
+  },
+  {
+    "folio": "T-0152",
+    "titulo": "Inicio de sesión de clientes",
+    "descripcion": "Acceso de clientes con su correo y contraseña",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-012"
+    ],
+    "habilidades": {
+      "HAB-06": 3,
+      "HAB-04": 3
+    },
+    "fecha_creacion": "2026-10-10",
+    "fecha_limite": "2026-11-11",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 18.0,
+    "fecha_cierre": "2026-11-11"
+  },
+  {
+    "folio": "T-0153",
+    "titulo": "Consulta de pedidos",
+    "descripcion": "El cliente ve sus pedidos y en qué etapa van",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-005"
+    ],
+    "habilidades": {
+      "HAB-06": 2
+    },
+    "fecha_creacion": "2026-10-15",
+    "fecha_limite": "2026-11-08",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0152"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 32.0,
+    "fecha_cierre": "2026-11-06"
+  },
+  {
+    "folio": "T-0154",
+    "titulo": "Descarga de facturas",
+    "descripcion": "Descargar el PDF y el XML de cada factura timbrada",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 1,
+    "etiquetas": [
+      "desarrollo",
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-005"
+    ],
+    "habilidades": {
+      "HAB-06": 1,
+      "HAB-03": 1
+    },
+    "fecha_creacion": "2026-10-20",
+    "fecha_limite": "2026-12-14",
+    "horas_estimadas": 16.0,
+    "dependencias": [
+      "T-0145"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0155",
+    "titulo": "Estado de cuenta",
+    "descripcion": "Saldo pendiente y facturas vencidas del cliente",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-013"
+    ],
+    "habilidades": {
+      "HAB-04": 3
+    },
+    "fecha_creacion": "2026-10-25",
+    "fecha_limite": "2026-11-06",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 6.0,
+    "fecha_cierre": "2026-11-06"
+  },
+  {
+    "folio": "T-0156",
+    "titulo": "Conexión con el ERP",
+    "descripcion": "Leer pedidos y facturas desde Odoo por API",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "integración"
+    ],
+    "asignados": [
+      "EMP-012",
+      "EMP-006"
+    ],
+    "habilidades": {
+      "HAB-04": 2,
+      "HAB-05": 1
+    },
+    "fecha_creacion": "2026-10-30",
+    "fecha_limite": "2026-12-18",
+    "horas_estimadas": 8.0,
+    "dependencias": [
+      "T-0142"
+    ],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0157",
+    "titulo": "Pruebas del portal",
+    "descripcion": "Pruebas en celular y computadora",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "En progreso",
+    "prioridad": 2,
+    "etiquetas": [
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-016"
+    ],
+    "habilidades": {
+      "HAB-07": 1
+    },
+    "fecha_creacion": "2026-11-04",
+    "fecha_limite": "2026-11-22",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 17.0
+  },
+  {
+    "folio": "T-0158",
+    "titulo": "Publicación del portal",
+    "descripcion": "Dominio, certificado y servidor",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-016"
+    ],
+    "habilidades": {
+      "HAB-08": 3
+    },
+    "fecha_creacion": "2026-11-09",
+    "fecha_limite": "2026-12-09",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0159",
+    "titulo": "Diseño de pantallas del portal (segunda fase)",
+    "descripcion": "Pantallas de inicio, pedidos, facturas y estado de cuenta",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "En revisión",
+    "prioridad": 3,
+    "etiquetas": [
+      "diseño"
+    ],
+    "asignados": [
+      "EMP-012"
+    ],
+    "habilidades": {
+      "HAB-06": 2
+    },
+    "fecha_creacion": "2026-11-14",
+    "fecha_limite": "2026-11-26",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 6.0
+  },
+  {
+    "folio": "T-0160",
+    "titulo": "Inicio de sesión de clientes (segunda fase)",
+    "descripcion": "Acceso de clientes con su correo y contraseña",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-013"
+    ],
+    "habilidades": {
+      "HAB-06": 3,
+      "HAB-04": 3
+    },
+    "fecha_creacion": "2026-11-19",
+    "fecha_limite": "2026-12-17",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0161",
+    "titulo": "Consulta de pedidos (segunda fase)",
+    "descripcion": "El cliente ve sus pedidos y en qué etapa van",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "En revisión",
+    "prioridad": 2,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-005"
+    ],
+    "habilidades": {
+      "HAB-06": 1
+    },
+    "fecha_creacion": "2026-11-24",
+    "fecha_limite": "2026-12-04",
+    "horas_estimadas": 8.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 8.0
+  },
+  {
+    "folio": "T-0162",
+    "titulo": "Descarga de facturas (segunda fase)",
+    "descripcion": "Descargar el PDF y el XML de cada factura timbrada",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 1,
+    "etiquetas": [
+      "desarrollo",
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-012"
+    ],
+    "habilidades": {
+      "HAB-06": 1,
+      "HAB-03": 3
+    },
+    "fecha_creacion": "2026-11-25",
+    "fecha_limite": "2027-01-02",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0161"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0163",
+    "titulo": "Estado de cuenta (segunda fase)",
+    "descripcion": "Saldo pendiente y facturas vencidas del cliente",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-006",
+      "EMP-012"
+    ],
+    "habilidades": {
+      "HAB-04": 1
+    },
+    "fecha_creacion": "2026-11-22",
+    "fecha_limite": "2026-12-16",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0162"
+    ],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0164",
+    "titulo": "Conexión con el ERP (segunda fase)",
+    "descripcion": "Leer pedidos y facturas desde Odoo por API",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "integración"
+    ],
+    "asignados": [
+      "EMP-005"
+    ],
+    "habilidades": {
+      "HAB-04": 3,
+      "HAB-05": 1
+    },
+    "fecha_creacion": "2026-11-21",
+    "fecha_limite": "2027-01-08",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0165",
+    "titulo": "Pruebas del portal (segunda fase)",
+    "descripcion": "Pruebas en celular y computadora",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-016"
+    ],
+    "habilidades": {
+      "HAB-07": 2
+    },
+    "fecha_creacion": "2026-11-19",
+    "fecha_limite": "2027-01-19",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": false
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0166",
+    "titulo": "Publicación del portal (segunda fase)",
+    "descripcion": "Dominio, certificado y servidor",
+    "proyecto": "PRJ-2026-002",
+    "etapa": "Por hacer",
+    "prioridad": 1,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-016"
+    ],
+    "habilidades": {
+      "HAB-08": 2
+    },
+    "fecha_creacion": "2026-11-17",
+    "fecha_limite": "2027-01-05",
+    "horas_estimadas": 12.0,
+    "dependencias": [
+      "T-0165"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0167",
+    "titulo": "Levantamiento de procesos de ventas",
+    "descripcion": "Entrevistas con el área de ventas para documentar cómo cotizan y facturan",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "levantamiento"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-09": 3
+    },
+    "fecha_creacion": "2026-09-07",
+    "fecha_limite": "2026-09-29",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 24.0,
+    "fecha_cierre": "2026-09-29"
+  },
+  {
+    "folio": "T-0168",
+    "titulo": "Levantamiento de procesos de almacén",
+    "descripcion": "Documentar entradas, salidas y traspasos entre sucursales",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "levantamiento"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-02": 2
+    },
+    "fecha_creacion": "2026-09-12",
+    "fecha_limite": "2026-09-30",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 21.0,
+    "fecha_cierre": "2026-09-30"
+  },
+  {
+    "folio": "T-0169",
+    "titulo": "Configurar plan de cuentas",
+    "descripcion": "Cargar el catálogo de cuentas contables del cliente en Odoo",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-09-17",
+    "fecha_limite": "2026-10-18",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 13.0,
+    "fecha_cierre": "2026-10-16"
+  },
+  {
+    "folio": "T-0170",
+    "titulo": "Configurar impuestos",
+    "descripcion": "Configurar IVA, retenciones e IEPS según el régimen del cliente",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "En progreso",
+    "prioridad": 3,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-01": 2
+    },
+    "fecha_creacion": "2026-09-23",
+    "fecha_limite": "2026-12-15",
+    "horas_estimadas": 10.0,
+    "dependencias": [
+      "T-0169"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 7.0
+  },
+  {
+    "folio": "T-0171",
+    "titulo": "Configurar diarios contables",
+    "descripcion": "Diarios de ventas, compras, bancos y caja",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "En progreso",
+    "prioridad": 1,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-008"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-09-28",
+    "fecha_limite": "2026-10-31",
+    "horas_estimadas": 20.0,
+    "dependencias": [
+      "T-0170"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 9.0
+  },
+  {
+    "folio": "T-0172",
+    "titulo": "Configurar almacenes y ubicaciones",
+    "descripcion": "Dar de alta las sucursales como almacenes con sus ubicaciones",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "inventario"
+    ],
+    "asignados": [
+      "EMP-009",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-02": 3
+    },
+    "fecha_creacion": "2026-10-04",
+    "fecha_limite": "2026-11-01",
+    "horas_estimadas": 10.0,
+    "dependencias": [
+      "T-0171"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 11.0,
+    "fecha_cierre": "2026-10-30"
+  },
+  {
+    "folio": "T-0173",
+    "titulo": "Migrar catálogo de productos",
+    "descripcion": "Importar productos, unidades de medida y códigos de barras",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "migración",
+      "inventario"
+    ],
+    "asignados": [
+      "EMP-019",
+      "EMP-014"
+    ],
+    "habilidades": {
+      "HAB-02": 1,
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-10-09",
+    "fecha_limite": "2026-11-01",
+    "horas_estimadas": 12.0,
+    "dependencias": [
+      "T-0172"
+    ],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 14.0,
+    "fecha_cierre": "2026-10-30"
+  },
+  {
+    "folio": "T-0174",
+    "titulo": "Migrar clientes y proveedores",
+    "descripcion": "Importar el padrón de clientes y proveedores con su RFC",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "migración"
+    ],
+    "asignados": [
+      "EMP-014"
+    ],
+    "habilidades": {
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-10-15",
+    "fecha_limite": "2026-11-06",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 19.0,
+    "fecha_cierre": "2026-11-06"
+  },
+  {
+    "folio": "T-0175",
+    "titulo": "Migrar saldos iniciales",
+    "descripcion": "Cargar los saldos contables al cierre del mes anterior",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "migración",
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-01": 3,
+      "HAB-05": 3
+    },
+    "fecha_creacion": "2026-10-20",
+    "fecha_limite": "2026-10-31",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 21.0,
+    "fecha_cierre": "2026-10-30"
+  },
+  {
+    "folio": "T-0176",
+    "titulo": "Configurar listas de precios",
+    "descripcion": "Precios de mayoreo, menudeo y por sucursal",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "En progreso",
+    "prioridad": 3,
+    "etiquetas": [
+      "ventas"
+    ],
+    "asignados": [
+      "EMP-008"
+    ],
+    "habilidades": {
+      "HAB-02": 3
+    },
+    "fecha_creacion": "2026-10-26",
+    "fecha_limite": "2026-11-09",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": false
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 7.0
+  },
+  {
+    "folio": "T-0177",
+    "titulo": "Configurar facturación electrónica",
+    "descripcion": "Cargar el certificado de sello digital y configurar el timbrado de facturas CFDI 4.0",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "En revisión",
+    "prioridad": 3,
+    "etiquetas": [
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-008"
+    ],
+    "habilidades": {
+      "HAB-01": 1,
+      "HAB-03": 1
+    },
+    "fecha_creacion": "2026-10-31",
+    "fecha_limite": "2026-11-15",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Probar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 9.0
+  },
+  {
+    "folio": "T-0178",
+    "titulo": "Pruebas de timbrado de facturas",
+    "descripcion": "Timbrar facturas de prueba con el proveedor de certificación y revisar el XML",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "facturación",
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-03": 2,
+      "HAB-07": 2
+    },
+    "fecha_creacion": "2026-11-06",
+    "fecha_limite": "2026-11-26",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0177"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Probar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0179",
+    "titulo": "Complemento de pago",
+    "descripcion": "Configurar el complemento de recepción de pagos para facturas a crédito",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-008"
+    ],
+    "habilidades": {
+      "HAB-03": 2
+    },
+    "fecha_creacion": "2026-11-11",
+    "fecha_limite": "2026-12-02",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0180",
+    "titulo": "Notas de crédito",
+    "descripcion": "Configurar la emisión de notas de crédito relacionadas a una factura",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-009",
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-03": 2
+    },
+    "fecha_creacion": "2026-11-17",
+    "fecha_limite": "2026-12-21",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": false
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0181",
+    "titulo": "Cancelación de facturas",
+    "descripcion": "Probar la cancelación de facturas con motivo y folio de sustitución",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "En revisión",
+    "prioridad": 2,
+    "etiquetas": [
+      "facturación",
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-008"
+    ],
+    "habilidades": {
+      "HAB-03": 3
+    },
+    "fecha_creacion": "2026-11-22",
+    "fecha_limite": "2026-12-05",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 6.0
+  },
+  {
+    "folio": "T-0182",
+    "titulo": "Reporte de ventas por sucursal",
+    "descripcion": "Reporte de ventas diarias por sucursal y vendedor",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "reportes"
+    ],
+    "asignados": [
+      "EMP-018"
+    ],
+    "habilidades": {
+      "HAB-04": 1
+    },
+    "fecha_creacion": "2026-11-24",
+    "fecha_limite": "2026-12-28",
+    "horas_estimadas": 6.0,
+    "dependencias": [
+      "T-0181"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0183",
+    "titulo": "Integración con terminal bancaria",
+    "descripcion": "Conectar los cobros con tarjeta al punto de venta",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 1,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-018"
+    ],
+    "habilidades": {
+      "HAB-04": 2,
+      "HAB-06": 2
+    },
+    "fecha_creacion": "2026-11-21",
+    "fecha_limite": "2026-12-23",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0184",
+    "titulo": "Configurar punto de venta",
+    "descripcion": "Cajas, métodos de pago y tickets del punto de venta",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 1,
+    "etiquetas": [
+      "ventas"
+    ],
+    "asignados": [
+      "EMP-003",
+      "EMP-009"
+    ],
+    "habilidades": {
+      "HAB-02": 3
+    },
+    "fecha_creacion": "2026-11-23",
+    "fecha_limite": "2027-01-01",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0185",
+    "titulo": "Conciliación bancaria",
+    "descripcion": "Importar estados de cuenta y conciliar contra los pagos",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-003",
+      "EMP-008"
+    ],
+    "habilidades": {
+      "HAB-01": 3
+    },
+    "fecha_creacion": "2026-11-21",
+    "fecha_limite": "2026-12-26",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0186",
+    "titulo": "Pruebas integrales",
+    "descripcion": "Probar el flujo completo de compra, venta, inventario y factura",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-003"
+    ],
+    "habilidades": {
+      "HAB-07": 1
+    },
+    "fecha_creacion": "2026-11-22",
+    "fecha_limite": "2027-01-12",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0187",
+    "titulo": "Capacitación usuarios de ventas",
+    "descripcion": "Sesiones de capacitación para vendedores y cajeros",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "capacitación"
+    ],
+    "asignados": [
+      "EMP-009"
+    ],
+    "habilidades": {
+      "HAB-10": 3
+    },
+    "fecha_creacion": "2026-11-25",
+    "fecha_limite": "2027-01-07",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0188",
+    "titulo": "Capacitación usuarios de contabilidad",
+    "descripcion": "Capacitación del cierre mensual y la contabilidad electrónica",
+    "proyecto": "PRJ-2026-003",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "capacitación"
+    ],
+    "asignados": [
+      "EMP-008"
+    ],
+    "habilidades": {
+      "HAB-10": 2,
+      "HAB-01": 2
+    },
+    "fecha_creacion": "2026-11-20",
+    "fecha_limite": "2027-01-10",
+    "horas_estimadas": 8.0,
+    "dependencias": [
+      "T-0187"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0189",
+    "titulo": "Extracción del sistema anterior",
+    "descripcion": "Respaldar y extraer pólizas y catálogos del sistema anterior",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "En revisión",
+    "prioridad": 3,
+    "etiquetas": [
+      "migración"
+    ],
+    "asignados": [
+      "EMP-013"
+    ],
+    "habilidades": {
+      "HAB-05": 1
+    },
+    "fecha_creacion": "2026-10-12",
+    "fecha_limite": "2026-11-08",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 24.0
+  },
+  {
+    "folio": "T-0190",
+    "titulo": "Mapeo de cuentas contables",
+    "descripcion": "Relacionar las cuentas anteriores con el nuevo plan de cuentas",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 2
+    },
+    "fecha_creacion": "2026-10-15",
+    "fecha_limite": "2026-11-13",
+    "horas_estimadas": 16.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 19.0,
+    "fecha_cierre": "2026-11-13"
+  },
+  {
+    "folio": "T-0191",
+    "titulo": "Limpieza de clientes duplicados",
+    "descripcion": "Unir clientes repetidos y corregir RFC",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "En revisión",
+    "prioridad": 2,
+    "etiquetas": [
+      "migración"
+    ],
+    "asignados": [
+      "EMP-013"
+    ],
+    "habilidades": {
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-10-19",
+    "fecha_limite": "2026-10-30",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 17.0
+  },
+  {
+    "folio": "T-0192",
+    "titulo": "Carga de pólizas históricas",
+    "descripcion": "Cargar las pólizas de los últimos dos años",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "migración",
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-010"
+    ],
+    "habilidades": {
+      "HAB-01": 1,
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-10-22",
+    "fecha_limite": "2026-11-02",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0191"
+    ],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 34.0,
+    "fecha_cierre": "2026-11-02"
+  },
+  {
+    "folio": "T-0193",
+    "titulo": "Conciliación de saldos",
+    "descripcion": "Comparar balanzas del sistema anterior contra Odoo",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-010"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-10-26",
+    "fecha_limite": "2026-11-30",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 7.0,
+    "fecha_cierre": "2026-11-27"
+  },
+  {
+    "folio": "T-0194",
+    "titulo": "Validación con el contador",
+    "descripcion": "Revisión de los saldos con el contador del cliente",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-010",
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 2
+    },
+    "fecha_creacion": "2026-10-29",
+    "fecha_limite": "2026-11-11",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 21.0,
+    "fecha_cierre": "2026-11-11"
+  },
+  {
+    "folio": "T-0195",
+    "titulo": "Extracción del sistema anterior (segunda fase)",
+    "descripcion": "Respaldar y extraer pólizas y catálogos del sistema anterior",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "migración"
+    ],
+    "asignados": [
+      "EMP-013"
+    ],
+    "habilidades": {
+      "HAB-05": 1
+    },
+    "fecha_creacion": "2026-11-02",
+    "fecha_limite": "2026-11-24",
+    "horas_estimadas": 6.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 7.0,
+    "fecha_cierre": "2026-11-24"
+  },
+  {
+    "folio": "T-0196",
+    "titulo": "Mapeo de cuentas contables (segunda fase)",
+    "descripcion": "Relacionar las cuentas anteriores con el nuevo plan de cuentas",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "En progreso",
+    "prioridad": 2,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-004",
+      "EMP-010"
+    ],
+    "habilidades": {
+      "HAB-01": 2
+    },
+    "fecha_creacion": "2026-11-05",
+    "fecha_limite": "2026-11-26",
+    "horas_estimadas": 8.0,
+    "dependencias": [
+      "T-0195"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Probar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 5.0
+  },
+  {
+    "folio": "T-0197",
+    "titulo": "Limpieza de clientes duplicados (segunda fase)",
+    "descripcion": "Unir clientes repetidos y corregir RFC",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "migración"
+    ],
+    "asignados": [
+      "EMP-013"
+    ],
+    "habilidades": {
+      "HAB-05": 1
+    },
+    "fecha_creacion": "2026-11-09",
+    "fecha_limite": "2026-11-25",
+    "horas_estimadas": 6.0,
+    "dependencias": [
+      "T-0196"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0198",
+    "titulo": "Carga de pólizas históricas (segunda fase)",
+    "descripcion": "Cargar las pólizas de los últimos dos años",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "En progreso",
+    "prioridad": 2,
+    "etiquetas": [
+      "migración",
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-013",
+      "EMP-010"
+    ],
+    "habilidades": {
+      "HAB-01": 2,
+      "HAB-05": 3
+    },
+    "fecha_creacion": "2026-11-12",
+    "fecha_limite": "2026-11-30",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": false
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 13.0
+  },
+  {
+    "folio": "T-0199",
+    "titulo": "Conciliación de saldos (segunda fase)",
+    "descripcion": "Comparar balanzas del sistema anterior contra Odoo",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-010",
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-11-16",
+    "fecha_limite": "2026-12-11",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0200",
+    "titulo": "Validación con el contador (segunda fase)",
+    "descripcion": "Revisión de los saldos con el contador del cliente",
+    "proyecto": "PRJ-2026-004",
+    "etapa": "En revisión",
+    "prioridad": 3,
+    "etiquetas": [
+      "contabilidad"
+    ],
+    "asignados": [
+      "EMP-010",
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 1
+    },
+    "fecha_creacion": "2026-11-19",
+    "fecha_limite": "2026-12-13",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 15.0
+  },
+  {
+    "folio": "T-0111",
+    "titulo": "Ticket de error en factura",
+    "descripcion": "El cliente reporta una factura que no timbra",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "En progreso",
+    "prioridad": 3,
+    "etiquetas": [
+      "soporte",
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-03": 3
+    },
+    "fecha_creacion": "2026-01-12",
+    "fecha_limite": "2026-02-03",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Documentar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 5.0
+  },
+  {
+    "folio": "T-0112",
+    "titulo": "Actualización de versión",
+    "descripcion": "Actualizar Odoo a la versión más reciente",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-017"
+    ],
+    "habilidades": {
+      "HAB-08": 1
+    },
+    "fecha_creacion": "2026-02-05",
+    "fecha_limite": "2026-03-03",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 14.0,
+    "fecha_cierre": "2026-03-03"
+  },
+  {
+    "folio": "T-0113",
+    "titulo": "Ajuste a reporte de cobranza",
+    "descripcion": "Agregar columnas al reporte de cobranza",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "soporte"
+    ],
+    "asignados": [
+      "EMP-012"
+    ],
+    "habilidades": {
+      "HAB-04": 2
+    },
+    "fecha_creacion": "2026-03-02",
+    "fecha_limite": "2026-04-02",
+    "horas_estimadas": 30.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 33.0,
+    "fecha_cierre": "2026-04-02"
+  },
+  {
+    "folio": "T-0114",
+    "titulo": "Alta de usuarios nuevos",
+    "descripcion": "Dar de alta usuarios y permisos de recepción",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "soporte"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 3
+    },
+    "fecha_creacion": "2026-03-27",
+    "fecha_limite": "2026-04-28",
+    "horas_estimadas": 8.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 7.0,
+    "fecha_cierre": "2026-04-28"
+  },
+  {
+    "folio": "T-0115",
+    "titulo": "Revisión de respaldos",
+    "descripcion": "Comprobar que los respaldos diarios se puedan restaurar",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-017"
+    ],
+    "habilidades": {
+      "HAB-08": 2
+    },
+    "fecha_creacion": "2026-04-20",
+    "fecha_limite": "2026-05-02",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 9.0,
+    "fecha_cierre": "2026-05-01"
+  },
+  {
+    "folio": "T-0116",
+    "titulo": "Ticket de error en factura (segunda fase)",
+    "descripcion": "El cliente reporta una factura que no timbra",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "En revisión",
+    "prioridad": 2,
+    "etiquetas": [
+      "soporte",
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-009"
+    ],
+    "habilidades": {
+      "HAB-03": 1
+    },
+    "fecha_creacion": "2026-05-15",
+    "fecha_limite": "2026-06-19",
+    "horas_estimadas": 10.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": false
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 10.0
+  },
+  {
+    "folio": "T-0117",
+    "titulo": "Actualización de versión (segunda fase)",
+    "descripcion": "Actualizar Odoo a la versión más reciente",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Por hacer",
+    "prioridad": 3,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-017"
+    ],
+    "habilidades": {
+      "HAB-08": 3
+    },
+    "fecha_creacion": "2026-06-09",
+    "fecha_limite": "2026-06-22",
+    "horas_estimadas": 20.0,
+    "dependencias": [
+      "T-0116"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      },
+      {
+        "titulo": "Documentar",
+        "completada": false
+      },
+      {
+        "titulo": "Probar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0118",
+    "titulo": "Ajuste a reporte de cobranza (segunda fase)",
+    "descripcion": "Agregar columnas al reporte de cobranza",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Por hacer",
+    "prioridad": 2,
+    "etiquetas": [
+      "soporte"
+    ],
+    "asignados": [
+      "EMP-012"
+    ],
+    "habilidades": {
+      "HAB-04": 3
+    },
+    "fecha_creacion": "2026-07-03",
+    "fecha_limite": "2026-07-31",
+    "horas_estimadas": 16.0,
+    "dependencias": [
+      "T-0117"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": false
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0119",
+    "titulo": "Alta de usuarios nuevos (segunda fase)",
+    "descripcion": "Dar de alta usuarios y permisos de recepción",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "soporte"
+    ],
+    "asignados": [
+      "EMP-004"
+    ],
+    "habilidades": {
+      "HAB-01": 3
+    },
+    "fecha_creacion": "2026-07-28",
+    "fecha_limite": "2026-08-23",
+    "horas_estimadas": 8.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 10.0,
+    "fecha_cierre": "2026-08-21"
+  },
+  {
+    "folio": "T-0120",
+    "titulo": "Revisión de respaldos (segunda fase)",
+    "descripcion": "Comprobar que los respaldos diarios se puedan restaurar",
+    "proyecto": "PRJ-2026-005",
+    "etapa": "Por hacer",
+    "prioridad": 1,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-017"
+    ],
+    "habilidades": {
+      "HAB-08": 3
+    },
+    "fecha_creacion": "2026-08-22",
+    "fecha_limite": "2026-09-10",
+    "horas_estimadas": 24.0,
+    "dependencias": [
+      "T-0119"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": false,
+    "horas_registradas": 0.0
+  },
+  {
+    "folio": "T-0101",
+    "titulo": "Diseño de pantallas del portal",
+    "descripcion": "Pantallas de inicio, pedidos, facturas y estado de cuenta",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "diseño"
+    ],
+    "asignados": [
+      "EMP-014"
+    ],
+    "habilidades": {
+      "HAB-06": 2
+    },
+    "fecha_creacion": "2026-04-06",
+    "fecha_limite": "2026-04-20",
+    "horas_estimadas": 24.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 24.0,
+    "fecha_cierre": "2026-04-20"
+  },
+  {
+    "folio": "T-0102",
+    "titulo": "Inicio de sesión de clientes",
+    "descripcion": "Acceso de clientes con su correo y contraseña",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-005",
+      "EMP-014"
+    ],
+    "habilidades": {
+      "HAB-06": 1,
+      "HAB-04": 1
+    },
+    "fecha_creacion": "2026-04-16",
+    "fecha_limite": "2026-04-30",
+    "horas_estimadas": 16.0,
+    "dependencias": [],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 19.0,
+    "fecha_cierre": "2026-04-30"
+  },
+  {
+    "folio": "T-0103",
+    "titulo": "Consulta de pedidos",
+    "descripcion": "El cliente ve sus pedidos y en qué etapa van",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-011"
+    ],
+    "habilidades": {
+      "HAB-06": 1
+    },
+    "fecha_creacion": "2026-04-26",
+    "fecha_limite": "2026-05-07",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 22.0,
+    "fecha_cierre": "2026-05-07"
+  },
+  {
+    "folio": "T-0104",
+    "titulo": "Descarga de facturas",
+    "descripcion": "Descargar el PDF y el XML de cada factura timbrada",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "desarrollo",
+      "facturación"
+    ],
+    "asignados": [
+      "EMP-014"
+    ],
+    "habilidades": {
+      "HAB-06": 3,
+      "HAB-03": 1
+    },
+    "fecha_creacion": "2026-05-06",
+    "fecha_limite": "2026-06-10",
+    "horas_estimadas": 12.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 11.0,
+    "fecha_cierre": "2026-06-10"
+  },
+  {
+    "folio": "T-0105",
+    "titulo": "Estado de cuenta",
+    "descripcion": "Saldo pendiente y facturas vencidas del cliente",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-005",
+      "EMP-011"
+    ],
+    "habilidades": {
+      "HAB-04": 3
+    },
+    "fecha_creacion": "2026-05-16",
+    "fecha_limite": "2026-06-15",
+    "horas_estimadas": 6.0,
+    "dependencias": [
+      "T-0104"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 7.0,
+    "fecha_cierre": "2026-06-15"
+  },
+  {
+    "folio": "T-0106",
+    "titulo": "Conexión con el ERP",
+    "descripcion": "Leer pedidos y facturas desde Odoo por API",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "integración"
+    ],
+    "asignados": [
+      "EMP-014",
+      "EMP-011"
+    ],
+    "habilidades": {
+      "HAB-04": 1,
+      "HAB-05": 2
+    },
+    "fecha_creacion": "2026-05-26",
+    "fecha_limite": "2026-06-29",
+    "horas_estimadas": 8.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Probar",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 9.0,
+    "fecha_cierre": "2026-06-29"
+  },
+  {
+    "folio": "T-0107",
+    "titulo": "Pruebas del portal",
+    "descripcion": "Pruebas en celular y computadora",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "pruebas"
+    ],
+    "asignados": [
+      "EMP-016"
+    ],
+    "habilidades": {
+      "HAB-07": 1
+    },
+    "fecha_creacion": "2026-06-05",
+    "fecha_limite": "2026-06-24",
+    "horas_estimadas": 16.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Documentar",
+        "completada": true
+      },
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 15.0,
+    "fecha_cierre": "2026-06-24"
+  },
+  {
+    "folio": "T-0108",
+    "titulo": "Publicación del portal",
+    "descripcion": "Dominio, certificado y servidor",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 1,
+    "etiquetas": [
+      "infraestructura"
+    ],
+    "asignados": [
+      "EMP-011"
+    ],
+    "habilidades": {
+      "HAB-08": 1
+    },
+    "fecha_creacion": "2026-06-15",
+    "fecha_limite": "2026-06-27",
+    "horas_estimadas": 30.0,
+    "dependencias": [
+      "T-0107"
+    ],
+    "subtareas": [
+      {
+        "titulo": "Ajustar",
+        "completada": true
+      },
+      {
+        "titulo": "Documentar",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 31.0,
+    "fecha_cierre": "2026-06-26"
+  },
+  {
+    "folio": "T-0109",
+    "titulo": "Diseño de pantallas del portal (segunda fase)",
+    "descripcion": "Pantallas de inicio, pedidos, facturas y estado de cuenta",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 3,
+    "etiquetas": [
+      "diseño"
+    ],
+    "asignados": [
+      "EMP-011"
+    ],
+    "habilidades": {
+      "HAB-06": 3
+    },
+    "fecha_creacion": "2026-06-25",
+    "fecha_limite": "2026-07-14",
+    "horas_estimadas": 20.0,
+    "dependencias": [],
+    "subtareas": [
+      {
+        "titulo": "Revisar con el cliente",
+        "completada": true
+      },
+      {
+        "titulo": "Validar con el líder",
+        "completada": true
+      }
+    ],
+    "cerrada": true,
+    "horas_registradas": 23.0,
+    "fecha_cierre": "2026-07-14"
+  },
+  {
+    "folio": "T-0110",
+    "titulo": "Inicio de sesión de clientes (segunda fase)",
+    "descripcion": "Acceso de clientes con su correo y contraseña",
+    "proyecto": "PRJ-2026-006",
+    "etapa": "Terminada",
+    "prioridad": 2,
+    "etiquetas": [
+      "desarrollo"
+    ],
+    "asignados": [
+      "EMP-005"
+    ],
+    "habilidades": {
+      "HAB-06": 2,
+      "HAB-04": 1
+    },
+    "fecha_creacion": "2026-07-05",
+    "fecha_limite": "2026-07-16",
+    "horas_estimadas": 12.0,
+    "dependencias": [
+      "T-0109"
+    ],
+    "subtareas": [],
+    "cerrada": true,
+    "horas_registradas": 10.0,
+    "fecha_cierre": "2026-07-16"
+  }
+]

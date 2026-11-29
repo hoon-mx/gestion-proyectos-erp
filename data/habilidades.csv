@@ -1,0 +1,11 @@
+habilidad_id,nombre,categoria
+HAB-01,Odoo Contabilidad,Funcional
+HAB-02,Odoo Inventario,Funcional
+HAB-03,Facturación electrónica,Funcional
+HAB-04,Python,Desarrollo
+HAB-05,PostgreSQL,Desarrollo
+HAB-06,Desarrollo web,Desarrollo
+HAB-07,Pruebas de software,Calidad
+HAB-08,Infraestructura en la nube,Infraestructura
+HAB-09,Gestión de proyectos,Gestión
+HAB-10,Capacitación de usuarios,Funcional

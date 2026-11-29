@@ -1,0 +1,112 @@
+proyecto,fecha_reporte,estado,porcentaje_avance,comentario,autor
+Implementación ERP Ferretero Jalisco,2026-08-07,A tiempo,2,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-08-14,A tiempo,11,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-08-21,A tiempo,10,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-08-28,Retrasado,19,Se recorrieron fechas por cambios del cliente,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-09-04,A tiempo,18,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-09-11,A tiempo,24,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-09-18,A tiempo,29,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-09-25,A tiempo,39,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-10-02,A tiempo,39,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-10-09,A tiempo,51,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-10-16,Retrasado,49,Se recorrieron fechas por cambios del cliente,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-10-23,A tiempo,57,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-10-30,A tiempo,63,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-11-06,En riesgo,71,El cliente no ha entregado información,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-11-13,A tiempo,73,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-11-20,A tiempo,78,Avance según el plan,Carlos Mendoza
+Implementación ERP Ferretero Jalisco,2026-11-27,A tiempo,85,Avance según el plan,Carlos Mendoza
+Portal de Clientes Ferretero Jalisco,2026-10-09,A tiempo,4,Avance según el plan,Sofía Herrera
+Portal de Clientes Ferretero Jalisco,2026-10-16,En riesgo,8,El cliente no ha entregado información,Sofía Herrera
+Portal de Clientes Ferretero Jalisco,2026-10-23,A tiempo,12,Avance según el plan,Sofía Herrera
+Portal de Clientes Ferretero Jalisco,2026-10-30,A tiempo,20,Avance según el plan,Sofía Herrera
+Portal de Clientes Ferretero Jalisco,2026-11-06,En riesgo,30,El cliente no ha entregado información,Sofía Herrera
+Portal de Clientes Ferretero Jalisco,2026-11-13,A tiempo,29,Avance según el plan,Sofía Herrera
+Portal de Clientes Ferretero Jalisco,2026-11-20,Retrasado,38,Se recorrieron fechas por cambios del cliente,Sofía Herrera
+Portal de Clientes Ferretero Jalisco,2026-11-27,Retrasado,39,Se recorrieron fechas por cambios del cliente,Sofía Herrera
+Implementación ERP Textiles de Occidente,2026-09-11,En riesgo,5,El cliente no ha entregado información,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-09-18,A tiempo,8,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-09-25,En riesgo,4,El cliente no ha entregado información,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-10-02,A tiempo,17,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-10-09,A tiempo,13,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-10-16,A tiempo,16,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-10-23,A tiempo,24,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-10-30,En riesgo,28,El cliente no ha entregado información,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-11-06,A tiempo,37,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-11-13,A tiempo,39,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-11-20,A tiempo,46,Avance según el plan,Germán Ulloa
+Implementación ERP Textiles de Occidente,2026-11-27,A tiempo,50,Avance según el plan,Germán Ulloa
+Migración Contable Dulces Tapatíos,2026-10-16,En riesgo,2,El cliente no ha entregado información,Carlos Mendoza
+Migración Contable Dulces Tapatíos,2026-10-23,En riesgo,15,El cliente no ha entregado información,Carlos Mendoza
+Migración Contable Dulces Tapatíos,2026-10-30,A tiempo,24,Avance según el plan,Carlos Mendoza
+Migración Contable Dulces Tapatíos,2026-11-06,En riesgo,40,El cliente no ha entregado información,Carlos Mendoza
+Migración Contable Dulces Tapatíos,2026-11-13,A tiempo,55,Avance según el plan,Carlos Mendoza
+Migración Contable Dulces Tapatíos,2026-11-20,A tiempo,66,Avance según el plan,Carlos Mendoza
+Migración Contable Dulces Tapatíos,2026-11-27,En riesgo,76,El cliente no ha entregado información,Carlos Mendoza
+Soporte Anual Clínica San Javier,2026-01-16,En riesgo,0,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-01-23,A tiempo,0,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-01-30,A tiempo,0,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-02-06,A tiempo,4,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-02-13,Retrasado,9,Se recorrieron fechas por cambios del cliente,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-02-20,A tiempo,7,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-02-27,A tiempo,17,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-03-06,En riesgo,19,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-03-13,A tiempo,14,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-03-20,A tiempo,13,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-03-27,A tiempo,20,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-04-03,En riesgo,22,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-04-10,A tiempo,26,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-04-17,En riesgo,28,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-04-24,En riesgo,24,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-05-01,En riesgo,24,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-05-08,A tiempo,29,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-05-15,Retrasado,37,Se recorrieron fechas por cambios del cliente,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-05-22,A tiempo,40,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-05-29,A tiempo,35,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-06-05,A tiempo,41,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-06-12,En riesgo,42,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-06-19,En riesgo,39,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-06-26,A tiempo,43,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-07-03,En riesgo,51,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-07-10,A tiempo,48,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-07-17,Retrasado,49,Se recorrieron fechas por cambios del cliente,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-07-24,A tiempo,56,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-07-31,A tiempo,55,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-08-07,A tiempo,61,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-08-14,A tiempo,64,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-08-21,A tiempo,57,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-08-28,A tiempo,67,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-09-04,Retrasado,65,Se recorrieron fechas por cambios del cliente,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-09-11,A tiempo,69,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-09-18,A tiempo,65,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-09-25,A tiempo,71,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-10-02,A tiempo,69,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-10-09,Retrasado,79,Se recorrieron fechas por cambios del cliente,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-10-16,A tiempo,78,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-10-23,A tiempo,80,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-10-30,Retrasado,84,Se recorrieron fechas por cambios del cliente,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-11-06,En riesgo,81,El cliente no ha entregado información,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-11-13,A tiempo,89,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-11-20,A tiempo,83,Avance según el plan,Marta Ruiz
+Soporte Anual Clínica San Javier,2026-11-27,A tiempo,89,Avance según el plan,Marta Ruiz
+Tienda en Línea Constructora Altamira,2026-04-10,En riesgo,0,El cliente no ha entregado información,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-04-17,A tiempo,2,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-04-24,A tiempo,6,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-05-01,A tiempo,11,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-05-08,A tiempo,17,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-05-15,A tiempo,23,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-05-22,A tiempo,34,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-05-29,A tiempo,31,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-06-05,En riesgo,37,El cliente no ha entregado información,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-06-12,A tiempo,47,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-06-19,A tiempo,54,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-06-26,A tiempo,51,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-07-03,En riesgo,63,El cliente no ha entregado información,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-07-10,A tiempo,69,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-07-17,A tiempo,69,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-07-24,A tiempo,70,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-07-31,A tiempo,75,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-08-07,En riesgo,85,El cliente no ha entregado información,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-08-14,Retrasado,89,Se recorrieron fechas por cambios del cliente,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-08-21,A tiempo,90,Avance según el plan,Sofía Herrera
+Tienda en Línea Constructora Altamira,2026-08-28,A tiempo,100,Avance según el plan,Sofía Herrera

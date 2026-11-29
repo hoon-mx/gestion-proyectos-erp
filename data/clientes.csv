@@ -1,0 +1,7 @@
+cliente_id,nombre,industria,latitud,longitud,rfc,contacto,correo_contacto,telefono
+CLI-01,Grupo Ferretero Jalisco,Ferretería,20.672,-103.404,GRU040718VNY,Benjamín Tejeda,benjamin.tejeda@grupoferreterojalisco.mx,3339042166
+CLI-02,Dulces Tapatíos,Alimentos,20.6767,-103.3496,DUL960112RKX,Joaquín Piña,joaquin.pina@dulcestapatios.mx,3302466714
+CLI-03,Textiles de Occidente,Textil,20.64,-103.311,TEX020113NKD,Oswaldo Quiñones,oswaldo.quinones@textilesdeoccidente.mx,3370760720
+CLI-04,Clínica San Javier,Salud,20.688,-103.393,CLI950707WLH,Homero Salcedo,homero.salcedo@clinicasanjavier.mx,3316616691
+CLI-05,Constructora Altamira,Construcción,20.645,-103.43,CON120621LYR,Amanda Menéndez,amanda.menendez@constructoraaltamira.mx,3343550404
+CLI-06,Mariscos del Pacífico,Restaurantes,20.474,-103.443,MAR060622SCA,Gabriel Valdés,gabriel.valdes@mariscosdelpacifico.mx,3365637914

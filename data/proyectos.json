@@ -1,0 +1,408 @@
+[
+  {
+    "codigo": "PRJ-2026-001",
+    "nombre": "Implementación ERP Ferretero Jalisco",
+    "tipo_servicio": "Implementación de ERP",
+    "cliente": {
+      "cliente_id": "CLI-01",
+      "nombre": "Grupo Ferretero Jalisco",
+      "rfc": "GRU040718VNY",
+      "contacto": {
+        "nombre": "Benjamín Tejeda",
+        "correo": "benjamin.tejeda@grupoferreterojalisco.mx",
+        "telefono": "3339042166"
+      }
+    },
+    "lider": {
+      "empleado_id": "EMP-002",
+      "nombre": "Carlos Mendoza"
+    },
+    "fecha_inicio": "2026-08-03",
+    "fecha_fin": "2026-12-18",
+    "horas_presupuestadas": 620.0,
+    "activo": true,
+    "etapas": [
+      "Por hacer",
+      "En progreso",
+      "En revisión",
+      "Terminada"
+    ],
+    "configuracion": {
+      "facturable": true,
+      "tarifa_hora": 950.0,
+      "privacidad": "Equipo del proyecto"
+    },
+    "plantilla": {
+      "descripcion": "Implementación de Odoo con contabilidad, inventario, ventas y facturación electrónica",
+      "duracion_estimada_semanas": 20,
+      "tareas_base": [
+        {
+          "titulo": "Levantamiento de procesos",
+          "horas_sugeridas": 24.0,
+          "habilidad_requerida": "Gestión de proyectos"
+        },
+        {
+          "titulo": "Configuración contable",
+          "horas_sugeridas": 40.0,
+          "habilidad_requerida": "Odoo Contabilidad"
+        },
+        {
+          "titulo": "Configuración de inventario",
+          "horas_sugeridas": 32.0,
+          "habilidad_requerida": "Odoo Inventario"
+        },
+        {
+          "titulo": "Facturación electrónica",
+          "horas_sugeridas": 30.0,
+          "habilidad_requerida": "Facturación electrónica"
+        },
+        {
+          "titulo": "Migración de datos",
+          "horas_sugeridas": 36.0,
+          "habilidad_requerida": "PostgreSQL"
+        },
+        {
+          "titulo": "Capacitación de usuarios",
+          "horas_sugeridas": 20.0,
+          "habilidad_requerida": "Capacitación de usuarios"
+        }
+      ]
+    },
+    "equipo": [
+      "EMP-003",
+      "EMP-004",
+      "EMP-006",
+      "EMP-007",
+      "EMP-011",
+      "EMP-015",
+      "EMP-017"
+    ]
+  },
+  {
+    "codigo": "PRJ-2026-002",
+    "nombre": "Portal de Clientes Ferretero Jalisco",
+    "tipo_servicio": "Desarrollo de portal",
+    "cliente": {
+      "cliente_id": "CLI-01",
+      "nombre": "Grupo Ferretero Jalisco",
+      "rfc": "GRU040718VNY",
+      "contacto": {
+        "nombre": "Benjamín Tejeda",
+        "correo": "benjamin.tejeda@grupoferreterojalisco.mx",
+        "telefono": "3339042166"
+      }
+    },
+    "lider": {
+      "empleado_id": "EMP-005",
+      "nombre": "Sofía Herrera"
+    },
+    "fecha_inicio": "2026-10-05",
+    "fecha_fin": "2027-01-29",
+    "horas_presupuestadas": 420.0,
+    "activo": true,
+    "etapas": [
+      "Por hacer",
+      "En progreso",
+      "En revisión",
+      "Terminada"
+    ],
+    "configuracion": {
+      "facturable": true,
+      "tarifa_hora": 900.0,
+      "privacidad": "Equipo del proyecto"
+    },
+    "plantilla": {
+      "descripcion": "Portal web conectado al ERP del cliente",
+      "duracion_estimada_semanas": 12,
+      "tareas_base": [
+        {
+          "titulo": "Diseño de pantallas",
+          "horas_sugeridas": 20.0,
+          "habilidad_requerida": "Desarrollo web"
+        },
+        {
+          "titulo": "Desarrollo del portal",
+          "horas_sugeridas": 60.0,
+          "habilidad_requerida": "Desarrollo web"
+        },
+        {
+          "titulo": "Conexión con el ERP",
+          "horas_sugeridas": 30.0,
+          "habilidad_requerida": "Python"
+        },
+        {
+          "titulo": "Pruebas",
+          "horas_sugeridas": 20.0,
+          "habilidad_requerida": "Pruebas de software"
+        }
+      ]
+    },
+    "equipo": [
+      "EMP-005",
+      "EMP-006",
+      "EMP-012",
+      "EMP-013",
+      "EMP-016"
+    ]
+  },
+  {
+    "codigo": "PRJ-2026-003",
+    "nombre": "Implementación ERP Textiles de Occidente",
+    "tipo_servicio": "Implementación de ERP",
+    "cliente": {
+      "cliente_id": "CLI-03",
+      "nombre": "Textiles de Occidente",
+      "rfc": "TEX020113NKD",
+      "contacto": {
+        "nombre": "Oswaldo Quiñones",
+        "correo": "oswaldo.quinones@textilesdeoccidente.mx",
+        "telefono": "3370760720"
+      }
+    },
+    "lider": {
+      "empleado_id": "EMP-020",
+      "nombre": "Germán Ulloa"
+    },
+    "fecha_inicio": "2026-09-07",
+    "fecha_fin": "2027-02-26",
+    "horas_presupuestadas": 700.0,
+    "activo": true,
+    "etapas": [
+      "Por hacer",
+      "En progreso",
+      "En revisión",
+      "Terminada"
+    ],
+    "configuracion": {
+      "facturable": true,
+      "tarifa_hora": 950.0,
+      "privacidad": "Equipo del proyecto"
+    },
+    "plantilla": {
+      "descripcion": "Implementación de Odoo con contabilidad, inventario, ventas y facturación electrónica",
+      "duracion_estimada_semanas": 20,
+      "tareas_base": [
+        {
+          "titulo": "Levantamiento de procesos",
+          "horas_sugeridas": 24.0,
+          "habilidad_requerida": "Gestión de proyectos"
+        },
+        {
+          "titulo": "Configuración contable",
+          "horas_sugeridas": 40.0,
+          "habilidad_requerida": "Odoo Contabilidad"
+        },
+        {
+          "titulo": "Configuración de inventario",
+          "horas_sugeridas": 32.0,
+          "habilidad_requerida": "Odoo Inventario"
+        },
+        {
+          "titulo": "Facturación electrónica",
+          "horas_sugeridas": 30.0,
+          "habilidad_requerida": "Facturación electrónica"
+        },
+        {
+          "titulo": "Migración de datos",
+          "horas_sugeridas": 36.0,
+          "habilidad_requerida": "PostgreSQL"
+        },
+        {
+          "titulo": "Capacitación de usuarios",
+          "horas_sugeridas": 20.0,
+          "habilidad_requerida": "Capacitación de usuarios"
+        }
+      ]
+    },
+    "equipo": [
+      "EMP-003",
+      "EMP-008",
+      "EMP-009",
+      "EMP-014",
+      "EMP-018",
+      "EMP-019"
+    ]
+  },
+  {
+    "codigo": "PRJ-2026-004",
+    "nombre": "Migración Contable Dulces Tapatíos",
+    "tipo_servicio": "Migración de datos",
+    "cliente": {
+      "cliente_id": "CLI-02",
+      "nombre": "Dulces Tapatíos",
+      "rfc": "DUL960112RKX",
+      "contacto": {
+        "nombre": "Joaquín Piña",
+        "correo": "joaquin.pina@dulcestapatios.mx",
+        "telefono": "3302466714"
+      }
+    },
+    "lider": {
+      "empleado_id": "EMP-002",
+      "nombre": "Carlos Mendoza"
+    },
+    "fecha_inicio": "2026-10-12",
+    "fecha_fin": "2026-12-11",
+    "horas_presupuestadas": 260.0,
+    "activo": true,
+    "etapas": [
+      "Por hacer",
+      "En progreso",
+      "En revisión",
+      "Terminada"
+    ],
+    "configuracion": {
+      "facturable": true,
+      "tarifa_hora": 850.0,
+      "privacidad": "Equipo del proyecto"
+    },
+    "plantilla": {
+      "descripcion": "Migración de la información contable del sistema anterior a Odoo",
+      "duracion_estimada_semanas": 8,
+      "tareas_base": [
+        {
+          "titulo": "Extracción de datos",
+          "horas_sugeridas": 16.0,
+          "habilidad_requerida": "PostgreSQL"
+        },
+        {
+          "titulo": "Limpieza y validación",
+          "horas_sugeridas": 24.0,
+          "habilidad_requerida": "Odoo Contabilidad"
+        },
+        {
+          "titulo": "Carga y conciliación",
+          "horas_sugeridas": 20.0,
+          "habilidad_requerida": "Odoo Contabilidad"
+        }
+      ]
+    },
+    "equipo": [
+      "EMP-004",
+      "EMP-010",
+      "EMP-013"
+    ]
+  },
+  {
+    "codigo": "PRJ-2026-005",
+    "nombre": "Soporte Anual Clínica San Javier",
+    "tipo_servicio": "Soporte",
+    "cliente": {
+      "cliente_id": "CLI-04",
+      "nombre": "Clínica San Javier",
+      "rfc": "CLI950707WLH",
+      "contacto": {
+        "nombre": "Homero Salcedo",
+        "correo": "homero.salcedo@clinicasanjavier.mx",
+        "telefono": "3316616691"
+      }
+    },
+    "lider": {
+      "empleado_id": "EMP-004",
+      "nombre": "Marta Ruiz"
+    },
+    "fecha_inicio": "2026-01-12",
+    "fecha_fin": "2026-12-31",
+    "horas_presupuestadas": 300.0,
+    "activo": true,
+    "etapas": [
+      "Por hacer",
+      "En progreso",
+      "En revisión",
+      "Terminada"
+    ],
+    "configuracion": {
+      "facturable": true,
+      "tarifa_hora": 800.0,
+      "privacidad": "Equipo del proyecto"
+    },
+    "plantilla": {
+      "descripcion": "Soporte mensual del ERP con bolsa de horas",
+      "duracion_estimada_semanas": 52,
+      "tareas_base": [
+        {
+          "titulo": "Atención de tickets",
+          "horas_sugeridas": 10.0,
+          "habilidad_requerida": "Odoo Contabilidad"
+        },
+        {
+          "titulo": "Actualizaciones",
+          "horas_sugeridas": 8.0,
+          "habilidad_requerida": "Infraestructura en la nube"
+        }
+      ]
+    },
+    "equipo": [
+      "EMP-004",
+      "EMP-009",
+      "EMP-017",
+      "EMP-012"
+    ]
+  },
+  {
+    "codigo": "PRJ-2026-006",
+    "nombre": "Tienda en Línea Constructora Altamira",
+    "tipo_servicio": "Desarrollo de portal",
+    "cliente": {
+      "cliente_id": "CLI-05",
+      "nombre": "Constructora Altamira",
+      "rfc": "CON120621LYR",
+      "contacto": {
+        "nombre": "Amanda Menéndez",
+        "correo": "amanda.menendez@constructoraaltamira.mx",
+        "telefono": "3343550404"
+      }
+    },
+    "lider": {
+      "empleado_id": "EMP-005",
+      "nombre": "Sofía Herrera"
+    },
+    "fecha_inicio": "2026-04-06",
+    "fecha_fin": "2026-08-28",
+    "horas_presupuestadas": 380.0,
+    "activo": false,
+    "etapas": [
+      "Por hacer",
+      "En progreso",
+      "En revisión",
+      "Terminada"
+    ],
+    "configuracion": {
+      "facturable": true,
+      "tarifa_hora": 900.0,
+      "privacidad": "Equipo del proyecto"
+    },
+    "plantilla": {
+      "descripcion": "Portal web conectado al ERP del cliente",
+      "duracion_estimada_semanas": 12,
+      "tareas_base": [
+        {
+          "titulo": "Diseño de pantallas",
+          "horas_sugeridas": 20.0,
+          "habilidad_requerida": "Desarrollo web"
+        },
+        {
+          "titulo": "Desarrollo del portal",
+          "horas_sugeridas": 60.0,
+          "habilidad_requerida": "Desarrollo web"
+        },
+        {
+          "titulo": "Conexión con el ERP",
+          "horas_sugeridas": 30.0,
+          "habilidad_requerida": "Python"
+        },
+        {
+          "titulo": "Pruebas",
+          "horas_sugeridas": 20.0,
+          "habilidad_requerida": "Pruebas de software"
+        }
+      ]
+    },
+    "equipo": [
+      "EMP-005",
+      "EMP-011",
+      "EMP-014",
+      "EMP-016"
+    ]
+  }
+]

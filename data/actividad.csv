@@ -1,0 +1,382 @@
+proyecto,fecha_hora,folio,tipo_evento,tarea,empleado,etapa_anterior,etapa_nueva,detalle
+Implementación ERP Ferretero Jalisco,2026-08-03T10:33:00,T-0121,Tarea creada,Levantamiento de procesos de ventas,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-06T08:06:00,T-0122,Tarea creada,Levantamiento de procesos de almacén,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-09T09:12:00,T-0123,Tarea creada,Configurar plan de cuentas,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-12T08:05:00,T-0124,Tarea creada,Configurar impuestos,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-15T09:37:00,T-0125,Tarea creada,Configurar diarios contables,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-18T10:37:00,T-0126,Tarea creada,Configurar almacenes y ubicaciones,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-22T09:41:00,T-0127,Tarea creada,Migrar catálogo de productos,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-25T11:19:00,T-0128,Tarea creada,Migrar clientes y proveedores,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-28T08:56:00,T-0129,Tarea creada,Migrar saldos iniciales,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-31T10:15:00,T-0130,Tarea creada,Configurar listas de precios,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-03T10:33:00,T-0131,Tarea creada,Configurar facturación electrónica,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-07T09:31:00,T-0132,Tarea creada,Pruebas de timbrado de facturas,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-10T08:30:00,T-0133,Tarea creada,Complemento de pago,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-13T09:18:00,T-0134,Tarea creada,Notas de crédito,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-16T09:29:00,T-0135,Tarea creada,Cancelación de facturas,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-19T08:44:00,T-0136,Tarea creada,Reporte de ventas por sucursal,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-23T10:30:00,T-0137,Tarea creada,Integración con terminal bancaria,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-26T08:36:00,T-0138,Tarea creada,Configurar punto de venta,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-29T09:05:00,T-0139,Tarea creada,Conciliación bancaria,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-02T10:49:00,T-0140,Tarea creada,Pruebas integrales,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-05T09:40:00,T-0141,Tarea creada,Capacitación usuarios de ventas,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-26T11:57:00,T-0142,Tarea creada,Pruebas de timbrado de facturas a crédito,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-12T08:14:00,T-0143,Tarea creada,Servidor de producción,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-15T10:09:00,T-0144,Tarea creada,Arranque en producción,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-18T11:59:00,T-0145,Tarea creada,Levantamiento de procesos de ventas (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-21T09:53:00,T-0146,Tarea creada,Levantamiento de procesos de almacén (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-25T09:32:00,T-0147,Tarea creada,Configurar plan de cuentas (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-28T08:48:00,T-0148,Tarea creada,Configurar impuestos (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-31T10:40:00,T-0149,Tarea creada,Configurar diarios contables (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-11-03T10:02:00,T-0150,Tarea creada,Configurar almacenes y ubicaciones (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-10-05T09:17:00,T-0151,Tarea creada,Diseño de pantallas del portal,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-10-10T11:38:00,T-0152,Tarea creada,Inicio de sesión de clientes,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-10-15T09:42:00,T-0153,Tarea creada,Consulta de pedidos,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-10-20T10:13:00,T-0154,Tarea creada,Descarga de facturas,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-10-25T10:21:00,T-0155,Tarea creada,Estado de cuenta,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-10-30T09:22:00,T-0156,Tarea creada,Conexión con el ERP,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-04T11:53:00,T-0157,Tarea creada,Pruebas del portal,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-09T08:28:00,T-0158,Tarea creada,Publicación del portal,Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-14T08:27:00,T-0159,Tarea creada,Diseño de pantallas del portal (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-19T11:17:00,T-0160,Tarea creada,Inicio de sesión de clientes (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-24T11:04:00,T-0161,Tarea creada,Consulta de pedidos (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-25T10:48:00,T-0162,Tarea creada,Descarga de facturas (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-22T09:01:00,T-0163,Tarea creada,Estado de cuenta (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-21T09:42:00,T-0164,Tarea creada,Conexión con el ERP (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-19T08:51:00,T-0165,Tarea creada,Pruebas del portal (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Portal de Clientes Ferretero Jalisco,2026-11-17T09:54:00,T-0166,Tarea creada,Publicación del portal (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-09-07T11:49:00,T-0167,Tarea creada,Levantamiento de procesos de ventas,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-09-12T08:22:00,T-0168,Tarea creada,Levantamiento de procesos de almacén,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-09-17T11:36:00,T-0169,Tarea creada,Configurar plan de cuentas,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-09-23T11:26:00,T-0170,Tarea creada,Configurar impuestos,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-09-28T10:13:00,T-0171,Tarea creada,Configurar diarios contables,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-10-04T08:35:00,T-0172,Tarea creada,Configurar almacenes y ubicaciones,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-10-09T10:38:00,T-0173,Tarea creada,Migrar catálogo de productos,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-10-15T09:53:00,T-0174,Tarea creada,Migrar clientes y proveedores,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-10-20T10:03:00,T-0175,Tarea creada,Migrar saldos iniciales,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-10-26T08:24:00,T-0176,Tarea creada,Configurar listas de precios,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-10-31T09:06:00,T-0177,Tarea creada,Configurar facturación electrónica,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-06T11:25:00,T-0178,Tarea creada,Pruebas de timbrado de facturas,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-11T08:31:00,T-0179,Tarea creada,Complemento de pago,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-17T08:09:00,T-0180,Tarea creada,Notas de crédito,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-22T09:18:00,T-0181,Tarea creada,Cancelación de facturas,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-24T08:33:00,T-0182,Tarea creada,Reporte de ventas por sucursal,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-21T11:13:00,T-0183,Tarea creada,Integración con terminal bancaria,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-23T08:23:00,T-0184,Tarea creada,Configurar punto de venta,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-21T09:07:00,T-0185,Tarea creada,Conciliación bancaria,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-22T09:44:00,T-0186,Tarea creada,Pruebas integrales,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-25T08:50:00,T-0187,Tarea creada,Capacitación usuarios de ventas,Germán Ulloa,,Por hacer,Se creó la tarea
+Implementación ERP Textiles de Occidente,2026-11-20T11:41:00,T-0188,Tarea creada,Capacitación usuarios de contabilidad,Germán Ulloa,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-10-12T11:05:00,T-0189,Tarea creada,Extracción del sistema anterior,Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-10-15T08:19:00,T-0190,Tarea creada,Mapeo de cuentas contables,Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-10-19T08:16:00,T-0191,Tarea creada,Limpieza de clientes duplicados,Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-10-22T09:54:00,T-0192,Tarea creada,Carga de pólizas históricas,Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-10-26T09:51:00,T-0193,Tarea creada,Conciliación de saldos,Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-10-29T10:00:00,T-0194,Tarea creada,Validación con el contador,Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-11-02T08:56:00,T-0195,Tarea creada,Extracción del sistema anterior (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-11-05T10:59:00,T-0196,Tarea creada,Mapeo de cuentas contables (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-11-09T09:42:00,T-0197,Tarea creada,Limpieza de clientes duplicados (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-11-12T08:34:00,T-0198,Tarea creada,Carga de pólizas históricas (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-11-16T10:48:00,T-0199,Tarea creada,Conciliación de saldos (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Migración Contable Dulces Tapatíos,2026-11-19T10:03:00,T-0200,Tarea creada,Validación con el contador (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-01-12T08:30:00,T-0111,Tarea creada,Ticket de error en factura,Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-02-05T09:27:00,T-0112,Tarea creada,Actualización de versión,Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-03-02T11:41:00,T-0113,Tarea creada,Ajuste a reporte de cobranza,Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-03-27T09:30:00,T-0114,Tarea creada,Alta de usuarios nuevos,Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-04-20T09:05:00,T-0115,Tarea creada,Revisión de respaldos,Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-05-15T11:05:00,T-0116,Tarea creada,Ticket de error en factura (segunda fase),Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-06-09T08:12:00,T-0117,Tarea creada,Actualización de versión (segunda fase),Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-07-03T11:33:00,T-0118,Tarea creada,Ajuste a reporte de cobranza (segunda fase),Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-07-28T10:02:00,T-0119,Tarea creada,Alta de usuarios nuevos (segunda fase),Marta Ruiz,,Por hacer,Se creó la tarea
+Soporte Anual Clínica San Javier,2026-08-22T11:53:00,T-0120,Tarea creada,Revisión de respaldos (segunda fase),Marta Ruiz,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-04-06T11:58:00,T-0101,Tarea creada,Diseño de pantallas del portal,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-04-16T09:43:00,T-0102,Tarea creada,Inicio de sesión de clientes,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-04-26T09:50:00,T-0103,Tarea creada,Consulta de pedidos,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-05-06T08:33:00,T-0104,Tarea creada,Descarga de facturas,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-05-16T11:13:00,T-0105,Tarea creada,Estado de cuenta,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-05-26T11:11:00,T-0106,Tarea creada,Conexión con el ERP,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-06-05T11:28:00,T-0107,Tarea creada,Pruebas del portal,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-06-15T10:27:00,T-0108,Tarea creada,Publicación del portal,Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-06-25T09:49:00,T-0109,Tarea creada,Diseño de pantallas del portal (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Tienda en Línea Constructora Altamira,2026-07-05T08:08:00,T-0110,Tarea creada,Inicio de sesión de clientes (segunda fase),Sofía Herrera,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-08-03T10:25:00,T-0121,Cambio de etapa,Levantamiento de procesos de ventas,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-08-04T09:25:00,T-0121,Cambio de etapa,Levantamiento de procesos de ventas,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-08-06T18:25:00,T-0121,Entrega,Levantamiento de procesos de ventas,Marta Ruiz,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-08-07T15:55:00,T-0122,Cambio de etapa,Levantamiento de procesos de almacén,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-08-09T14:25:00,T-0122,Cambio de etapa,Levantamiento de procesos de almacén,Débora Arroyo,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-08-13T16:40:00,T-0122,Entrega,Levantamiento de procesos de almacén,Débora Arroyo,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-21T14:00:00,T-0123,Cambio de etapa,Configurar plan de cuentas,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-30T17:40:00,T-0123,Cambio de etapa,Configurar plan de cuentas,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-08-16T17:10:00,T-0125,Cambio de etapa,Configurar diarios contables,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-08-22T10:25:00,T-0125,Cambio de etapa,Configurar diarios contables,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-02T16:55:00,T-0125,Entrega,Configurar diarios contables,Marta Ruiz,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-08-21T17:25:00,T-0126,Cambio de etapa,Configurar almacenes y ubicaciones,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-08-22T16:40:00,T-0126,Cambio de etapa,Configurar almacenes y ubicaciones,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-03T16:10:00,T-0126,Entrega,Configurar almacenes y ubicaciones,Ana López,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-08-24T14:10:00,T-0127,Cambio de etapa,Migrar catálogo de productos,Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-15T14:55:00,T-0127,Cambio de etapa,Migrar catálogo de productos,Débora Arroyo,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-15T14:40:00,T-0127,Entrega,Migrar catálogo de productos,Débora Arroyo,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-08-27T09:40:00,T-0128,Cambio de etapa,Migrar clientes y proveedores,Alfonso Carrión,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-02T15:25:00,T-0128,Cambio de etapa,Migrar clientes y proveedores,Alfonso Carrión,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-22T11:00:00,T-0128,Entrega,Migrar clientes y proveedores,Alfonso Carrión,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-08-29T15:10:00,T-0129,Cambio de etapa,Migrar saldos iniciales,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-08-31T16:00:00,T-0129,Cambio de etapa,Migrar saldos iniciales,Alfonso Carrión,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-02T13:25:00,T-0129,Entrega,Migrar saldos iniciales,Alfonso Carrión,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-03T17:40:00,T-0130,Cambio de etapa,Configurar listas de precios,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-07T16:00:00,T-0130,Cambio de etapa,Configurar listas de precios,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-21T10:00:00,T-0130,Entrega,Configurar listas de precios,Ana López,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-04T12:10:00,T-0131,Cambio de etapa,Configurar facturación electrónica,Luis Ríos,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-24T12:10:00,T-0131,Cambio de etapa,Configurar facturación electrónica,Luis Ríos,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-27T09:00:00,T-0131,Entrega,Configurar facturación electrónica,Luis Ríos,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-12T12:10:00,T-0132,Cambio de etapa,Pruebas de timbrado de facturas,Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-16T12:55:00,T-0132,Cambio de etapa,Pruebas de timbrado de facturas,Débora Arroyo,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-19T18:10:00,T-0132,Entrega,Pruebas de timbrado de facturas,Débora Arroyo,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-15T12:00:00,T-0133,Cambio de etapa,Complemento de pago,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-20T16:25:00,T-0133,Cambio de etapa,Complemento de pago,Débora Arroyo,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-22T13:10:00,T-0133,Entrega,Complemento de pago,Débora Arroyo,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-16T18:00:00,T-0134,Cambio de etapa,Notas de crédito,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-17T12:55:00,T-0134,Cambio de etapa,Notas de crédito,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-21T16:55:00,T-0134,Entrega,Notas de crédito,Marta Ruiz,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-19T16:10:00,T-0135,Cambio de etapa,Cancelación de facturas,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-22T13:10:00,T-0135,Cambio de etapa,Cancelación de facturas,Luis Ríos,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-29T13:10:00,T-0135,Entrega,Cancelación de facturas,Luis Ríos,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-10-19T14:40:00,T-0136,Cambio de etapa,Reporte de ventas por sucursal,Luis Ríos,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-26T10:00:00,T-0137,Cambio de etapa,Integración con terminal bancaria,Juan Aguilar,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-09-29T12:00:00,T-0137,Cambio de etapa,Integración con terminal bancaria,Juan Aguilar,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-29T17:55:00,T-0137,Entrega,Integración con terminal bancaria,Juan Aguilar,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-09-26T09:10:00,T-0138,Cambio de etapa,Configurar punto de venta,Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-10-13T14:10:00,T-0138,Cambio de etapa,Configurar punto de venta,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-10-14T10:00:00,T-0138,Entrega,Configurar punto de venta,Débora Arroyo,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-11-07T09:25:00,T-0139,Cambio de etapa,Conciliación bancaria,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-11-12T09:20,T-0139,Cambio de etapa,Conciliación bancaria,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-10-05T18:40:00,T-0140,Cambio de etapa,Pruebas integrales,Graciela Lemus,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-10-18T11:10:00,T-0140,Cambio de etapa,Pruebas integrales,Graciela Lemus,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-10-18T15:55:00,T-0140,Entrega,Pruebas integrales,Graciela Lemus,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-10-07T09:00:00,T-0141,Cambio de etapa,Capacitación usuarios de ventas,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-10-13T11:00:00,T-0141,Cambio de etapa,Capacitación usuarios de ventas,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-10-15T17:55:00,T-0141,Entrega,Capacitación usuarios de ventas,Marta Ruiz,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-10-17T12:55:00,T-0143,Cambio de etapa,Servidor de producción,Alfonso Carrión,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-10-26T15:00:00,T-0143,Cambio de etapa,Servidor de producción,Alfonso Carrión,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-11-10T12:40:00,T-0143,Entrega,Servidor de producción,Alfonso Carrión,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-11-12T16:45,T-0144,Cambio de etapa,Arranque en producción,Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-10-22T17:00:00,T-0146,Cambio de etapa,Levantamiento de procesos de almacén (segunda fase),Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-11-13T16:40:00,T-0146,Cambio de etapa,Levantamiento de procesos de almacén (segunda fase),Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-11-10T11:40:00,T-0148,Cambio de etapa,Configurar impuestos (segunda fase),Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-11-16T12:40:00,T-0148,Cambio de etapa,Configurar impuestos (segunda fase),Débora Arroyo,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-11-08T16:10:00,T-0149,Cambio de etapa,Configurar diarios contables (segunda fase),Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-10-12T13:25:00,T-0151,Cambio de etapa,Diseño de pantallas del portal,Verónica Cepeda,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-10-16T15:55:00,T-0151,Cambio de etapa,Diseño de pantallas del portal,Luis Ríos,En progreso,En revisión,Pasó de En progreso a En revisión
+Portal de Clientes Ferretero Jalisco,2026-10-26T15:55:00,T-0151,Entrega,Diseño de pantallas del portal,Verónica Cepeda,En revisión,Terminada,Pasó de En revisión a Terminada
+Portal de Clientes Ferretero Jalisco,2026-10-14T10:25:00,T-0152,Cambio de etapa,Inicio de sesión de clientes,Verónica Cepeda,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-10-22T12:00:00,T-0152,Cambio de etapa,Inicio de sesión de clientes,Verónica Cepeda,En progreso,En revisión,Pasó de En progreso a En revisión
+Portal de Clientes Ferretero Jalisco,2026-11-02T15:10:00,T-0152,Entrega,Inicio de sesión de clientes,Verónica Cepeda,En revisión,Terminada,Pasó de En revisión a Terminada
+Portal de Clientes Ferretero Jalisco,2026-10-21T17:40:00,T-0153,Cambio de etapa,Consulta de pedidos,Sofía Herrera,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-10-24T15:55:00,T-0153,Cambio de etapa,Consulta de pedidos,Sofía Herrera,En progreso,En revisión,Pasó de En progreso a En revisión
+Portal de Clientes Ferretero Jalisco,2026-11-01T15:00:00,T-0153,Entrega,Consulta de pedidos,Sofía Herrera,En revisión,Terminada,Pasó de En revisión a Terminada
+Portal de Clientes Ferretero Jalisco,2026-10-27T11:40:00,T-0155,Cambio de etapa,Estado de cuenta,Guillermo Núñez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-10-29T10:40:00,T-0155,Cambio de etapa,Estado de cuenta,Guillermo Núñez,En progreso,En revisión,Pasó de En progreso a En revisión
+Portal de Clientes Ferretero Jalisco,2026-11-06T14:10:00,T-0155,Entrega,Estado de cuenta,Guillermo Núñez,En revisión,Terminada,Pasó de En revisión a Terminada
+Portal de Clientes Ferretero Jalisco,2026-11-27T12:00:00,T-0157,Cambio de etapa,Pruebas del portal,Javier Guzmán,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-11-19T10:25:00,T-0159,Cambio de etapa,Diseño de pantallas del portal (segunda fase),Verónica Cepeda,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-11-19T12:55:00,T-0159,Cambio de etapa,Diseño de pantallas del portal (segunda fase),Verónica Cepeda,En progreso,En revisión,Pasó de En progreso a En revisión
+Portal de Clientes Ferretero Jalisco,2026-11-25T13:40:00,T-0161,Cambio de etapa,Consulta de pedidos (segunda fase),Sofía Herrera,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Portal de Clientes Ferretero Jalisco,2026-11-27T15:40:00,T-0161,Cambio de etapa,Consulta de pedidos (segunda fase),Sofía Herrera,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-09-21T15:10:00,T-0167,Cambio de etapa,Levantamiento de procesos de ventas,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-09-24T12:25:00,T-0167,Cambio de etapa,Levantamiento de procesos de ventas,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-09-26T15:00:00,T-0167,Entrega,Levantamiento de procesos de ventas,Ana López,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Textiles de Occidente,2026-09-18T10:10:00,T-0168,Cambio de etapa,Levantamiento de procesos de almacén,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-09-20T10:25:00,T-0168,Cambio de etapa,Levantamiento de procesos de almacén,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-09-22T14:25:00,T-0168,Entrega,Levantamiento de procesos de almacén,Ana López,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Textiles de Occidente,2026-09-20T11:40:00,T-0169,Cambio de etapa,Configurar plan de cuentas,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-09-22T13:40:00,T-0169,Cambio de etapa,Configurar plan de cuentas,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-10-16T12:10:00,T-0169,Entrega,Configurar plan de cuentas,Ana López,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Textiles de Occidente,2026-10-03T16:55:00,T-0170,Cambio de etapa,Configurar impuestos,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-10-29T13:40:00,T-0171,Cambio de etapa,Configurar diarios contables,Perla de la O,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-10-09T14:40:00,T-0172,Cambio de etapa,Configurar almacenes y ubicaciones,Gregorio Palomo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-10-17T18:10:00,T-0172,Cambio de etapa,Configurar almacenes y ubicaciones,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-10-22T16:10:00,T-0172,Entrega,Configurar almacenes y ubicaciones,Gregorio Palomo,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Textiles de Occidente,2026-10-14T10:40:00,T-0173,Cambio de etapa,Migrar catálogo de productos,Esmeralda Orellana,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-10-17T09:25:00,T-0173,Cambio de etapa,Migrar catálogo de productos,Esmeralda Orellana,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-10-28T13:00:00,T-0173,Entrega,Migrar catálogo de productos,Catalina Menéndez,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Textiles de Occidente,2026-10-15T16:10:00,T-0174,Cambio de etapa,Migrar clientes y proveedores,Catalina Menéndez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-10-28T10:55:00,T-0174,Cambio de etapa,Migrar clientes y proveedores,Catalina Menéndez,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-10-30T10:55:00,T-0174,Entrega,Migrar clientes y proveedores,Catalina Menéndez,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Textiles de Occidente,2026-10-21T09:10:00,T-0175,Cambio de etapa,Migrar saldos iniciales,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-10-21T10:00:00,T-0175,Cambio de etapa,Migrar saldos iniciales,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-10-24T12:40:00,T-0175,Entrega,Migrar saldos iniciales,Ana López,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Textiles de Occidente,2026-11-22T15:10:00,T-0176,Cambio de etapa,Configurar listas de precios,Perla de la O,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-11-07T14:55:00,T-0177,Cambio de etapa,Configurar facturación electrónica,Perla de la O,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-11-22T12:10:00,T-0177,Cambio de etapa,Configurar facturación electrónica,Perla de la O,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Textiles de Occidente,2026-11-24T17:55:00,T-0181,Cambio de etapa,Cancelación de facturas,Perla de la O,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Textiles de Occidente,2026-11-25T18:40:00,T-0181,Cambio de etapa,Cancelación de facturas,Perla de la O,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-10-28T15:00:00,T-0189,Cambio de etapa,Extracción del sistema anterior,Guillermo Núñez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-10-28T11:00:00,T-0189,Cambio de etapa,Extracción del sistema anterior,Guillermo Núñez,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-10-22T14:55:00,T-0190,Cambio de etapa,Mapeo de cuentas contables,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-01T14:25:00,T-0190,Cambio de etapa,Mapeo de cuentas contables,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-11-06T10:00:00,T-0190,Entrega,Mapeo de cuentas contables,Marta Ruiz,En revisión,Terminada,Pasó de En revisión a Terminada
+Migración Contable Dulces Tapatíos,2026-10-23T16:00:00,T-0191,Cambio de etapa,Limpieza de clientes duplicados,Guillermo Núñez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-13T13:10:00,T-0191,Cambio de etapa,Limpieza de clientes duplicados,Guillermo Núñez,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-10-24T15:25:00,T-0192,Cambio de etapa,Carga de pólizas históricas,Martha Verdugo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-10-24T17:10:00,T-0192,Cambio de etapa,Carga de pólizas históricas,Martha Verdugo,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-10-31T18:55:00,T-0192,Entrega,Carga de pólizas históricas,Martha Verdugo,En revisión,Terminada,Pasó de En revisión a Terminada
+Migración Contable Dulces Tapatíos,2026-10-29T12:10:00,T-0193,Cambio de etapa,Conciliación de saldos,Martha Verdugo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-05T16:10:00,T-0193,Cambio de etapa,Conciliación de saldos,Martha Verdugo,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-11-18T15:55:00,T-0193,Entrega,Conciliación de saldos,Martha Verdugo,En revisión,Terminada,Pasó de En revisión a Terminada
+Migración Contable Dulces Tapatíos,2026-11-04T12:40:00,T-0194,Cambio de etapa,Validación con el contador,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-09T13:40:00,T-0194,Cambio de etapa,Validación con el contador,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-11-09T10:10:00,T-0194,Entrega,Validación con el contador,Martha Verdugo,En revisión,Terminada,Pasó de En revisión a Terminada
+Migración Contable Dulces Tapatíos,2026-11-10T17:55:00,T-0195,Cambio de etapa,Extracción del sistema anterior (segunda fase),Guillermo Núñez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-19T11:10:00,T-0195,Cambio de etapa,Extracción del sistema anterior (segunda fase),Guillermo Núñez,En progreso,En revisión,Pasó de En progreso a En revisión
+Migración Contable Dulces Tapatíos,2026-11-23T09:00:00,T-0195,Entrega,Extracción del sistema anterior (segunda fase),Guillermo Núñez,En revisión,Terminada,Pasó de En revisión a Terminada
+Migración Contable Dulces Tapatíos,2026-11-25T13:00:00,T-0196,Cambio de etapa,Mapeo de cuentas contables (segunda fase),Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-26T15:00:00,T-0198,Cambio de etapa,Carga de pólizas históricas (segunda fase),Martha Verdugo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-22T09:25:00,T-0200,Cambio de etapa,Validación con el contador (segunda fase),Martha Verdugo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Migración Contable Dulces Tapatíos,2026-11-22T14:25:00,T-0200,Cambio de etapa,Validación con el contador (segunda fase),Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Soporte Anual Clínica San Javier,2026-04-03T09:55:00,T-0111,Cambio de etapa,Ticket de error en factura,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Soporte Anual Clínica San Javier,2026-02-07T15:25:00,T-0112,Cambio de etapa,Actualización de versión,Alfonso Carrión,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Soporte Anual Clínica San Javier,2026-02-16T13:00:00,T-0112,Cambio de etapa,Actualización de versión,Alfonso Carrión,En progreso,En revisión,Pasó de En progreso a En revisión
+Soporte Anual Clínica San Javier,2026-03-01T16:00:00,T-0112,Entrega,Actualización de versión,Alfonso Carrión,En revisión,Terminada,Pasó de En revisión a Terminada
+Soporte Anual Clínica San Javier,2026-03-26T10:10:00,T-0113,Cambio de etapa,Ajuste a reporte de cobranza,Verónica Cepeda,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Soporte Anual Clínica San Javier,2026-03-30T10:55:00,T-0113,Cambio de etapa,Ajuste a reporte de cobranza,Verónica Cepeda,En progreso,En revisión,Pasó de En progreso a En revisión
+Soporte Anual Clínica San Javier,2026-03-31T12:40:00,T-0113,Entrega,Ajuste a reporte de cobranza,Verónica Cepeda,En revisión,Terminada,Pasó de En revisión a Terminada
+Soporte Anual Clínica San Javier,2026-04-04T17:00:00,T-0114,Cambio de etapa,Alta de usuarios nuevos,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Soporte Anual Clínica San Javier,2026-04-10T09:55:00,T-0114,Cambio de etapa,Alta de usuarios nuevos,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Soporte Anual Clínica San Javier,2026-04-18T12:25:00,T-0114,Entrega,Alta de usuarios nuevos,Marta Ruiz,En revisión,Terminada,Pasó de En revisión a Terminada
+Soporte Anual Clínica San Javier,2026-04-22T11:10:00,T-0115,Cambio de etapa,Revisión de respaldos,Alfonso Carrión,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Soporte Anual Clínica San Javier,2026-04-26T12:10:00,T-0115,Cambio de etapa,Revisión de respaldos,Alfonso Carrión,En progreso,En revisión,Pasó de En progreso a En revisión
+Soporte Anual Clínica San Javier,2026-04-29T09:40:00,T-0115,Entrega,Revisión de respaldos,Alfonso Carrión,En revisión,Terminada,Pasó de En revisión a Terminada
+Soporte Anual Clínica San Javier,2026-06-30T17:25:00,T-0116,Cambio de etapa,Ticket de error en factura (segunda fase),Gregorio Palomo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Soporte Anual Clínica San Javier,2026-10-27T16:25:00,T-0116,Cambio de etapa,Ticket de error en factura (segunda fase),Gregorio Palomo,En progreso,En revisión,Pasó de En progreso a En revisión
+Soporte Anual Clínica San Javier,2026-07-29T18:55:00,T-0119,Cambio de etapa,Alta de usuarios nuevos (segunda fase),Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Soporte Anual Clínica San Javier,2026-08-03T17:10:00,T-0119,Cambio de etapa,Alta de usuarios nuevos (segunda fase),Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Soporte Anual Clínica San Javier,2026-08-05T14:00:00,T-0119,Entrega,Alta de usuarios nuevos (segunda fase),Marta Ruiz,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-04-10T15:40:00,T-0101,Cambio de etapa,Diseño de pantallas del portal,Catalina Menéndez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-04-13T13:00:00,T-0101,Cambio de etapa,Diseño de pantallas del portal,Catalina Menéndez,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-04-15T12:25:00,T-0101,Entrega,Diseño de pantallas del portal,Catalina Menéndez,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-04-16T18:25:00,T-0102,Cambio de etapa,Inicio de sesión de clientes,Sofía Herrera,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-04-20T15:55:00,T-0102,Cambio de etapa,Inicio de sesión de clientes,Catalina Menéndez,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-04-23T17:10:00,T-0102,Entrega,Inicio de sesión de clientes,Sofía Herrera,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-05-03T09:40:00,T-0103,Cambio de etapa,Consulta de pedidos,Juan Aguilar,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-05-05T15:40:00,T-0103,Cambio de etapa,Consulta de pedidos,Juan Aguilar,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-05-06T15:25:00,T-0103,Entrega,Consulta de pedidos,Juan Aguilar,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-05-17T16:25:00,T-0104,Cambio de etapa,Descarga de facturas,Catalina Menéndez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-05-30T15:40:00,T-0104,Cambio de etapa,Descarga de facturas,Catalina Menéndez,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-06-01T12:00:00,T-0104,Entrega,Descarga de facturas,Catalina Menéndez,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-05-22T10:40:00,T-0105,Cambio de etapa,Estado de cuenta,Sofía Herrera,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-06-08T17:10:00,T-0105,Cambio de etapa,Estado de cuenta,Juan Aguilar,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-06-13T16:10:00,T-0105,Entrega,Estado de cuenta,Sofía Herrera,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-06-03T09:10:00,T-0106,Cambio de etapa,Conexión con el ERP,Catalina Menéndez,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-06-13T09:40:00,T-0106,Cambio de etapa,Conexión con el ERP,Catalina Menéndez,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-06-19T15:00:00,T-0106,Entrega,Conexión con el ERP,Juan Aguilar,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-06-22T15:55:00,T-0107,Cambio de etapa,Pruebas del portal,Javier Guzmán,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-06-23T10:10:00,T-0107,Cambio de etapa,Pruebas del portal,Javier Guzmán,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-06-23T18:55:00,T-0107,Entrega,Pruebas del portal,Javier Guzmán,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-06-16T17:10:00,T-0108,Cambio de etapa,Publicación del portal,Juan Aguilar,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-06-17T17:00:00,T-0108,Cambio de etapa,Publicación del portal,Juan Aguilar,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-06-19T13:40:00,T-0108,Entrega,Publicación del portal,Juan Aguilar,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-06-29T10:25:00,T-0109,Cambio de etapa,Diseño de pantallas del portal (segunda fase),Juan Aguilar,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-07-02T17:25:00,T-0109,Cambio de etapa,Diseño de pantallas del portal (segunda fase),Juan Aguilar,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-07-14T18:40:00,T-0109,Entrega,Diseño de pantallas del portal (segunda fase),Juan Aguilar,En revisión,Terminada,Pasó de En revisión a Terminada
+Tienda en Línea Constructora Altamira,2026-07-05T15:25:00,T-0110,Cambio de etapa,Inicio de sesión de clientes (segunda fase),Sofía Herrera,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Tienda en Línea Constructora Altamira,2026-07-06T12:55:00,T-0110,Cambio de etapa,Inicio de sesión de clientes (segunda fase),Sofía Herrera,En progreso,En revisión,Pasó de En progreso a En revisión
+Tienda en Línea Constructora Altamira,2026-07-07T16:00:00,T-0110,Entrega,Inicio de sesión de clientes (segunda fase),Sofía Herrera,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-11-03T09:05,T-0142,Cambio de etapa,Pruebas de timbrado de facturas a crédito,Ana López,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-08-23T11:09:00,T-0122,Comentario,Levantamiento de procesos de almacén,Ana López,,,Se agendó sesión con el cliente
+Implementación ERP Ferretero Jalisco,2026-08-27T09:09:00,T-0123,Comentario,Configurar plan de cuentas,Marta Ruiz,,,Se subió la evidencia de pruebas
+Implementación ERP Ferretero Jalisco,2026-08-24T09:41:00,T-0124,Comentario,Configurar impuestos,Ana López,,,Falta información del cliente
+Implementación ERP Ferretero Jalisco,2026-08-25T11:44:00,T-0124,Comentario,Configurar impuestos,Ana López,,,El cliente pidió revisar el formato
+Implementación ERP Ferretero Jalisco,2026-08-22T11:50:00,T-0126,Comentario,Configurar almacenes y ubicaciones,Ana López,,,Falta información del cliente
+Implementación ERP Ferretero Jalisco,2026-09-03T14:43:00,T-0126,Comentario,Configurar almacenes y ubicaciones,Ana López,,,Se agendó sesión con el cliente
+Implementación ERP Ferretero Jalisco,2026-08-26T09:25:00,T-0127,Comentario,Migrar catálogo de productos,Débora Arroyo,,,El cliente pidió revisar el formato
+Implementación ERP Ferretero Jalisco,2026-08-25T15:34:00,T-0127,Comentario,Migrar catálogo de productos,Débora Arroyo,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-09-14T18:42:00,T-0128,Comentario,Migrar clientes y proveedores,Alfonso Carrión,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-09-02T17:37:00,T-0130,Comentario,Configurar listas de precios,Ana López,,,Se agendó sesión con el cliente
+Implementación ERP Ferretero Jalisco,2026-09-06T14:18:00,T-0131,Comentario,Configurar facturación electrónica,Luis Ríos,,,El cliente pidió revisar el formato
+Implementación ERP Ferretero Jalisco,2026-09-14T09:34:00,T-0131,Comentario,Configurar facturación electrónica,Luis Ríos,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-09-13T15:33:00,T-0132,Comentario,Pruebas de timbrado de facturas,Débora Arroyo,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-09-22T12:49:00,T-0133,Comentario,Complemento de pago,Débora Arroyo,,,Falta información del cliente
+Implementación ERP Ferretero Jalisco,2026-09-15T11:42:00,T-0133,Comentario,Complemento de pago,Débora Arroyo,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-09-29T17:37:00,T-0134,Comentario,Notas de crédito,Marta Ruiz,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-09-15T13:47:00,T-0134,Comentario,Notas de crédito,Marta Ruiz,,,El cliente pidió revisar el formato
+Implementación ERP Ferretero Jalisco,2026-10-05T11:00:00,T-0136,Comentario,Reporte de ventas por sucursal,Luis Ríos,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-09-22T15:19:00,T-0136,Comentario,Reporte de ventas por sucursal,Luis Ríos,,,Se agendó sesión con el cliente
+Implementación ERP Ferretero Jalisco,2026-10-15T13:24:00,T-0138,Comentario,Configurar punto de venta,Ana López,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-09-29T14:57:00,T-0139,Comentario,Conciliación bancaria,Marta Ruiz,,,Se agendó sesión con el cliente
+Implementación ERP Ferretero Jalisco,2026-10-07T18:06:00,T-0140,Comentario,Pruebas integrales,Graciela Lemus,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-10-11T18:42:00,T-0140,Comentario,Pruebas integrales,Graciela Lemus,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-10-22T13:02:00,T-0141,Comentario,Capacitación usuarios de ventas,Marta Ruiz,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-10-25T17:57:00,T-0141,Comentario,Capacitación usuarios de ventas,Marta Ruiz,,,Se agendó sesión con el cliente
+Implementación ERP Ferretero Jalisco,2026-11-11T16:32:00,T-0142,Comentario,Pruebas de timbrado de facturas a crédito,Ana López,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-11-01T11:05:00,T-0144,Comentario,Arranque en producción,Débora Arroyo,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-11-07T10:04:00,T-0145,Comentario,Levantamiento de procesos de ventas (segunda fase),Ana López,,,Se subió la evidencia de pruebas
+Implementación ERP Ferretero Jalisco,2026-10-22T09:08:00,T-0145,Comentario,Levantamiento de procesos de ventas (segunda fase),Luis Ríos,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-11-09T13:32:00,T-0146,Comentario,Levantamiento de procesos de almacén (segunda fase),Ana López,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-10-30T14:11:00,T-0146,Comentario,Levantamiento de procesos de almacén (segunda fase),Ana López,,,Se corrigió el error reportado
+Implementación ERP Ferretero Jalisco,2026-11-10T18:54:00,T-0147,Comentario,Configurar plan de cuentas (segunda fase),Graciela Lemus,,,Falta información del cliente
+Implementación ERP Ferretero Jalisco,2026-11-08T12:32:00,T-0147,Comentario,Configurar plan de cuentas (segunda fase),Graciela Lemus,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-11-03T17:41:00,T-0150,Comentario,Configurar almacenes y ubicaciones (segunda fase),Débora Arroyo,,,Se subió la evidencia de pruebas
+Implementación ERP Ferretero Jalisco,2026-11-08T09:27:00,T-0150,Comentario,Configurar almacenes y ubicaciones (segunda fase),Débora Arroyo,,,Falta información del cliente
+Portal de Clientes Ferretero Jalisco,2026-10-10T16:48:00,T-0151,Comentario,Diseño de pantallas del portal,Luis Ríos,,,Se agendó sesión con el cliente
+Portal de Clientes Ferretero Jalisco,2026-10-07T12:38:00,T-0151,Comentario,Diseño de pantallas del portal,Luis Ríos,,,Se corrigió el error reportado
+Portal de Clientes Ferretero Jalisco,2026-10-20T12:43:00,T-0152,Comentario,Inicio de sesión de clientes,Verónica Cepeda,,,El cliente pidió revisar el formato
+Portal de Clientes Ferretero Jalisco,2026-10-18T18:59:00,T-0152,Comentario,Inicio de sesión de clientes,Verónica Cepeda,,,Falta información del cliente
+Portal de Clientes Ferretero Jalisco,2026-10-15T15:45:00,T-0153,Comentario,Consulta de pedidos,Sofía Herrera,,,Se agendó sesión con el cliente
+Portal de Clientes Ferretero Jalisco,2026-10-31T13:46:00,T-0153,Comentario,Consulta de pedidos,Sofía Herrera,,,Falta información del cliente
+Portal de Clientes Ferretero Jalisco,2026-10-26T10:32:00,T-0154,Comentario,Descarga de facturas,Sofía Herrera,,,Se subió la evidencia de pruebas
+Portal de Clientes Ferretero Jalisco,2026-11-04T13:03:00,T-0154,Comentario,Descarga de facturas,Sofía Herrera,,,Se corrigió el error reportado
+Portal de Clientes Ferretero Jalisco,2026-11-11T09:30:00,T-0155,Comentario,Estado de cuenta,Guillermo Núñez,,,El cliente pidió revisar el formato
+Portal de Clientes Ferretero Jalisco,2026-10-28T12:14:00,T-0155,Comentario,Estado de cuenta,Guillermo Núñez,,,Se subió la evidencia de pruebas
+Portal de Clientes Ferretero Jalisco,2026-11-17T12:50:00,T-0156,Comentario,Conexión con el ERP,Verónica Cepeda,,,El cliente pidió revisar el formato
+Portal de Clientes Ferretero Jalisco,2026-11-17T09:03:00,T-0157,Comentario,Pruebas del portal,Javier Guzmán,,,Quedó lista para revisión
+Portal de Clientes Ferretero Jalisco,2026-11-25T13:52:00,T-0158,Comentario,Publicación del portal,Javier Guzmán,,,Se agendó sesión con el cliente
+Portal de Clientes Ferretero Jalisco,2026-11-20T12:17:00,T-0165,Comentario,Pruebas del portal (segunda fase),Javier Guzmán,,,Se agendó sesión con el cliente
+Portal de Clientes Ferretero Jalisco,2026-11-26T13:34:00,T-0166,Comentario,Publicación del portal (segunda fase),Javier Guzmán,,,Falta información del cliente
+Portal de Clientes Ferretero Jalisco,2026-11-18T12:26:00,T-0166,Comentario,Publicación del portal (segunda fase),Javier Guzmán,,,Quedó lista para revisión
+Implementación ERP Textiles de Occidente,2026-09-21T16:07:00,T-0167,Comentario,Levantamiento de procesos de ventas,Ana López,,,El cliente pidió revisar el formato
+Implementación ERP Textiles de Occidente,2026-09-17T18:20:00,T-0168,Comentario,Levantamiento de procesos de almacén,Ana López,,,Se corrigió el error reportado
+Implementación ERP Textiles de Occidente,2026-09-24T10:56:00,T-0169,Comentario,Configurar plan de cuentas,Ana López,,,Se agendó sesión con el cliente
+Implementación ERP Textiles de Occidente,2026-09-30T13:36:00,T-0169,Comentario,Configurar plan de cuentas,Ana López,,,El cliente pidió revisar el formato
+Implementación ERP Textiles de Occidente,2026-10-20T09:40:00,T-0174,Comentario,Migrar clientes y proveedores,Catalina Menéndez,,,Se subió la evidencia de pruebas
+Implementación ERP Textiles de Occidente,2026-10-25T09:32:00,T-0174,Comentario,Migrar clientes y proveedores,Catalina Menéndez,,,Se corrigió el error reportado
+Implementación ERP Textiles de Occidente,2026-11-08T13:51:00,T-0175,Comentario,Migrar saldos iniciales,Ana López,,,Quedó lista para revisión
+Implementación ERP Textiles de Occidente,2026-11-09T12:19:00,T-0176,Comentario,Configurar listas de precios,Perla de la O,,,Se subió la evidencia de pruebas
+Implementación ERP Textiles de Occidente,2026-11-17T14:14:00,T-0180,Comentario,Notas de crédito,Ana López,,,Se corrigió el error reportado
+Implementación ERP Textiles de Occidente,2026-11-27T12:12:00,T-0184,Comentario,Configurar punto de venta,Ana López,,,Se corrigió el error reportado
+Implementación ERP Textiles de Occidente,2026-11-23T15:47:00,T-0188,Comentario,Capacitación usuarios de contabilidad,Perla de la O,,,Se agendó sesión con el cliente
+Migración Contable Dulces Tapatíos,2026-10-23T16:00:00,T-0189,Comentario,Extracción del sistema anterior,Guillermo Núñez,,,Se agendó sesión con el cliente
+Migración Contable Dulces Tapatíos,2026-10-17T18:33:00,T-0189,Comentario,Extracción del sistema anterior,Guillermo Núñez,,,El cliente pidió revisar el formato
+Migración Contable Dulces Tapatíos,2026-11-03T16:50:00,T-0191,Comentario,Limpieza de clientes duplicados,Guillermo Núñez,,,El cliente pidió revisar el formato
+Migración Contable Dulces Tapatíos,2026-11-03T12:16:00,T-0192,Comentario,Carga de pólizas históricas,Martha Verdugo,,,Falta información del cliente
+Migración Contable Dulces Tapatíos,2026-11-13T18:53:00,T-0193,Comentario,Conciliación de saldos,Martha Verdugo,,,Se subió la evidencia de pruebas
+Migración Contable Dulces Tapatíos,2026-11-07T17:09:00,T-0193,Comentario,Conciliación de saldos,Martha Verdugo,,,Se subió la evidencia de pruebas
+Migración Contable Dulces Tapatíos,2026-11-04T12:15:00,T-0194,Comentario,Validación con el contador,Marta Ruiz,,,Se subió la evidencia de pruebas
+Migración Contable Dulces Tapatíos,2026-11-02T11:07:00,T-0195,Comentario,Extracción del sistema anterior (segunda fase),Guillermo Núñez,,,Se agendó sesión con el cliente
+Migración Contable Dulces Tapatíos,2026-11-07T09:40:00,T-0195,Comentario,Extracción del sistema anterior (segunda fase),Guillermo Núñez,,,Falta información del cliente
+Migración Contable Dulces Tapatíos,2026-11-07T12:30:00,T-0196,Comentario,Mapeo de cuentas contables (segunda fase),Martha Verdugo,,,Se corrigió el error reportado
+Migración Contable Dulces Tapatíos,2026-11-06T16:37:00,T-0196,Comentario,Mapeo de cuentas contables (segunda fase),Martha Verdugo,,,Se corrigió el error reportado
+Migración Contable Dulces Tapatíos,2026-11-15T15:20:00,T-0197,Comentario,Limpieza de clientes duplicados (segunda fase),Guillermo Núñez,,,Quedó lista para revisión
+Soporte Anual Clínica San Javier,2026-01-22T12:58:00,T-0111,Comentario,Ticket de error en factura,Marta Ruiz,,,Se agendó sesión con el cliente
+Soporte Anual Clínica San Javier,2026-01-14T12:25:00,T-0111,Comentario,Ticket de error en factura,Marta Ruiz,,,Se agendó sesión con el cliente
+Soporte Anual Clínica San Javier,2026-03-17T14:35:00,T-0113,Comentario,Ajuste a reporte de cobranza,Verónica Cepeda,,,El cliente pidió revisar el formato
+Soporte Anual Clínica San Javier,2026-03-13T16:42:00,T-0113,Comentario,Ajuste a reporte de cobranza,Verónica Cepeda,,,Se subió la evidencia de pruebas
+Soporte Anual Clínica San Javier,2026-04-10T11:39:00,T-0114,Comentario,Alta de usuarios nuevos,Marta Ruiz,,,Se corrigió el error reportado
+Soporte Anual Clínica San Javier,2026-04-10T16:03:00,T-0114,Comentario,Alta de usuarios nuevos,Marta Ruiz,,,Quedó lista para revisión
+Soporte Anual Clínica San Javier,2026-05-07T14:56:00,T-0115,Comentario,Revisión de respaldos,Alfonso Carrión,,,Quedó lista para revisión
+Soporte Anual Clínica San Javier,2026-04-20T16:02:00,T-0115,Comentario,Revisión de respaldos,Alfonso Carrión,,,Se subió la evidencia de pruebas
+Soporte Anual Clínica San Javier,2026-06-11T17:25:00,T-0117,Comentario,Actualización de versión (segunda fase),Alfonso Carrión,,,Falta información del cliente
+Soporte Anual Clínica San Javier,2026-07-15T16:49:00,T-0118,Comentario,Ajuste a reporte de cobranza (segunda fase),Verónica Cepeda,,,Se corrigió el error reportado
+Soporte Anual Clínica San Javier,2026-07-16T15:58:00,T-0118,Comentario,Ajuste a reporte de cobranza (segunda fase),Verónica Cepeda,,,Falta información del cliente
+Soporte Anual Clínica San Javier,2026-07-31T13:46:00,T-0119,Comentario,Alta de usuarios nuevos (segunda fase),Marta Ruiz,,,Se corrigió el error reportado
+Soporte Anual Clínica San Javier,2026-08-17T10:40:00,T-0119,Comentario,Alta de usuarios nuevos (segunda fase),Marta Ruiz,,,El cliente pidió revisar el formato
+Soporte Anual Clínica San Javier,2026-08-23T17:34:00,T-0120,Comentario,Revisión de respaldos (segunda fase),Alfonso Carrión,,,Se corrigió el error reportado
+Tienda en Línea Constructora Altamira,2026-05-02T18:35:00,T-0103,Comentario,Consulta de pedidos,Juan Aguilar,,,Se subió la evidencia de pruebas
+Tienda en Línea Constructora Altamira,2026-05-06T11:11:00,T-0104,Comentario,Descarga de facturas,Catalina Menéndez,,,Falta información del cliente
+Tienda en Línea Constructora Altamira,2026-05-30T13:53:00,T-0106,Comentario,Conexión con el ERP,Catalina Menéndez,,,El cliente pidió revisar el formato
+Tienda en Línea Constructora Altamira,2026-06-05T18:18:00,T-0106,Comentario,Conexión con el ERP,Catalina Menéndez,,,Quedó lista para revisión
+Tienda en Línea Constructora Altamira,2026-06-15T11:16:00,T-0107,Comentario,Pruebas del portal,Javier Guzmán,,,El cliente pidió revisar el formato
+Tienda en Línea Constructora Altamira,2026-07-09T13:56:00,T-0109,Comentario,Diseño de pantallas del portal (segunda fase),Juan Aguilar,,,Se subió la evidencia de pruebas
+Tienda en Línea Constructora Altamira,2026-07-18T16:14:00,T-0110,Comentario,Inicio de sesión de clientes (segunda fase),Sofía Herrera,,,El cliente pidió revisar el formato
+Tienda en Línea Constructora Altamira,2026-07-17T11:13:00,T-0110,Comentario,Inicio de sesión de clientes (segunda fase),Sofía Herrera,,,El cliente pidió revisar el formato
+Implementación ERP Ferretero Jalisco,2026-11-12T10:05,T-0142,Comentario,Pruebas de timbrado de facturas a crédito,Ana López,,,El proveedor de certificación regresó error en el complemento de pago
+Implementación ERP Ferretero Jalisco,2026-11-12T12:30,T-0142,Cambio de prioridad,Pruebas de timbrado de facturas a crédito,Carlos Mendoza,,,Prioridad de 2 a 3
+Implementación ERP Ferretero Jalisco,2026-11-12T13:15,T-0136,Comentario,Reporte de ventas por sucursal,Luis Ríos,,,Se subió la evidencia de pruebas

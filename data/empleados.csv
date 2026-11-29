@@ -1,0 +1,21 @@
+empleado_id,nombre,correo,puesto,fecha_ingreso,equipo_id,jefe_id
+EMP-001,Roberto Díaz,roberto.diaz@consultora.mx,Director general,2015-02-02,EQ-01,
+EMP-002,Carlos Mendoza,carlos.mendoza@consultora.mx,Gerente de proyectos,2017-06-12,EQ-01,EMP-001
+EMP-003,Ana López,ana.lopez@consultora.mx,Consultora funcional,2019-03-04,EQ-02,EMP-002
+EMP-004,Marta Ruiz,marta.ruiz@consultora.mx,Consultora funcional,2020-08-17,EQ-02,EMP-002
+EMP-005,Sofía Herrera,sofia.herrera@consultora.mx,Líder técnica,2018-01-15,EQ-03,EMP-002
+EMP-006,Luis Ríos,luis.rios@consultora.mx,Desarrollador,2022-05-09,EQ-03,EMP-005
+EMP-007,Débora Arroyo,debora.arroyo@consultora.mx,Consultor funcional,2023-12-19,EQ-02,EMP-002
+EMP-008,Perla de la O,perla.o@consultora.mx,Consultor funcional,2021-10-14,EQ-02,EMP-002
+EMP-009,Gregorio Palomo,gregorio.palomo@consultora.mx,Consultor funcional,2020-04-21,EQ-02,EMP-002
+EMP-010,Martha Verdugo,martha.verdugo@consultora.mx,Consultor funcional,2020-03-09,EQ-02,EMP-002
+EMP-011,Juan Aguilar,juan.aguilar@consultora.mx,Desarrollador,2024-09-25,EQ-03,EMP-005
+EMP-012,Verónica Cepeda,veronica.cepeda@consultora.mx,Desarrollador,2021-02-09,EQ-03,EMP-005
+EMP-013,Guillermo Núñez,guillermo.nunez@consultora.mx,Desarrollador,2025-06-01,EQ-03,EMP-005
+EMP-014,Catalina Menéndez,catalina.menendez@consultora.mx,Desarrollador,2021-04-21,EQ-03,EMP-005
+EMP-015,Graciela Lemus,graciela.lemus@consultora.mx,Analista de calidad,2016-01-03,EQ-04,EMP-005
+EMP-016,Javier Guzmán,javier.guzman@consultora.mx,Analista de calidad,2017-07-03,EQ-04,EMP-005
+EMP-017,Alfonso Carrión,alfonso.carrion@consultora.mx,Ingeniero de infraestructura,2018-12-10,EQ-05,EMP-005
+EMP-018,Verónica Carrera,veronica.carrera@consultora.mx,Ingeniero de infraestructura,2018-02-17,EQ-05,EMP-005
+EMP-019,Esmeralda Orellana,esmeralda.orellana@consultora.mx,Capacitador,2025-03-04,EQ-02,EMP-002
+EMP-020,Germán Ulloa,german.ulloa@consultora.mx,Líder de proyecto,2022-08-01,EQ-01,EMP-002

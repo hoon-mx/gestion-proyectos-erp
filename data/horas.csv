@@ -1,0 +1,506 @@
+correo_empleado,empleado,fecha,codigo_proyecto,proyecto,folio,tarea,horas,descripcion,facturable,tarifa_hora
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-11,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,1.0,Corrección de errores,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,3.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,4.0,Desarrollo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-11,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,4.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-11,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,1.0,Corrección de errores,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,4.0,Capacitación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,3.0,Desarrollo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-10,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,4.0,Análisis,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,3.0,Documentación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-11,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,2.0,Análisis,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-03,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,4.0,Reunión con el cliente,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,2.0,Desarrollo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-04,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,2.0,Corrección de errores,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0121,Levantamiento de procesos de ventas,1.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-13,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,1.0,Pruebas,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-08-19,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,2.0,Documentación,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-10,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,4.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,2.0,Configuración en Odoo,False,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-08-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,4.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,2.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,3.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,2.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-10,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0122,Levantamiento de procesos de almacén,2.0,Documentación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-25,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0123,Configurar plan de cuentas,4.0,Configuración en Odoo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0123,Configurar plan de cuentas,4.0,Reunión con el cliente,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-09-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0123,Configurar plan de cuentas,2.0,Configuración en Odoo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-27,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0125,Configurar diarios contables,1.0,Capacitación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-09-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0125,Configurar diarios contables,3.0,Capacitación,False,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-09-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0125,Configurar diarios contables,2.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-17,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0125,Configurar diarios contables,2.0,Desarrollo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-27,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-21,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Corrección de errores,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-25,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-21,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,4.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,3.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-20,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,1.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-21,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Desarrollo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-21,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,3.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,1.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,4.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-04,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Configuración en Odoo,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-04,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,4.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-24,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0126,Configurar almacenes y ubicaciones,2.0,Configuración en Odoo,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-08-27,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0127,Migrar catálogo de productos,2.0,Pruebas,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0127,Migrar catálogo de productos,4.0,Reunión con el cliente,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-08-31,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0127,Migrar catálogo de productos,1.0,Desarrollo,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-08,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0128,Migrar clientes y proveedores,2.0,Configuración en Odoo,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-21,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0128,Migrar clientes y proveedores,3.0,Pruebas,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-08-25,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0128,Migrar clientes y proveedores,1.0,Configuración en Odoo,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0128,Migrar clientes y proveedores,1.0,Capacitación,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-08-28,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0128,Migrar clientes y proveedores,2.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,3.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,1.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,4.0,Configuración en Odoo,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,2.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-31,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,3.0,Documentación,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-08-31,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,2.0,Desarrollo,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,4.0,Pruebas,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-04,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,2.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,1.0,Capacitación,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,4.0,Pruebas,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-09-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0129,Migrar saldos iniciales,1.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,4.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,1.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,2.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-01,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,4.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,2.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,1.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,4.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,2.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,1.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-17,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0130,Configurar listas de precios,2.0,Configuración en Odoo,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-04,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0131,Configurar facturación electrónica,1.0,Capacitación,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0131,Configurar facturación electrónica,4.0,Desarrollo,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-08,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0131,Configurar facturación electrónica,1.0,Documentación,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0132,Pruebas de timbrado de facturas,1.0,Pruebas,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-25,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0132,Pruebas de timbrado de facturas,1.0,Análisis,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-11,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0132,Pruebas de timbrado de facturas,3.0,Análisis,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0132,Pruebas de timbrado de facturas,3.0,Capacitación,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-30,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0132,Pruebas de timbrado de facturas,2.0,Pruebas,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-25,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0132,Pruebas de timbrado de facturas,3.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-21,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0133,Complemento de pago,1.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0133,Complemento de pago,4.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-11,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0133,Complemento de pago,2.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-11,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0133,Complemento de pago,4.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0133,Complemento de pago,2.0,Desarrollo,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-09-22,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0133,Complemento de pago,1.0,Reunión con el cliente,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-09-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0134,Notas de crédito,2.0,Capacitación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-09-16,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0134,Notas de crédito,2.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-09-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0134,Notas de crédito,2.0,Desarrollo,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,2.0,Configuración en Odoo,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-30,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,4.0,Documentación,False,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,2.0,Documentación,False,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,2.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-28,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,2.0,Revisión con el equipo,False,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,1.0,Reunión con el cliente,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-25,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,3.0,Capacitación,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-21,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,1.0,Desarrollo,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-09-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0135,Cancelación de facturas,2.0,Corrección de errores,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-11-19,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,2.0,Pruebas,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-11-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,3.0,Capacitación,False,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-15,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,1.0,Pruebas,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-11-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,4.0,Análisis,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-11-17,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,2.0,Pruebas,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,2.0,Capacitación,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-15,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,2.0,Capacitación,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,2.0,Desarrollo,True,950.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-20,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0136,Reporte de ventas por sucursal,1.0,Corrección de errores,True,950.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-10-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0137,Integración con terminal bancaria,2.0,Análisis,True,950.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-09-28,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0137,Integración con terminal bancaria,3.0,Configuración en Odoo,True,950.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-09-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0137,Integración con terminal bancaria,3.0,Configuración en Odoo,True,950.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-09-28,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0137,Integración con terminal bancaria,3.0,Capacitación,True,950.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-10-05,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0137,Integración con terminal bancaria,1.0,Análisis,False,950.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-09-28,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0137,Integración con terminal bancaria,2.0,Desarrollo,True,950.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-09-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0137,Integración con terminal bancaria,2.0,Corrección de errores,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0138,Configurar punto de venta,2.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0138,Configurar punto de venta,3.0,Reunión con el cliente,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0138,Configurar punto de venta,1.0,Corrección de errores,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-16,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0138,Configurar punto de venta,2.0,Revisión con el equipo,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0138,Configurar punto de venta,3.0,Análisis,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-16,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0138,Configurar punto de venta,1.0,Capacitación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0139,Conciliación bancaria,3.0,Capacitación,False,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0139,Conciliación bancaria,4.0,Revisión con el equipo,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-08,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,2.0,Desarrollo,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-16,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,3.0,Revisión con el equipo,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-19,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Revisión con el equipo,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,3.0,Reunión con el cliente,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-08,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,2.0,Análisis,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-19,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,3.0,Revisión con el equipo,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-15,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,2.0,Corrección de errores,False,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-16,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Revisión con el equipo,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Análisis,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-08,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,2.0,Reunión con el cliente,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-05,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Análisis,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Capacitación,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Capacitación,False,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,2.0,Corrección de errores,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-07,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Análisis,False,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,2.0,Reunión con el cliente,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,3.0,Corrección de errores,True,950.0
+graciela.lemus@consultora.mx,Graciela Lemus,2026-10-02,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0140,Pruebas integrales,1.0,Desarrollo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,3.0,Análisis,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,2.0,Documentación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-15,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,4.0,Pruebas,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-13,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,4.0,Pruebas,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-15,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,4.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,1.0,Configuración en Odoo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-15,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,2.0,Capacitación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-08,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,2.0,Desarrollo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-05,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,3.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,4.0,Desarrollo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-08,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,1.0,Corrección de errores,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,2.0,Análisis,False,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-05,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,3.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0141,Capacitación usuarios de ventas,1.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,2.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-03,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,1.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,3.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,2.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-30,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,2.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-24,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,2.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-26,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,3.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-03,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,2.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-10,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0142,Pruebas de timbrado de facturas a crédito,1.0,Documentación,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-10-16,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,3.0,Análisis,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-10-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,1.0,Corrección de errores,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-10-19,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,1.0,Documentación,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-10-23,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,1.0,Configuración en Odoo,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-10-19,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,3.0,Pruebas,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-10-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,3.0,Análisis,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-11-10,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,2.0,Configuración en Odoo,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-11-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,4.0,Documentación,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-11-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,2.0,Pruebas,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-10-14,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,2.0,Análisis,True,950.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-11-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0143,Servidor de producción,1.0,Revisión con el equipo,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-25,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0144,Arranque en producción,3.0,Revisión con el equipo,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0144,Arranque en producción,3.0,Revisión con el equipo,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-30,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0144,Arranque en producción,3.0,Documentación,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-06,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0144,Arranque en producción,1.0,Documentación,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-03,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0146,Levantamiento de procesos de almacén (segunda fase),1.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-10,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0146,Levantamiento de procesos de almacén (segunda fase),3.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0146,Levantamiento de procesos de almacén (segunda fase),3.0,Configuración en Odoo,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-04,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0146,Levantamiento de procesos de almacén (segunda fase),4.0,Reunión con el cliente,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-12,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0146,Levantamiento de procesos de almacén (segunda fase),3.0,Configuración en Odoo,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-28,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0146,Levantamiento de procesos de almacén (segunda fase),1.0,Pruebas,False,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-29,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0146,Levantamiento de procesos de almacén (segunda fase),1.0,Corrección de errores,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-13,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0148,Configurar impuestos (segunda fase),1.0,Pruebas,False,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-13,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0148,Configurar impuestos (segunda fase),2.0,Documentación,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-11-10,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0148,Configurar impuestos (segunda fase),3.0,Capacitación,True,950.0
+debora.arroyo@consultora.mx,Débora Arroyo,2026-10-30,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0148,Configurar impuestos (segunda fase),1.0,Análisis,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-09,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0149,Configurar diarios contables (segunda fase),3.0,Documentación,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-17,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0149,Configurar diarios contables (segunda fase),3.0,Revisión con el equipo,True,950.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-18,PRJ-2026-001,Implementación ERP Ferretero Jalisco,T-0149,Configurar diarios contables (segunda fase),2.0,Capacitación,True,950.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-26,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,1.0,Desarrollo,True,900.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-20,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,1.0,Configuración en Odoo,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-14,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,1.0,Pruebas,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-21,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,2.0,Reunión con el cliente,True,900.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-08,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,4.0,Reunión con el cliente,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-07,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,3.0,Reunión con el cliente,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-16,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,4.0,Pruebas,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-16,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,4.0,Pruebas,True,900.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-22,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,1.0,Configuración en Odoo,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-20,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,4.0,Reunión con el cliente,True,900.0
+luis.rios@consultora.mx,Luis Ríos,2026-10-23,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,4.0,Configuración en Odoo,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-12,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0151,Diseño de pantallas del portal,1.0,Pruebas,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-11-10,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0152,Inicio de sesión de clientes,4.0,Corrección de errores,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-23,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0152,Inicio de sesión de clientes,2.0,Capacitación,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-11-10,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0152,Inicio de sesión de clientes,3.0,Revisión con el equipo,False,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-19,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0152,Inicio de sesión de clientes,4.0,Revisión con el equipo,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-28,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0152,Inicio de sesión de clientes,3.0,Revisión con el equipo,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-10-14,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0152,Inicio de sesión de clientes,2.0,Reunión con el cliente,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-19,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,2.0,Corrección de errores,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-28,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,2.0,Configuración en Odoo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-23,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,2.0,Análisis,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-23,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,2.0,Configuración en Odoo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-11-04,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,1.0,Pruebas,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-20,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,4.0,Documentación,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-20,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,3.0,Desarrollo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-15,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,4.0,Desarrollo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-11-02,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,2.0,Capacitación,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-19,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,4.0,Análisis,False,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-20,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,4.0,Revisión con el equipo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-10-16,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0153,Consulta de pedidos,2.0,Corrección de errores,True,900.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-29,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0155,Estado de cuenta,2.0,Configuración en Odoo,True,900.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-28,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0155,Estado de cuenta,2.0,Revisión con el equipo,False,900.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-02,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0155,Estado de cuenta,2.0,Reunión con el cliente,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-11-10,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0157,Pruebas del portal,4.0,Pruebas,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-11-12,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0157,Pruebas del portal,4.0,Revisión con el equipo,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-11-12,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0157,Pruebas del portal,1.0,Corrección de errores,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-11-20,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0157,Pruebas del portal,4.0,Pruebas,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-11-04,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0157,Pruebas del portal,2.0,Análisis,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-11-17,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0157,Pruebas del portal,2.0,Análisis,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-11-24,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0159,Diseño de pantallas del portal (segunda fase),4.0,Análisis,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-11-16,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0159,Diseño de pantallas del portal (segunda fase),1.0,Análisis,True,900.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-11-16,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0159,Diseño de pantallas del portal (segunda fase),1.0,Desarrollo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-11-26,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0161,Consulta de pedidos (segunda fase),1.0,Corrección de errores,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-11-27,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0161,Consulta de pedidos (segunda fase),2.0,Corrección de errores,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-11-26,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0161,Consulta de pedidos (segunda fase),2.0,Desarrollo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-11-27,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0161,Consulta de pedidos (segunda fase),2.0,Desarrollo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-11-25,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,T-0161,Consulta de pedidos (segunda fase),1.0,Reunión con el cliente,True,900.0
+ana.lopez@consultora.mx,Ana López,2026-09-21,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,4.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-07,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,4.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-16,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,2.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-07,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,1.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-11,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,1.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-09,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,1.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-08,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,2.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-16,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,2.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-15,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,1.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-08,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,4.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-22,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0167,Levantamiento de procesos de ventas,2.0,Desarrollo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-21,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,2.0,Capacitación,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-22,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,3.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-23,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,3.0,Capacitación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-15,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,1.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-18,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,2.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-21,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,1.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-23,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,2.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-16,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,2.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-24,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,4.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-21,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0168,Levantamiento de procesos de almacén,1.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-25,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0169,Configurar plan de cuentas,4.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-02,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0169,Configurar plan de cuentas,1.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-06,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0169,Configurar plan de cuentas,2.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-01,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0169,Configurar plan de cuentas,1.0,Desarrollo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-14,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0169,Configurar plan de cuentas,3.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-09-28,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0169,Configurar plan de cuentas,1.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-16,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0169,Configurar plan de cuentas,1.0,Revisión con el equipo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-13,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0170,Configurar impuestos,4.0,Desarrollo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-08,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0170,Configurar impuestos,1.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-13,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0170,Configurar impuestos,1.0,Capacitación,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-11-17,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0170,Configurar impuestos,1.0,Corrección de errores,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-10-02,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0171,Configurar diarios contables,2.0,Corrección de errores,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-10-29,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0171,Configurar diarios contables,2.0,Análisis,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-10-26,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0171,Configurar diarios contables,2.0,Reunión con el cliente,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-10-19,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0171,Configurar diarios contables,3.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-20,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0172,Configurar almacenes y ubicaciones,1.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-05,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0172,Configurar almacenes y ubicaciones,1.0,Reunión con el cliente,False,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-19,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0172,Configurar almacenes y ubicaciones,2.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-22,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0172,Configurar almacenes y ubicaciones,3.0,Pruebas,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-12,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0172,Configurar almacenes y ubicaciones,3.0,Configuración en Odoo,True,950.0
+gregorio.palomo@consultora.mx,Gregorio Palomo,2026-10-29,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0172,Configurar almacenes y ubicaciones,1.0,Análisis,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-22,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0173,Migrar catálogo de productos,1.0,Reunión con el cliente,False,950.0
+esmeralda.orellana@consultora.mx,Esmeralda Orellana,2026-10-22,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0173,Migrar catálogo de productos,2.0,Desarrollo,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-19,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0173,Migrar catálogo de productos,2.0,Desarrollo,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-22,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0173,Migrar catálogo de productos,4.0,Corrección de errores,True,950.0
+esmeralda.orellana@consultora.mx,Esmeralda Orellana,2026-10-27,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0173,Migrar catálogo de productos,4.0,Reunión con el cliente,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-12,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0173,Migrar catálogo de productos,1.0,Análisis,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-19,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,2.0,Pruebas,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-23,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,1.0,Capacitación,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-11-05,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,4.0,Revisión con el equipo,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-27,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,2.0,Reunión con el cliente,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-23,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,1.0,Pruebas,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-11-05,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,4.0,Revisión con el equipo,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-10-29,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,2.0,Desarrollo,True,950.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-11-05,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0174,Migrar clientes y proveedores,3.0,Desarrollo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-23,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,2.0,Análisis,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-23,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,2.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-26,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,3.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-28,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,2.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-20,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,4.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-28,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,2.0,Configuración en Odoo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-28,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,1.0,Reunión con el cliente,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-27,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,1.0,Desarrollo,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-28,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,1.0,Corrección de errores,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-26,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,2.0,Documentación,True,950.0
+ana.lopez@consultora.mx,Ana López,2026-10-26,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0175,Migrar saldos iniciales,1.0,Documentación,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-10-30,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0176,Configurar listas de precios,2.0,Corrección de errores,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-09,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0176,Configurar listas de precios,2.0,Pruebas,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-09,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0176,Configurar listas de precios,3.0,Desarrollo,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-11,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0177,Configurar facturación electrónica,3.0,Pruebas,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-02,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0177,Configurar facturación electrónica,1.0,Revisión con el equipo,False,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-02,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0177,Configurar facturación electrónica,3.0,Capacitación,True,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-03,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0177,Configurar facturación electrónica,2.0,Revisión con el equipo,False,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-27,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0181,Cancelación de facturas,3.0,Revisión con el equipo,False,950.0
+perla.o@consultora.mx,Perla de la O,2026-11-27,PRJ-2026-003,Implementación ERP Textiles de Occidente,T-0181,Cancelación de facturas,3.0,Corrección de errores,True,950.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-27,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,2.0,Pruebas,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,2.0,Reunión con el cliente,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,1.0,Análisis,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-28,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,2.0,Análisis,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,2.0,Corrección de errores,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-06,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,3.0,Configuración en Odoo,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,2.0,Pruebas,False,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-30,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,1.0,Reunión con el cliente,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-20,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,3.0,Capacitación,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-19,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,3.0,Pruebas,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-22,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0189,Extracción del sistema anterior,3.0,Corrección de errores,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-15,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,2.0,Pruebas,False,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-09,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,4.0,Reunión con el cliente,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-11,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,2.0,Desarrollo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-27,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,2.0,Desarrollo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-10,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,3.0,Corrección de errores,False,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-19,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,2.0,Desarrollo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-09,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,2.0,Capacitación,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-13,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,1.0,Desarrollo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-05,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0190,Mapeo de cuentas contables,1.0,Corrección de errores,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-22,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,3.0,Desarrollo,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-21,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,3.0,Reunión con el cliente,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-23,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,1.0,Desarrollo,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-23,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,2.0,Análisis,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-28,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,4.0,Capacitación,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,1.0,Reunión con el cliente,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-20,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,2.0,Reunión con el cliente,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-10-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0191,Limpieza de clientes duplicados,1.0,Corrección de errores,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-28,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,4.0,Desarrollo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,4.0,Configuración en Odoo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,3.0,Análisis,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-22,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,1.0,Análisis,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-02,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,4.0,Reunión con el cliente,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-27,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,1.0,Configuración en Odoo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,4.0,Revisión con el equipo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-22,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,2.0,Configuración en Odoo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-23,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,1.0,Documentación,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-22,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,1.0,Capacitación,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,1.0,Análisis,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,4.0,Análisis,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,2.0,Pruebas,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-30,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,1.0,Análisis,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-28,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0192,Carga de pólizas históricas,1.0,Corrección de errores,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-10,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0193,Conciliación de saldos,3.0,Reunión con el cliente,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0193,Conciliación de saldos,3.0,Análisis,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-03,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0193,Conciliación de saldos,1.0,Documentación,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-02,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,2.0,Revisión con el equipo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-10,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,2.0,Revisión con el equipo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-06,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,4.0,Pruebas,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-10-29,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,1.0,Revisión con el equipo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-11,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,4.0,Desarrollo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-02,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,2.0,Configuración en Odoo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-04,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,3.0,Pruebas,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-10-30,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,1.0,Reunión con el cliente,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-11,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0194,Validación con el contador,2.0,Análisis,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-09,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0195,Extracción del sistema anterior (segunda fase),4.0,Corrección de errores,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-04,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0195,Extracción del sistema anterior (segunda fase),1.0,Capacitación,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-09,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0195,Extracción del sistema anterior (segunda fase),2.0,Documentación,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-23,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0196,Mapeo de cuentas contables (segunda fase),2.0,Reunión con el cliente,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-25,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0196,Mapeo de cuentas contables (segunda fase),3.0,Análisis,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-23,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0198,Carga de pólizas históricas (segunda fase),2.0,Documentación,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-17,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0198,Carga de pólizas históricas (segunda fase),1.0,Capacitación,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-27,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0198,Carga de pólizas históricas (segunda fase),1.0,Reunión con el cliente,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-20,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0198,Carga de pólizas históricas (segunda fase),4.0,Desarrollo,True,850.0
+guillermo.nunez@consultora.mx,Guillermo Núñez,2026-11-17,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0198,Carga de pólizas históricas (segunda fase),2.0,Documentación,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-23,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0198,Carga de pólizas históricas (segunda fase),2.0,Capacitación,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-24,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0198,Carga de pólizas históricas (segunda fase),1.0,Pruebas,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-20,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0200,Validación con el contador (segunda fase),3.0,Revisión con el equipo,False,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-27,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0200,Validación con el contador (segunda fase),1.0,Configuración en Odoo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-23,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0200,Validación con el contador (segunda fase),2.0,Documentación,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-11-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0200,Validación con el contador (segunda fase),2.0,Corrección de errores,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-26,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0200,Validación con el contador (segunda fase),2.0,Reunión con el cliente,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-25,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0200,Validación con el contador (segunda fase),3.0,Desarrollo,True,850.0
+martha.verdugo@consultora.mx,Martha Verdugo,2026-11-24,PRJ-2026-004,Migración Contable Dulces Tapatíos,T-0200,Validación con el contador (segunda fase),2.0,Revisión con el equipo,True,850.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-01-23,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0111,Ticket de error en factura,2.0,Documentación,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-01-22,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0111,Ticket de error en factura,1.0,Configuración en Odoo,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-01-23,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0111,Ticket de error en factura,2.0,Configuración en Odoo,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-02-12,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0112,Actualización de versión,2.0,Capacitación,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-02-12,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0112,Actualización de versión,2.0,Desarrollo,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-02-10,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0112,Actualización de versión,3.0,Configuración en Odoo,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-02-13,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0112,Actualización de versión,2.0,Capacitación,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-03-03,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0112,Actualización de versión,3.0,Pruebas,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-03-03,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0112,Actualización de versión,2.0,Pruebas,False,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-12,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,2.0,Corrección de errores,False,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-16,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,2.0,Desarrollo,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-04-02,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,4.0,Desarrollo,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-23,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,2.0,Corrección de errores,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-25,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,3.0,Pruebas,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-18,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,1.0,Reunión con el cliente,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-16,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,4.0,Reunión con el cliente,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-30,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,3.0,Pruebas,False,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-27,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,3.0,Corrección de errores,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-05,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,1.0,Corrección de errores,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-06,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,4.0,Desarrollo,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-03-27,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,3.0,Pruebas,True,800.0
+veronica.cepeda@consultora.mx,Verónica Cepeda,2026-04-01,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0113,Ajuste a reporte de cobranza,1.0,Corrección de errores,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-04-15,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0114,Alta de usuarios nuevos,3.0,Configuración en Odoo,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-04-08,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0114,Alta de usuarios nuevos,1.0,Capacitación,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-04-21,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0114,Alta de usuarios nuevos,2.0,Corrección de errores,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-04-17,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0114,Alta de usuarios nuevos,1.0,Documentación,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-04-27,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0115,Revisión de respaldos,3.0,Revisión con el equipo,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-04-20,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0115,Revisión de respaldos,3.0,Configuración en Odoo,True,800.0
+alfonso.carrion@consultora.mx,Alfonso Carrión,2026-04-27,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0115,Revisión de respaldos,3.0,Documentación,True,800.0
+gregorio.palomo@consultora.mx,Gregorio Palomo,2026-05-29,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0116,Ticket de error en factura (segunda fase),3.0,Documentación,True,800.0
+gregorio.palomo@consultora.mx,Gregorio Palomo,2026-05-29,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0116,Ticket de error en factura (segunda fase),4.0,Documentación,True,800.0
+gregorio.palomo@consultora.mx,Gregorio Palomo,2026-06-18,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0116,Ticket de error en factura (segunda fase),1.0,Reunión con el cliente,False,800.0
+gregorio.palomo@consultora.mx,Gregorio Palomo,2026-06-11,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0116,Ticket de error en factura (segunda fase),2.0,Documentación,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-20,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0119,Alta de usuarios nuevos (segunda fase),2.0,Capacitación,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-14,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0119,Alta de usuarios nuevos (segunda fase),2.0,Documentación,False,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-04,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0119,Alta de usuarios nuevos (segunda fase),2.0,Configuración en Odoo,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-08-21,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0119,Alta de usuarios nuevos (segunda fase),2.0,Corrección de errores,True,800.0
+marta.ruiz@consultora.mx,Marta Ruiz,2026-07-29,PRJ-2026-005,Soporte Anual Clínica San Javier,T-0119,Alta de usuarios nuevos (segunda fase),2.0,Reunión con el cliente,True,800.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-14,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,4.0,Corrección de errores,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-15,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,4.0,Documentación,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,1.0,Pruebas,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,2.0,Análisis,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,1.0,Configuración en Odoo,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-14,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,3.0,Análisis,False,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-17,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,3.0,Revisión con el equipo,False,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-09,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,3.0,Documentación,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-15,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,2.0,Documentación,False,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-15,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0101,Diseño de pantallas del portal,1.0,Configuración en Odoo,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-27,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,4.0,Desarrollo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-04-24,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,3.0,Configuración en Odoo,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-24,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,3.0,Documentación,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-27,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,2.0,Pruebas,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-04-28,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,2.0,Reunión con el cliente,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-04-27,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,3.0,Configuración en Odoo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-04-21,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,1.0,Desarrollo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-04-22,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0102,Inicio de sesión de clientes,1.0,Análisis,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-04-30,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,3.0,Análisis,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-04-27,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,2.0,Documentación,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-05-05,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,2.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-04-29,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,2.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-05-05,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,3.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-04-28,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,4.0,Análisis,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-04-28,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,4.0,Reunión con el cliente,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-04-28,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,1.0,Corrección de errores,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-05-06,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0103,Consulta de pedidos,1.0,Reunión con el cliente,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-06-04,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0104,Descarga de facturas,2.0,Documentación,False,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-06-01,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0104,Descarga de facturas,2.0,Configuración en Odoo,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-06-03,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0104,Descarga de facturas,3.0,Corrección de errores,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-05-19,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0104,Descarga de facturas,2.0,Desarrollo,True,900.0
+catalina.menendez@consultora.mx,Catalina Menéndez,2026-05-22,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0104,Descarga de facturas,2.0,Reunión con el cliente,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-06-05,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0105,Estado de cuenta,4.0,Revisión con el equipo,False,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-10,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0105,Estado de cuenta,2.0,Configuración en Odoo,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-02,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0105,Estado de cuenta,1.0,Reunión con el cliente,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-05,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0106,Conexión con el ERP,1.0,Corrección de errores,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-17,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0106,Conexión con el ERP,4.0,Desarrollo,False,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-05-28,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0106,Conexión con el ERP,3.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-05-27,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0106,Conexión con el ERP,1.0,Corrección de errores,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-06-23,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0107,Pruebas del portal,2.0,Capacitación,False,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-06-10,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0107,Pruebas del portal,2.0,Documentación,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-06-19,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0107,Pruebas del portal,2.0,Pruebas,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-06-16,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0107,Pruebas del portal,4.0,Pruebas,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-06-22,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0107,Pruebas del portal,2.0,Revisión con el equipo,True,900.0
+javier.guzman@consultora.mx,Javier Guzmán,2026-06-05,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0107,Pruebas del portal,3.0,Análisis,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-18,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,1.0,Capacitación,False,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-24,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,3.0,Capacitación,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-18,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,2.0,Configuración en Odoo,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-19,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,2.0,Corrección de errores,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-26,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,4.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-25,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,2.0,Desarrollo,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-16,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,2.0,Reunión con el cliente,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-16,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,3.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-17,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,2.0,Capacitación,False,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-22,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,4.0,Revisión con el equipo,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-18,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,4.0,Capacitación,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-19,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,1.0,Capacitación,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-18,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0108,Publicación del portal,1.0,Revisión con el equipo,False,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-06-30,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),2.0,Configuración en Odoo,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-03,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),2.0,Reunión con el cliente,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-13,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),4.0,Reunión con el cliente,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),1.0,Desarrollo,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),4.0,Análisis,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),3.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-13,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),1.0,Configuración en Odoo,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-02,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),2.0,Capacitación,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-09,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),3.0,Pruebas,True,900.0
+juan.aguilar@consultora.mx,Juan Aguilar,2026-07-07,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0109,Diseño de pantallas del portal (segunda fase),1.0,Revisión con el equipo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-07-06,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0110,Inicio de sesión de clientes (segunda fase),1.0,Pruebas,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-07-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0110,Inicio de sesión de clientes (segunda fase),1.0,Configuración en Odoo,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-07-13,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0110,Inicio de sesión de clientes (segunda fase),2.0,Reunión con el cliente,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-07-09,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0110,Inicio de sesión de clientes (segunda fase),2.0,Revisión con el equipo,False,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-07-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0110,Inicio de sesión de clientes (segunda fase),1.0,Capacitación,False,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-07-15,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0110,Inicio de sesión de clientes (segunda fase),1.0,Documentación,True,900.0
+sofia.herrera@consultora.mx,Sofía Herrera,2026-07-08,PRJ-2026-006,Tienda en Línea Constructora Altamira,T-0110,Inicio de sesión de clientes (segunda fase),2.0,Desarrollo,True,900.0

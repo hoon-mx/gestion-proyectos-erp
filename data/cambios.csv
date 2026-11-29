@@ -1,0 +1,256 @@
+folio,codigo_proyecto,proyecto,fecha_cambio,campo_modificado,valor_anterior,valor_nuevo,empleado
+T-0121,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-03T10:25:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0121,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-04T09:25:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0121,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-06T18:25:00,etapa,En revisión,Terminada,Marta Ruiz
+T-0121,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-09T17:39,prioridad,2,3,Carlos Mendoza
+T-0122,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-07T15:55:00,etapa,Por hacer,En progreso,Ana López
+T-0122,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-09T14:25:00,etapa,En progreso,En revisión,Débora Arroyo
+T-0122,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-13T16:40:00,etapa,En revisión,Terminada,Débora Arroyo
+T-0122,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-16T09:19,fecha_limite,2026-08-12,2026-08-19,Carlos Mendoza
+T-0123,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-21T14:00:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0123,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-30T17:40:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0123,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-03T16:23,fecha_limite,2026-08-29,2026-09-05,Carlos Mendoza
+T-0123,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-12T13:04,prioridad,2,1,Carlos Mendoza
+T-0125,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-16T17:10:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0125,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-22T10:25:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0125,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-02T16:55:00,etapa,En revisión,Terminada,Marta Ruiz
+T-0126,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-21T17:25:00,etapa,Por hacer,En progreso,Ana López
+T-0126,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-22T16:40:00,etapa,En progreso,En revisión,Ana López
+T-0126,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-03T16:10:00,etapa,En revisión,Terminada,Ana López
+T-0127,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-24T14:10:00,etapa,Por hacer,En progreso,Débora Arroyo
+T-0127,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-15T14:55:00,etapa,En progreso,En revisión,Débora Arroyo
+T-0127,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-15T14:40:00,etapa,En revisión,Terminada,Débora Arroyo
+T-0128,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-27T09:40:00,etapa,Por hacer,En progreso,Alfonso Carrión
+T-0128,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-02T15:25:00,etapa,En progreso,En revisión,Alfonso Carrión
+T-0128,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-22T11:00:00,etapa,En revisión,Terminada,Alfonso Carrión
+T-0128,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-19T05:10,fecha_limite,2026-09-17,2026-09-22,Carlos Mendoza
+T-0128,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-01T05:22,prioridad,2,3,Carlos Mendoza
+T-0129,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-29T15:10:00,etapa,Por hacer,En progreso,Ana López
+T-0129,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-08-31T16:00:00,etapa,En progreso,En revisión,Alfonso Carrión
+T-0129,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-02T13:25:00,etapa,En revisión,Terminada,Alfonso Carrión
+T-0129,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-09T09:25,prioridad,2,3,Carlos Mendoza
+T-0130,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-03T17:40:00,etapa,Por hacer,En progreso,Ana López
+T-0130,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-07T16:00:00,etapa,En progreso,En revisión,Ana López
+T-0130,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-21T10:00:00,etapa,En revisión,Terminada,Ana López
+T-0130,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-26T11:16,fecha_limite,2026-09-26,2026-10-03,Carlos Mendoza
+T-0131,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-04T12:10:00,etapa,Por hacer,En progreso,Luis Ríos
+T-0131,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-24T12:10:00,etapa,En progreso,En revisión,Luis Ríos
+T-0131,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-27T09:00:00,etapa,En revisión,Terminada,Luis Ríos
+T-0132,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-12T12:10:00,etapa,Por hacer,En progreso,Débora Arroyo
+T-0132,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-16T12:55:00,etapa,En progreso,En revisión,Débora Arroyo
+T-0132,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-19T18:10:00,etapa,En revisión,Terminada,Débora Arroyo
+T-0132,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-25T14:01,fecha_limite,2026-09-27,2026-10-04,Carlos Mendoza
+T-0133,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-15T12:00:00,etapa,Por hacer,En progreso,Ana López
+T-0133,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-20T16:25:00,etapa,En progreso,En revisión,Débora Arroyo
+T-0133,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-22T13:10:00,etapa,En revisión,Terminada,Débora Arroyo
+T-0134,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-16T18:00:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0134,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-17T12:55:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0134,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-21T16:55:00,etapa,En revisión,Terminada,Marta Ruiz
+T-0134,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-18T02:47,fecha_limite,2026-09-19,2026-09-29,Carlos Mendoza
+T-0134,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-26T05:10,prioridad,2,1,Carlos Mendoza
+T-0135,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-19T16:10:00,etapa,Por hacer,En progreso,Ana López
+T-0135,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-22T13:10:00,etapa,En progreso,En revisión,Luis Ríos
+T-0135,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-29T13:10:00,etapa,En revisión,Terminada,Luis Ríos
+T-0136,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-19T14:40:00,etapa,Por hacer,En progreso,Luis Ríos
+T-0136,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-07T15:55,fecha_limite,2026-11-20,2026-11-25,Carlos Mendoza
+T-0136,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-15T22:01,prioridad,2,2,Carlos Mendoza
+T-0137,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-26T10:00:00,etapa,Por hacer,En progreso,Juan Aguilar
+T-0137,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-29T12:00:00,etapa,En progreso,En revisión,Juan Aguilar
+T-0137,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-29T17:55:00,etapa,En revisión,Terminada,Juan Aguilar
+T-0138,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-09-26T09:10:00,etapa,Por hacer,En progreso,Débora Arroyo
+T-0138,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-13T14:10:00,etapa,En progreso,En revisión,Ana López
+T-0138,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-14T10:00:00,etapa,En revisión,Terminada,Débora Arroyo
+T-0138,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-15T03:51,fecha_limite,2026-10-25,2026-10-30,Carlos Mendoza
+T-0138,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-20T15:02,prioridad,2,2,Carlos Mendoza
+T-0139,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-07T09:25:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0139,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-12T09:20,etapa,En progreso,En revisión,Marta Ruiz
+T-0140,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-05T18:40:00,etapa,Por hacer,En progreso,Graciela Lemus
+T-0140,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-18T11:10:00,etapa,En progreso,En revisión,Graciela Lemus
+T-0140,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-18T15:55:00,etapa,En revisión,Terminada,Graciela Lemus
+T-0141,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-07T09:00:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0141,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-13T11:00:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0141,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-15T17:55:00,etapa,En revisión,Terminada,Marta Ruiz
+T-0143,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-17T12:55:00,etapa,Por hacer,En progreso,Alfonso Carrión
+T-0143,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-26T15:00:00,etapa,En progreso,En revisión,Alfonso Carrión
+T-0143,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-10T12:40:00,etapa,En revisión,Terminada,Alfonso Carrión
+T-0143,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-28T23:23,prioridad,2,2,Carlos Mendoza
+T-0144,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-12T16:45,etapa,Por hacer,En progreso,Débora Arroyo
+T-0146,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-22T17:00:00,etapa,Por hacer,En progreso,Débora Arroyo
+T-0146,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-13T16:40:00,etapa,En progreso,En revisión,Ana López
+T-0146,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-05T11:58,prioridad,2,2,Carlos Mendoza
+T-0147,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-31T11:11,fecha_limite,2026-12-08,2026-12-15,Carlos Mendoza
+T-0147,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-12T19:25,prioridad,2,2,Carlos Mendoza
+T-0148,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-10T11:40:00,etapa,Por hacer,En progreso,Débora Arroyo
+T-0148,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-16T12:40:00,etapa,En progreso,En revisión,Débora Arroyo
+T-0148,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-27T07:34,fecha_limite,2026-11-08,2026-11-13,Carlos Mendoza
+T-0149,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-08T16:10:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0149,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-16T00:37,fecha_limite,2026-12-11,2026-12-16,Carlos Mendoza
+T-0149,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-16T12:52,prioridad,2,1,Carlos Mendoza
+T-0150,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-03T17:57,fecha_limite,2026-12-13,2026-12-18,Carlos Mendoza
+T-0151,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-12T13:25:00,etapa,Por hacer,En progreso,Verónica Cepeda
+T-0151,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-16T15:55:00,etapa,En progreso,En revisión,Luis Ríos
+T-0151,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-26T15:55:00,etapa,En revisión,Terminada,Verónica Cepeda
+T-0151,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-16T19:06,fecha_limite,2026-10-17,2026-10-27,Sofía Herrera
+T-0152,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-14T10:25:00,etapa,Por hacer,En progreso,Verónica Cepeda
+T-0152,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-22T12:00:00,etapa,En progreso,En revisión,Verónica Cepeda
+T-0152,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-02T15:10:00,etapa,En revisión,Terminada,Verónica Cepeda
+T-0153,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-21T17:40:00,etapa,Por hacer,En progreso,Sofía Herrera
+T-0153,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-24T15:55:00,etapa,En progreso,En revisión,Sofía Herrera
+T-0153,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-01T15:00:00,etapa,En revisión,Terminada,Sofía Herrera
+T-0154,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-09T06:30,fecha_limite,2026-12-04,2026-12-14,Sofía Herrera
+T-0154,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-23T01:06,prioridad,2,1,Sofía Herrera
+T-0155,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-27T11:40:00,etapa,Por hacer,En progreso,Guillermo Núñez
+T-0155,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-10-29T10:40:00,etapa,En progreso,En revisión,Guillermo Núñez
+T-0155,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-06T14:10:00,etapa,En revisión,Terminada,Guillermo Núñez
+T-0156,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-06T20:54,prioridad,2,2,Sofía Herrera
+T-0157,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-27T12:00:00,etapa,Por hacer,En progreso,Javier Guzmán
+T-0159,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-19T10:25:00,etapa,Por hacer,En progreso,Verónica Cepeda
+T-0159,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-19T12:55:00,etapa,En progreso,En revisión,Verónica Cepeda
+T-0160,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-22T10:27,fecha_limite,2026-12-10,2026-12-17,Sofía Herrera
+T-0161,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-25T13:40:00,etapa,Por hacer,En progreso,Sofía Herrera
+T-0161,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-27T15:40:00,etapa,En progreso,En revisión,Sofía Herrera
+T-0162,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-25T13:10,fecha_limite,2026-12-23,2027-01-02,Sofía Herrera
+T-0163,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-27T12:02,fecha_limite,2026-12-11,2026-12-16,Sofía Herrera
+T-0164,PRJ-2026-002,Portal de Clientes Ferretero Jalisco,2026-11-26T17:40,fecha_limite,2027-01-03,2027-01-08,Sofía Herrera
+T-0167,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-21T15:10:00,etapa,Por hacer,En progreso,Ana López
+T-0167,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-24T12:25:00,etapa,En progreso,En revisión,Ana López
+T-0167,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-26T15:00:00,etapa,En revisión,Terminada,Ana López
+T-0167,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-13T05:19,prioridad,2,3,Germán Ulloa
+T-0168,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-18T10:10:00,etapa,Por hacer,En progreso,Ana López
+T-0168,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-20T10:25:00,etapa,En progreso,En revisión,Ana López
+T-0168,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-22T14:25:00,etapa,En revisión,Terminada,Ana López
+T-0168,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-14T12:38,fecha_limite,2026-09-20,2026-09-30,Germán Ulloa
+T-0169,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-20T11:40:00,etapa,Por hacer,En progreso,Ana López
+T-0169,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-22T13:40:00,etapa,En progreso,En revisión,Ana López
+T-0169,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-16T12:10:00,etapa,En revisión,Terminada,Ana López
+T-0169,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-10T09:54,fecha_limite,2026-10-08,2026-10-18,Germán Ulloa
+T-0170,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-03T16:55:00,etapa,Por hacer,En progreso,Ana López
+T-0171,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-29T13:40:00,etapa,Por hacer,En progreso,Perla de la O
+T-0171,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-09-30T15:03,fecha_limite,2026-10-24,2026-10-31,Germán Ulloa
+T-0172,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-09T14:40:00,etapa,Por hacer,En progreso,Gregorio Palomo
+T-0172,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-17T18:10:00,etapa,En progreso,En revisión,Ana López
+T-0172,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-22T16:10:00,etapa,En revisión,Terminada,Gregorio Palomo
+T-0172,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-17T23:26,prioridad,2,2,Germán Ulloa
+T-0173,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-14T10:40:00,etapa,Por hacer,En progreso,Esmeralda Orellana
+T-0173,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-17T09:25:00,etapa,En progreso,En revisión,Esmeralda Orellana
+T-0173,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-28T13:00:00,etapa,En revisión,Terminada,Catalina Menéndez
+T-0173,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-23T11:59,fecha_limite,2026-10-22,2026-11-01,Germán Ulloa
+T-0174,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-15T16:10:00,etapa,Por hacer,En progreso,Catalina Menéndez
+T-0174,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-28T10:55:00,etapa,En progreso,En revisión,Catalina Menéndez
+T-0174,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-30T10:55:00,etapa,En revisión,Terminada,Catalina Menéndez
+T-0175,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-21T09:10:00,etapa,Por hacer,En progreso,Ana López
+T-0175,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-21T10:00:00,etapa,En progreso,En revisión,Ana López
+T-0175,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-24T12:40:00,etapa,En revisión,Terminada,Ana López
+T-0175,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-10-22T16:19,fecha_limite,2026-10-21,2026-10-31,Germán Ulloa
+T-0176,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-22T15:10:00,etapa,Por hacer,En progreso,Perla de la O
+T-0176,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-12T15:06,fecha_limite,2026-10-30,2026-11-09,Germán Ulloa
+T-0176,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-24T04:45,prioridad,2,3,Germán Ulloa
+T-0177,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-07T14:55:00,etapa,Por hacer,En progreso,Perla de la O
+T-0177,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-22T12:10:00,etapa,En progreso,En revisión,Perla de la O
+T-0179,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-14T16:20,fecha_limite,2026-11-27,2026-12-02,Germán Ulloa
+T-0180,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-25T12:39,fecha_limite,2026-12-11,2026-12-21,Germán Ulloa
+T-0181,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-24T17:55:00,etapa,Por hacer,En progreso,Perla de la O
+T-0181,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-25T18:40:00,etapa,En progreso,En revisión,Perla de la O
+T-0184,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-25T16:41,fecha_limite,2026-12-27,2027-01-01,Germán Ulloa
+T-0184,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-26T13:26,prioridad,2,1,Germán Ulloa
+T-0185,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-23T14:08,fecha_limite,2026-12-16,2026-12-26,Germán Ulloa
+T-0186,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-24T06:33,fecha_limite,2027-01-05,2027-01-12,Germán Ulloa
+T-0187,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-26T09:59,prioridad,2,2,Germán Ulloa
+T-0188,PRJ-2026-003,Implementación ERP Textiles de Occidente,2026-11-20T14:55,fecha_limite,2026-12-31,2027-01-10,Germán Ulloa
+T-0189,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-28T15:00:00,etapa,Por hacer,En progreso,Guillermo Núñez
+T-0189,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-28T11:00:00,etapa,En progreso,En revisión,Guillermo Núñez
+T-0189,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-22T21:54,fecha_limite,2026-10-29,2026-11-08,Carlos Mendoza
+T-0189,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-25T00:31,prioridad,2,3,Carlos Mendoza
+T-0190,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-22T14:55:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0190,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-01T14:25:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0190,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-06T10:00:00,etapa,En revisión,Terminada,Marta Ruiz
+T-0191,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-23T16:00:00,etapa,Por hacer,En progreso,Guillermo Núñez
+T-0191,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-13T13:10:00,etapa,En progreso,En revisión,Guillermo Núñez
+T-0192,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-24T15:25:00,etapa,Por hacer,En progreso,Martha Verdugo
+T-0192,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-24T17:10:00,etapa,En progreso,En revisión,Martha Verdugo
+T-0192,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-31T18:55:00,etapa,En revisión,Terminada,Martha Verdugo
+T-0193,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-29T12:10:00,etapa,Por hacer,En progreso,Martha Verdugo
+T-0193,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-05T16:10:00,etapa,En progreso,En revisión,Martha Verdugo
+T-0193,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-18T15:55:00,etapa,En revisión,Terminada,Martha Verdugo
+T-0193,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-10-27T12:59,fecha_limite,2026-11-25,2026-11-30,Carlos Mendoza
+T-0193,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-02T08:58,prioridad,2,1,Carlos Mendoza
+T-0194,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-04T12:40:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0194,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-09T13:40:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0194,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-09T10:10:00,etapa,En revisión,Terminada,Martha Verdugo
+T-0194,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-03T17:18,fecha_limite,2026-11-04,2026-11-11,Carlos Mendoza
+T-0194,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-01T09:02,prioridad,2,3,Carlos Mendoza
+T-0195,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-10T17:55:00,etapa,Por hacer,En progreso,Guillermo Núñez
+T-0195,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-19T11:10:00,etapa,En progreso,En revisión,Guillermo Núñez
+T-0195,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-23T09:00:00,etapa,En revisión,Terminada,Guillermo Núñez
+T-0195,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-18T16:42,prioridad,2,3,Carlos Mendoza
+T-0196,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-25T13:00:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0196,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-10T08:20,fecha_limite,2026-11-19,2026-11-26,Carlos Mendoza
+T-0198,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-26T15:00:00,etapa,Por hacer,En progreso,Martha Verdugo
+T-0200,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-22T09:25:00,etapa,Por hacer,En progreso,Martha Verdugo
+T-0200,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-22T14:25:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0200,PRJ-2026-004,Migración Contable Dulces Tapatíos,2026-11-22T02:55,fecha_limite,2026-12-03,2026-12-13,Carlos Mendoza
+T-0111,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-04-03T09:55:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0112,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-02-07T15:25:00,etapa,Por hacer,En progreso,Alfonso Carrión
+T-0112,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-02-16T13:00:00,etapa,En progreso,En revisión,Alfonso Carrión
+T-0112,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-03-01T16:00:00,etapa,En revisión,Terminada,Alfonso Carrión
+T-0112,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-02-23T13:21,prioridad,2,2,Marta Ruiz
+T-0113,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-03-26T10:10:00,etapa,Por hacer,En progreso,Verónica Cepeda
+T-0113,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-03-30T10:55:00,etapa,En progreso,En revisión,Verónica Cepeda
+T-0113,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-03-31T12:40:00,etapa,En revisión,Terminada,Verónica Cepeda
+T-0113,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-03-09T00:00,fecha_limite,2026-03-23,2026-04-02,Marta Ruiz
+T-0114,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-04-04T17:00:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0114,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-04-10T09:55:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0114,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-04-18T12:25:00,etapa,En revisión,Terminada,Marta Ruiz
+T-0115,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-04-22T11:10:00,etapa,Por hacer,En progreso,Alfonso Carrión
+T-0115,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-04-26T12:10:00,etapa,En progreso,En revisión,Alfonso Carrión
+T-0115,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-04-29T09:40:00,etapa,En revisión,Terminada,Alfonso Carrión
+T-0116,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-06-30T17:25:00,etapa,Por hacer,En progreso,Gregorio Palomo
+T-0116,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-10-27T16:25:00,etapa,En progreso,En revisión,Gregorio Palomo
+T-0116,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-11-10T23:20,fecha_limite,2026-06-12,2026-06-19,Marta Ruiz
+T-0117,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-07-08T14:50,fecha_limite,2026-06-12,2026-06-22,Marta Ruiz
+T-0117,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-10-22T21:11,prioridad,2,3,Marta Ruiz
+T-0118,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-09-15T08:34,fecha_limite,2026-07-21,2026-07-31,Marta Ruiz
+T-0119,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-07-29T18:55:00,etapa,Por hacer,En progreso,Marta Ruiz
+T-0119,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-08-03T17:10:00,etapa,En progreso,En revisión,Marta Ruiz
+T-0119,PRJ-2026-005,Soporte Anual Clínica San Javier,2026-08-05T14:00:00,etapa,En revisión,Terminada,Marta Ruiz
+T-0101,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-10T15:40:00,etapa,Por hacer,En progreso,Catalina Menéndez
+T-0101,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-13T13:00:00,etapa,En progreso,En revisión,Catalina Menéndez
+T-0101,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-15T12:25:00,etapa,En revisión,Terminada,Catalina Menéndez
+T-0101,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-09T22:50,prioridad,2,2,Sofía Herrera
+T-0102,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-16T18:25:00,etapa,Por hacer,En progreso,Sofía Herrera
+T-0102,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-20T15:55:00,etapa,En progreso,En revisión,Catalina Menéndez
+T-0102,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-23T17:10:00,etapa,En revisión,Terminada,Sofía Herrera
+T-0102,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-23T00:57,fecha_limite,2026-04-23,2026-04-30,Sofía Herrera
+T-0103,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-05-03T09:40:00,etapa,Por hacer,En progreso,Juan Aguilar
+T-0103,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-05-05T15:40:00,etapa,En progreso,En revisión,Juan Aguilar
+T-0103,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-05-06T15:25:00,etapa,En revisión,Terminada,Juan Aguilar
+T-0103,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-04-27T08:28,fecha_limite,2026-04-30,2026-05-07,Sofía Herrera
+T-0104,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-05-17T16:25:00,etapa,Por hacer,En progreso,Catalina Menéndez
+T-0104,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-05-30T15:40:00,etapa,En progreso,En revisión,Catalina Menéndez
+T-0104,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-01T12:00:00,etapa,En revisión,Terminada,Catalina Menéndez
+T-0104,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-05-16T15:29,prioridad,2,3,Sofía Herrera
+T-0105,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-05-22T10:40:00,etapa,Por hacer,En progreso,Sofía Herrera
+T-0105,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-08T17:10:00,etapa,En progreso,En revisión,Juan Aguilar
+T-0105,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-13T16:10:00,etapa,En revisión,Terminada,Sofía Herrera
+T-0106,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-03T09:10:00,etapa,Por hacer,En progreso,Catalina Menéndez
+T-0106,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-13T09:40:00,etapa,En progreso,En revisión,Catalina Menéndez
+T-0106,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-19T15:00:00,etapa,En revisión,Terminada,Juan Aguilar
+T-0107,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-22T15:55:00,etapa,Por hacer,En progreso,Javier Guzmán
+T-0107,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-23T10:10:00,etapa,En progreso,En revisión,Javier Guzmán
+T-0107,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-23T18:55:00,etapa,En revisión,Terminada,Javier Guzmán
+T-0108,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-16T17:10:00,etapa,Por hacer,En progreso,Juan Aguilar
+T-0108,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-17T17:00:00,etapa,En progreso,En revisión,Juan Aguilar
+T-0108,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-19T13:40:00,etapa,En revisión,Terminada,Juan Aguilar
+T-0109,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-29T10:25:00,etapa,Por hacer,En progreso,Juan Aguilar
+T-0109,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-07-02T17:25:00,etapa,En progreso,En revisión,Juan Aguilar
+T-0109,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-07-14T18:40:00,etapa,En revisión,Terminada,Juan Aguilar
+T-0109,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-06-29T19:40,fecha_limite,2026-07-07,2026-07-14,Sofía Herrera
+T-0109,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-07-13T11:58,prioridad,2,3,Sofía Herrera
+T-0110,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-07-05T15:25:00,etapa,Por hacer,En progreso,Sofía Herrera
+T-0110,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-07-06T12:55:00,etapa,En progreso,En revisión,Sofía Herrera
+T-0110,PRJ-2026-006,Tienda en Línea Constructora Altamira,2026-07-07T16:00:00,etapa,En revisión,Terminada,Sofía Herrera
+T-0142,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-26T10:15,responsable,Sin asignar,Marta Ruiz,Carlos Mendoza
+T-0142,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-10-29T16:40,responsable,Marta Ruiz,Ana López,Carlos Mendoza
+T-0142,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-03T09:05,etapa,Por hacer,En progreso,Ana López
+T-0142,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-12T12:30,prioridad,2,3,Carlos Mendoza
+T-0142,PRJ-2026-001,Implementación ERP Ferretero Jalisco,2026-11-12T12:35,fecha_limite,2026-11-27,2026-12-04,Carlos Mendoza

@@ -437,6 +437,15 @@ for folio, hora, tipo, antes, despues, quien, detalle in [
 ]:
     actividad.append(["Implementación ERP Ferretero Jalisco", f"2026-11-12T{hora}", folio, tipo, TAREA[folio]["titulo"], quien, antes, despues, detalle])
 
+# Un evento por proyecto, momento y tarea (es la llave de la tabla de actividad en Cassandra)
+vistos = set()
+sin_repetir = []
+for a in actividad:
+    if (a[0], a[1], a[2]) not in vistos:
+        vistos.add((a[0], a[1], a[2]))
+        sin_repetir.append(a)
+actividad = sin_repetir
+
 # ---------------- Reportes semanales ----------------
 ESTADOS = ["A tiempo", "En riesgo", "Retrasado"]
 reportes = []
@@ -446,8 +455,9 @@ for codigo, nombre_p, cli, tipo, lider, inicio, fin, *_ in PROYECTOS:
         viernes += datetime.timedelta(days=1)
     fin_d = min(datetime.date.fromisoformat(fin), HOY)
     total = max(1, (datetime.date.fromisoformat(fin) - datetime.date.fromisoformat(inicio)).days)
+    avance = 0
     while viernes <= fin_d:
-        avance = min(100, int((viernes - datetime.date.fromisoformat(inicio)).days / total * 100 + random.randint(-6, 4)))
+        avance = max(avance, min(100, int((viernes - datetime.date.fromisoformat(inicio)).days / total * 100 + random.randint(-6, 4))))
         estado = random.choices(ESTADOS, [6, 2, 1])[0]
         comentario = {"A tiempo": "Avance según el plan", "En riesgo": "El cliente no ha entregado información",
                       "Retrasado": "Se recorrieron fechas por cambios del cliente"}[estado]

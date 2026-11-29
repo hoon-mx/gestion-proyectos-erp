@@ -562,13 +562,13 @@
   },
   {
     "folio": "T-0138",
-    "titulo": "Configurar punto de venta",
-    "descripcion": "Cajas, métodos de pago y tickets del punto de venta",
+    "titulo": "Configurar complemento de pago",
+    "descripcion": "Configurar el complemento de recepción de pagos para las facturas a crédito",
     "proyecto": "PRJ-2026-001",
     "etapa": "Terminada",
     "prioridad": 2,
     "etiquetas": [
-      "ventas"
+      "facturación"
     ],
     "asignados": [
       "EMP-007",
@@ -595,13 +595,13 @@
   },
   {
     "folio": "T-0139",
-    "titulo": "Conciliación bancaria",
-    "descripcion": "Importar estados de cuenta y conciliar contra los pagos",
+    "titulo": "Cargar certificado de sello digital",
+    "descripcion": "Cargar el certificado de sello digital del cliente y probar la conexión con el proveedor de certificación",
     "proyecto": "PRJ-2026-001",
     "etapa": "En revisión",
     "prioridad": 2,
     "etiquetas": [
-      "contabilidad"
+      "facturación"
     ],
     "asignados": [
       "EMP-004"
@@ -802,13 +802,14 @@
   },
   {
     "folio": "T-0145",
-    "titulo": "Levantamiento de procesos de ventas (segunda fase)",
-    "descripcion": "Entrevistas con el área de ventas para documentar cómo cotizan y facturan",
+    "titulo": "Reporte de cobranza de facturas a crédito",
+    "descripcion": "Reporte de facturas a crédito pendientes de pago por cliente y por sucursal",
     "proyecto": "PRJ-2026-001",
     "etapa": "Por hacer",
     "prioridad": 2,
     "etiquetas": [
-      "levantamiento"
+      "reportes",
+      "facturación"
     ],
     "asignados": [
       "EMP-006",
@@ -859,13 +860,13 @@
   },
   {
     "folio": "T-0147",
-    "titulo": "Configurar plan de cuentas (segunda fase)",
-    "descripcion": "Cargar el catálogo de cuentas contables del cliente en Odoo",
+    "titulo": "Capacitación de facturación a crédito",
+    "descripcion": "Capacitar a cajeros y cobranza en la emisión de facturas a crédito",
     "proyecto": "PRJ-2026-001",
     "etapa": "Por hacer",
     "prioridad": 2,
     "etiquetas": [
-      "contabilidad"
+      "capacitación"
     ],
     "asignados": [
       "EMP-015"
@@ -966,13 +967,13 @@
   },
   {
     "folio": "T-0150",
-    "titulo": "Configurar almacenes y ubicaciones (segunda fase)",
-    "descripcion": "Dar de alta las sucursales como almacenes con sus ubicaciones",
+    "titulo": "Arranque de facturación a crédito en sucursales",
+    "descripcion": "Activar la facturación a crédito en las sucursales con acompañamiento",
     "proyecto": "PRJ-2026-001",
     "etapa": "Por hacer",
     "prioridad": 2,
     "etiquetas": [
-      "inventario"
+      "arranque"
     ],
     "asignados": [
       "EMP-007"

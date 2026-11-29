@@ -316,16 +316,24 @@ def ajustar(folio, **campos):
 # Tareas fijas que usan las consultas de ejemplo (T-0142 y su cadena de dependencias)
 ajustar("T-0125", etapa="Terminada", fecha_limite="2026-09-18")
 ajustar("T-0131", etapa="Terminada", fecha_limite="2026-10-09", dependencias=["T-0125"])
-ajustar("T-0138", etapa="Terminada", fecha_limite="2026-10-30", dependencias=["T-0131"])
-ajustar("T-0139", etapa="En revisión", fecha_limite="2026-11-13", dependencias=["T-0131"], asignados=["EMP-004"])
+ajustar("T-0138", titulo="Configurar complemento de pago", etapa="Terminada", fecha_limite="2026-10-30", dependencias=["T-0131"],
+        descripcion="Configurar el complemento de recepción de pagos para las facturas a crédito", etiquetas=["facturación"])
+ajustar("T-0139", titulo="Cargar certificado de sello digital", etapa="En revisión", fecha_limite="2026-11-13", dependencias=["T-0131"],
+        asignados=["EMP-004"], descripcion="Cargar el certificado de sello digital del cliente y probar la conexión con el proveedor de certificación",
+        etiquetas=["facturación"])
 ajustar("T-0142", titulo="Pruebas de timbrado de facturas a crédito", etapa="En progreso", prioridad=3,
         fecha_creacion="2026-10-26", fecha_limite="2026-12-04", horas_estimadas=24.0,
         descripcion="Timbrar facturas a crédito con complemento de pago y revisar el XML que regresa el proveedor de certificación",
         etiquetas=["facturación", "pruebas"], dependencias=["T-0138", "T-0139"], asignados=["EMP-003"],
         habilidades={"HAB-01": 3, "HAB-03": 2})
-ajustar("T-0145", etapa="Por hacer", fecha_limite="2026-12-11", dependencias=["T-0142"], asignados=["EMP-006", "EMP-003"])
-ajustar("T-0147", etapa="Por hacer", fecha_limite="2026-12-15", dependencias=["T-0142"], asignados=["EMP-015"])
-ajustar("T-0150", etapa="Por hacer", fecha_limite="2026-12-18", dependencias=["T-0145"], asignados=["EMP-007"])
+ajustar("T-0145", titulo="Reporte de cobranza de facturas a crédito", etapa="Por hacer", fecha_limite="2026-12-11", dependencias=["T-0142"],
+        asignados=["EMP-006", "EMP-003"], descripcion="Reporte de facturas a crédito pendientes de pago por cliente y por sucursal",
+        etiquetas=["reportes", "facturación"])
+ajustar("T-0147", titulo="Capacitación de facturación a crédito", etapa="Por hacer", fecha_limite="2026-12-15", dependencias=["T-0142"],
+        asignados=["EMP-015"], descripcion="Capacitar a cajeros y cobranza en la emisión de facturas a crédito", etiquetas=["capacitación"])
+ajustar("T-0150", titulo="Arranque de facturación a crédito en sucursales", etapa="Por hacer", fecha_limite="2026-12-18",
+        dependencias=["T-0145"], asignados=["EMP-007"], descripcion="Activar la facturación a crédito en las sucursales con acompañamiento",
+        etiquetas=["arranque"])
 # El portal del mismo cliente espera tareas del ERP (requerimiento 8 de Dgraph)
 ajustar("T-0154", etapa="Por hacer", fecha_limite="2026-12-14", dependencias=["T-0145"])
 ajustar("T-0156", etapa="Por hacer", fecha_limite="2026-12-18", dependencias=["T-0142"])

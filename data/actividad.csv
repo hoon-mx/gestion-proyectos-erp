@@ -16,19 +16,19 @@ Implementación ERP Ferretero Jalisco,2026-09-13T09:18:00,T-0134,Tarea creada,No
 Implementación ERP Ferretero Jalisco,2026-09-16T09:29:00,T-0135,Tarea creada,Cancelación de facturas,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-09-19T08:44:00,T-0136,Tarea creada,Reporte de ventas por sucursal,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-09-23T10:30:00,T-0137,Tarea creada,Integración con terminal bancaria,Carlos Mendoza,,Por hacer,Se creó la tarea
-Implementación ERP Ferretero Jalisco,2026-09-26T08:36:00,T-0138,Tarea creada,Configurar punto de venta,Carlos Mendoza,,Por hacer,Se creó la tarea
-Implementación ERP Ferretero Jalisco,2026-09-29T09:05:00,T-0139,Tarea creada,Conciliación bancaria,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-26T08:36:00,T-0138,Tarea creada,Configurar complemento de pago,Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-09-29T09:05:00,T-0139,Tarea creada,Cargar certificado de sello digital,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-02T10:49:00,T-0140,Tarea creada,Pruebas integrales,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-05T09:40:00,T-0141,Tarea creada,Capacitación usuarios de ventas,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-26T11:57:00,T-0142,Tarea creada,Pruebas de timbrado de facturas a crédito,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-12T08:14:00,T-0143,Tarea creada,Servidor de producción,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-15T10:09:00,T-0144,Tarea creada,Arranque en producción,Carlos Mendoza,,Por hacer,Se creó la tarea
-Implementación ERP Ferretero Jalisco,2026-10-18T11:59:00,T-0145,Tarea creada,Levantamiento de procesos de ventas (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-18T11:59:00,T-0145,Tarea creada,Reporte de cobranza de facturas a crédito,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-21T09:53:00,T-0146,Tarea creada,Levantamiento de procesos de almacén (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
-Implementación ERP Ferretero Jalisco,2026-10-25T09:32:00,T-0147,Tarea creada,Configurar plan de cuentas (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-10-25T09:32:00,T-0147,Tarea creada,Capacitación de facturación a crédito,Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-28T08:48:00,T-0148,Tarea creada,Configurar impuestos (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
 Implementación ERP Ferretero Jalisco,2026-10-31T10:40:00,T-0149,Tarea creada,Configurar diarios contables (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
-Implementación ERP Ferretero Jalisco,2026-11-03T10:02:00,T-0150,Tarea creada,Configurar almacenes y ubicaciones (segunda fase),Carlos Mendoza,,Por hacer,Se creó la tarea
+Implementación ERP Ferretero Jalisco,2026-11-03T10:02:00,T-0150,Tarea creada,Arranque de facturación a crédito en sucursales,Carlos Mendoza,,Por hacer,Se creó la tarea
 Portal de Clientes Ferretero Jalisco,2026-10-05T09:17:00,T-0151,Tarea creada,Diseño de pantallas del portal,Sofía Herrera,,Por hacer,Se creó la tarea
 Portal de Clientes Ferretero Jalisco,2026-10-10T11:38:00,T-0152,Tarea creada,Inicio de sesión de clientes,Sofía Herrera,,Por hacer,Se creó la tarea
 Portal de Clientes Ferretero Jalisco,2026-10-15T09:42:00,T-0153,Tarea creada,Consulta de pedidos,Sofía Herrera,,Por hacer,Se creó la tarea
@@ -144,11 +144,11 @@ Implementación ERP Ferretero Jalisco,2026-10-19T14:40:00,T-0136,Cambio de etapa
 Implementación ERP Ferretero Jalisco,2026-09-26T10:00:00,T-0137,Cambio de etapa,Integración con terminal bancaria,Juan Aguilar,Por hacer,En progreso,Pasó de Por hacer a En progreso
 Implementación ERP Ferretero Jalisco,2026-09-29T12:00:00,T-0137,Cambio de etapa,Integración con terminal bancaria,Juan Aguilar,En progreso,En revisión,Pasó de En progreso a En revisión
 Implementación ERP Ferretero Jalisco,2026-09-29T17:55:00,T-0137,Entrega,Integración con terminal bancaria,Juan Aguilar,En revisión,Terminada,Pasó de En revisión a Terminada
-Implementación ERP Ferretero Jalisco,2026-09-26T09:10:00,T-0138,Cambio de etapa,Configurar punto de venta,Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
-Implementación ERP Ferretero Jalisco,2026-10-13T14:10:00,T-0138,Cambio de etapa,Configurar punto de venta,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
-Implementación ERP Ferretero Jalisco,2026-10-14T10:00:00,T-0138,Entrega,Configurar punto de venta,Débora Arroyo,En revisión,Terminada,Pasó de En revisión a Terminada
-Implementación ERP Ferretero Jalisco,2026-11-07T09:25:00,T-0139,Cambio de etapa,Conciliación bancaria,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
-Implementación ERP Ferretero Jalisco,2026-11-12T09:20,T-0139,Cambio de etapa,Conciliación bancaria,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-09-26T09:10:00,T-0138,Cambio de etapa,Configurar complemento de pago,Débora Arroyo,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-10-13T14:10:00,T-0138,Cambio de etapa,Configurar complemento de pago,Ana López,En progreso,En revisión,Pasó de En progreso a En revisión
+Implementación ERP Ferretero Jalisco,2026-10-14T10:00:00,T-0138,Entrega,Configurar complemento de pago,Débora Arroyo,En revisión,Terminada,Pasó de En revisión a Terminada
+Implementación ERP Ferretero Jalisco,2026-11-07T09:25:00,T-0139,Cambio de etapa,Cargar certificado de sello digital,Marta Ruiz,Por hacer,En progreso,Pasó de Por hacer a En progreso
+Implementación ERP Ferretero Jalisco,2026-11-12T09:20,T-0139,Cambio de etapa,Cargar certificado de sello digital,Marta Ruiz,En progreso,En revisión,Pasó de En progreso a En revisión
 Implementación ERP Ferretero Jalisco,2026-10-05T18:40:00,T-0140,Cambio de etapa,Pruebas integrales,Graciela Lemus,Por hacer,En progreso,Pasó de Por hacer a En progreso
 Implementación ERP Ferretero Jalisco,2026-10-18T11:10:00,T-0140,Cambio de etapa,Pruebas integrales,Graciela Lemus,En progreso,En revisión,Pasó de En progreso a En revisión
 Implementación ERP Ferretero Jalisco,2026-10-18T15:55:00,T-0140,Entrega,Pruebas integrales,Graciela Lemus,En revisión,Terminada,Pasó de En revisión a Terminada
@@ -300,22 +300,22 @@ Implementación ERP Ferretero Jalisco,2026-09-29T17:37:00,T-0134,Comentario,Nota
 Implementación ERP Ferretero Jalisco,2026-09-15T13:47:00,T-0134,Comentario,Notas de crédito,Marta Ruiz,,,El cliente pidió revisar el formato
 Implementación ERP Ferretero Jalisco,2026-10-05T11:00:00,T-0136,Comentario,Reporte de ventas por sucursal,Luis Ríos,,,Quedó lista para revisión
 Implementación ERP Ferretero Jalisco,2026-09-22T15:19:00,T-0136,Comentario,Reporte de ventas por sucursal,Luis Ríos,,,Se agendó sesión con el cliente
-Implementación ERP Ferretero Jalisco,2026-10-15T13:24:00,T-0138,Comentario,Configurar punto de venta,Ana López,,,Quedó lista para revisión
-Implementación ERP Ferretero Jalisco,2026-09-29T14:57:00,T-0139,Comentario,Conciliación bancaria,Marta Ruiz,,,Se agendó sesión con el cliente
+Implementación ERP Ferretero Jalisco,2026-10-15T13:24:00,T-0138,Comentario,Configurar complemento de pago,Ana López,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-09-29T14:57:00,T-0139,Comentario,Cargar certificado de sello digital,Marta Ruiz,,,Se agendó sesión con el cliente
 Implementación ERP Ferretero Jalisco,2026-10-07T18:06:00,T-0140,Comentario,Pruebas integrales,Graciela Lemus,,,Quedó lista para revisión
 Implementación ERP Ferretero Jalisco,2026-10-11T18:42:00,T-0140,Comentario,Pruebas integrales,Graciela Lemus,,,Quedó lista para revisión
 Implementación ERP Ferretero Jalisco,2026-10-22T13:02:00,T-0141,Comentario,Capacitación usuarios de ventas,Marta Ruiz,,,Quedó lista para revisión
 Implementación ERP Ferretero Jalisco,2026-10-25T17:57:00,T-0141,Comentario,Capacitación usuarios de ventas,Marta Ruiz,,,Se agendó sesión con el cliente
 Implementación ERP Ferretero Jalisco,2026-11-11T16:32:00,T-0142,Comentario,Pruebas de timbrado de facturas a crédito,Ana López,,,Se corrigió el error reportado
 Implementación ERP Ferretero Jalisco,2026-11-01T11:05:00,T-0144,Comentario,Arranque en producción,Débora Arroyo,,,Se corrigió el error reportado
-Implementación ERP Ferretero Jalisco,2026-11-07T10:04:00,T-0145,Comentario,Levantamiento de procesos de ventas (segunda fase),Ana López,,,Se subió la evidencia de pruebas
-Implementación ERP Ferretero Jalisco,2026-10-22T09:08:00,T-0145,Comentario,Levantamiento de procesos de ventas (segunda fase),Luis Ríos,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-11-07T10:04:00,T-0145,Comentario,Reporte de cobranza de facturas a crédito,Ana López,,,Se subió la evidencia de pruebas
+Implementación ERP Ferretero Jalisco,2026-10-22T09:08:00,T-0145,Comentario,Reporte de cobranza de facturas a crédito,Luis Ríos,,,Quedó lista para revisión
 Implementación ERP Ferretero Jalisco,2026-11-09T13:32:00,T-0146,Comentario,Levantamiento de procesos de almacén (segunda fase),Ana López,,,Quedó lista para revisión
 Implementación ERP Ferretero Jalisco,2026-10-30T14:11:00,T-0146,Comentario,Levantamiento de procesos de almacén (segunda fase),Ana López,,,Se corrigió el error reportado
-Implementación ERP Ferretero Jalisco,2026-11-10T18:54:00,T-0147,Comentario,Configurar plan de cuentas (segunda fase),Graciela Lemus,,,Falta información del cliente
-Implementación ERP Ferretero Jalisco,2026-11-08T12:32:00,T-0147,Comentario,Configurar plan de cuentas (segunda fase),Graciela Lemus,,,Quedó lista para revisión
-Implementación ERP Ferretero Jalisco,2026-11-03T17:41:00,T-0150,Comentario,Configurar almacenes y ubicaciones (segunda fase),Débora Arroyo,,,Se subió la evidencia de pruebas
-Implementación ERP Ferretero Jalisco,2026-11-08T09:27:00,T-0150,Comentario,Configurar almacenes y ubicaciones (segunda fase),Débora Arroyo,,,Falta información del cliente
+Implementación ERP Ferretero Jalisco,2026-11-10T18:54:00,T-0147,Comentario,Capacitación de facturación a crédito,Graciela Lemus,,,Falta información del cliente
+Implementación ERP Ferretero Jalisco,2026-11-08T12:32:00,T-0147,Comentario,Capacitación de facturación a crédito,Graciela Lemus,,,Quedó lista para revisión
+Implementación ERP Ferretero Jalisco,2026-11-03T17:41:00,T-0150,Comentario,Arranque de facturación a crédito en sucursales,Débora Arroyo,,,Se subió la evidencia de pruebas
+Implementación ERP Ferretero Jalisco,2026-11-08T09:27:00,T-0150,Comentario,Arranque de facturación a crédito en sucursales,Débora Arroyo,,,Falta información del cliente
 Portal de Clientes Ferretero Jalisco,2026-10-10T16:48:00,T-0151,Comentario,Diseño de pantallas del portal,Luis Ríos,,,Se agendó sesión con el cliente
 Portal de Clientes Ferretero Jalisco,2026-10-07T12:38:00,T-0151,Comentario,Diseño de pantallas del portal,Luis Ríos,,,Se corrigió el error reportado
 Portal de Clientes Ferretero Jalisco,2026-10-20T12:43:00,T-0152,Comentario,Inicio de sesión de clientes,Verónica Cepeda,,,El cliente pidió revisar el formato

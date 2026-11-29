@@ -31,13 +31,13 @@ documento del proyecto.
 ## Estructura
 
 ```
-Cassandra/     schema.cql: keyspace y las 7 tablas (la tabla 4 sirve a dos consultas)
-Mongo/         modelo.mongodb.js (colecciones, consultas e índices) y agregaciones.mongodb.js
-Dgraph/        schema.dql: tipos de nodo, predicados, índices y @reverse
-data/          datos de prueba (CSV y JSON)
+Cassandra/     schema.cql (las 7 tablas) y model.py (tablas, carga y consultas 1 a 8)
+Mongo/         modelo.mongodb.js, agregaciones.mongodb.js y model.py (carga, índices y consultas 9 a 16)
+Dgraph/        schema.dql, consultas.dql y model.py (esquema, carga en RDF y consultas 17 a 24)
+data/          generar_datos.py y los datos de prueba en CSV y JSON
 connect.py     conexión a las tres bases
-populate.py    carga de los datos de data/ a las tres bases
-main.py        menú de consultas
+populate.py    poblar, borrar o contar los datos de las tres bases
+main.py        menú con las 24 consultas
 ```
 
 ## Flujo de ejecución
@@ -46,9 +46,11 @@ main.py        menú de consultas
 
    ```bash
    docker run --name mymongodb -d -p 27017:27017 mongo
-   docker run --name cassandra -d -p 9042:9042 -e MAX_HEAP_SIZE=512M -e HEAP_NEWSIZE=128M cassandra:4.1
-   docker run --name dgraph -d -p 8080:8080 -p 9080:9080 dgraph/standalone:latest
+   docker run --name cassandra-proyecto -d -p 9042:9042 -e MAX_HEAP_SIZE=256M -e HEAP_NEWSIZE=64M cassandra:4.1
+   docker run --name dgraph-proyecto -d -p 8080:8080 -p 9080:9080 -e DGRAPH_ALPHA_CACHE="size-mb=256" dgraph/standalone:latest
    ```
+
+   Cassandra y Dgraph van con poca memoria porque Docker Desktop trae 2 GB por defecto.
 
 2. Crear el entorno virtual dentro del repositorio e instalar las dependencias:
 
@@ -59,8 +61,13 @@ main.py        menú de consultas
    ```
 
 3. Probar la conexión: `python connect.py`.
-4. Poblar las bases con los datos de `data/`: `python populate.py`.
-5. Correr el menú y elegir una consulta: `python main.py` (0 para salir).
+4. Ver que las bases están vacías: `python populate.py contar`.
+5. Poblar las tres bases con los datos de `data/`: `python populate.py poblar`.
+6. Correr el menú y elegir una consulta: `python main.py`. Cada consulta pide sus datos y con Enter usa el
+   ejemplo que aparece entre corchetes (0 para salir).
+7. Para volver a empezar sin datos: `python populate.py borrar`.
+
+Los datos se pueden volver a generar con `python data/generar_datos.py` (siempre salen los mismos).
 
 ## Origen de los datos
 

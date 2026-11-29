@@ -23,21 +23,20 @@
 }
 
 # R2: Candidatos para una tarea según sus habilidades
-# No visto en clase: var(...) corre este bloque sin mostrarlo en el resultado, y "C as" guarda los
-# empleados a los que llega para usarlos abajo con uid(C).
+# Trae las habilidades que pide la tarea con su nivel_minimo y, recorriendo ~TIENE_HABILIDAD, a los empleados
+# que las tienen con su nivel. main.py se queda con los que tienen todas con nivel >= nivel_minimo.
 {
-  var(func: eq(folio, "T-0142")) {
-    REQUIERE {
-      C as ~TIENE_HABILIDAD
-    }
-  }
-  candidatos(func: uid(C)) {
-    nombre
-    puesto
-    TIENE_HABILIDAD @facets {
+  tarea(func: eq(folio, "T-0142")) {
+    folio
+    titulo
+    REQUIERE @facets {
       nombre
+      ~TIENE_HABILIDAD @facets {
+        nombre
+        puesto
+        tareas_abiertas: count(ASIGNADO_A @filter(NOT eq(estado, "Terminada")))
+      }
     }
-    tareas_abiertas: count(ASIGNADO_A @filter(NOT eq(estado, "Terminada")))
   }
 }
 

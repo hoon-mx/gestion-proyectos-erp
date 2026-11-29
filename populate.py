@@ -1,40 +1,61 @@
 #!/usr/bin/env python3
-# Cómo se van a poblar las tres bases. Todavía no se carga nada: este archivo describe el plan.
-#
-# 1. Datos de prueba (data/)
-#    Se generan con Faker (es_MX) y se guardan en data/ para que las tres bases compartan los mismos
-#    empleados, clientes, proyectos y tareas:
-#    - empleados.csv: empleado_id, nombre, correo, puesto, fecha_ingreso, equipo, jefe_id
-#    - clientes.csv: cliente_id, nombre, industria, latitud, longitud (Zona Metropolitana de Guadalajara)
-#    - habilidades.csv: habilidad_id, nombre, categoria
-#    - proyectos.json: proyectos con su código (PRJ-2026-001...), cliente, responsable,
-#      horas presupuestadas y etapa
-#    - tareas.json: tareas con proyecto embebido, etapa, prioridad, etiquetas, asignados, subtareas,
-#      fecha límite, horas estimadas y dependencias
-#    - horas.csv: registros de horas por empleado, tarea y día (facturable o no, tarifa por hora)
-#    - cambios.csv: historial de cambios de cada tarea (campo, valor anterior, valor nuevo, quién)
-#
-# 2. MongoDB (connect_mongo)
-#    - Lee proyectos.json (cada proyecto con su plantilla embebida) y tareas.json, y los inserta con
-#      insert_many en las colecciones proyectos y tareas.
-#    - Calcula horas_registradas de cada tarea sumando horas.csv antes de insertarla.
-#    - Crea los índices del modelo: tablero por proyecto, etapa, prioridad y fecha límite;
-#      tareas abiertas por fecha límite; índice de texto en título y descripción; cliente activo;
-#      tipo de servicio del proyecto.
-#
-# 3. Cassandra (connect_cassandra)
-#    - Crea las 7 tablas del modelo (cambios_by_tarea, horas_by_empleado, horas_by_proyecto_mes,
-#      actividad_by_proyecto y las demás) con CREATE TABLE IF NOT EXISTS.
-#    - Lee cambios.csv y horas.csv y los inserta con sentencias preparadas y batch por partición,
-#      generando los TIMEUUID con time_uuid a partir de la fecha de cada registro.
-#    - Cada registro de horas se escribe dos veces: por empleado (horas_by_empleado) y por proyecto y
-#      mes (horas_by_proyecto_mes), porque en Cassandra cada consulta tiene su tabla.
-#
-# 4. Dgraph (connect_dgraph)
-#    - Aplica el esquema (tipos Empleado, Equipo, Tarea, Proyecto, Cliente y Habilidad, sus
-#      predicados, índices y @reverse) con alter.
-#    - Arma una mutación JSON con blank nodes (_:emp1, _:tarea1...) a partir de los CSV y JSON, con
-#      las relaciones REPORTA_A, MIEMBRO_DE, ASIGNADO_A, DEPENDE_DE, PERTENECE_A, RESPONSABLE_DE,
-#      TRABAJA_EN, TIENE_HABILIDAD, REQUIERE y PARA_CLIENTE y sus facets (rol, desde, nivel,
-#      horas_asignadas, nivel_minimo).
-#    - Ejecuta la mutación en una transacción y hace commit.
+# Pobla las tres bases con los datos de data/ (los genera data/generar_datos.py con Faker).
+#   python populate.py poblar   borra lo que haya y carga los datos en las tres bases
+#   python populate.py borrar   solo borra los datos de las tres bases
+#   python populate.py contar   muestra cuántos datos tiene cada base
+import argparse
+
+import connect
+from Cassandra import model as cassandra_model
+from Dgraph import model as dgraph_model
+from Mongo import model as mongo_model
+
+
+def contar(db, session, client):
+    print("\nDatos en cada base:")
+    print(f"  MongoDB: {mongo_model.count_documents(db)}")
+    print(f"  Cassandra: {cassandra_model.count_rows(session)}")
+    print(f"  Dgraph: {dgraph_model.count_nodes(client)}")
+
+
+def borrar(db, session, client):
+    mongo_model.delete_all(db)
+    cassandra_model.delete_all(session)
+    dgraph_model.delete_all(client)
+    print("Se borraron los datos de MongoDB, Cassandra y Dgraph")
+
+
+def poblar(db, session, client):
+    # MongoDB: proyectos (con su plantilla embebida) y tareas, y después los índices
+    mongo_model.bulk_insert(db)
+    mongo_model.create_indexes(db)
+    # Cassandra: las 7 tablas, con sentencias preparadas y batch
+    cassandra_model.bulk_insert(session)
+    # Dgraph: el esquema con sus índices y una mutación RDF con todos los nodos, relaciones y facets
+    dgraph_model.create_schema(client)
+    dgraph_model.load_data(client)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Pobla las tres bases del proyecto")
+    parser.add_argument('accion', choices=['poblar', 'borrar', 'contar'], help="qué hacer con las bases")
+    args = parser.parse_args()
+
+    db = connect.connect_mongo()
+    session = connect.connect_cassandra()
+    cassandra_model.create_schema(session)
+    client = connect.connect_dgraph()
+
+    if args.accion == 'contar':
+        contar(db, session, client)
+    elif args.accion == 'borrar':
+        borrar(db, session, client)
+        contar(db, session, client)
+    else:
+        borrar(db, session, client)
+        poblar(db, session, client)
+        contar(db, session, client)
+
+
+if __name__ == '__main__':
+    main()

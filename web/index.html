@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestión de Proyectos · BDNR</title>
+<link rel="stylesheet" href="sistema.css">
+<link rel="stylesheet" href="front.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="cabecera-texto">
+    <div class="sello claro">Bases de Datos No Relacionales · ITESO · Otoño 2026</div>
+    <h1>Sistema de Gestión de Proyectos Empresariales</h1>
+    <p>Las 24 consultas del menú de <code>main.py</code>, con los datos reales de las tres bases. Cada
+      <span class="num chico ejemplo">9</span> es el número de su opción: pícale para ver qué requerimiento cumple y cómo lo resuelve.</p>
+    <div class="bases-estado" id="estado">
+      <span class="pastilla cas"><i class="punto" data-base="cassandra"></i>Cassandra · 1 a 8</span>
+      <span class="pastilla mon"><i class="punto" data-base="mongo"></i>MongoDB · 9 a 16</span>
+      <span class="pastilla dg"><i class="punto" data-base="dgraph"></i>Dgraph · 17 a 24</span>
+    </div>
+  </div>
+  <div class="cabecera-diagrama">
+    <svg class="vivo" viewBox="0 0 560 300" role="img" aria-label="main.py se conecta a MongoDB en el puerto 27017, a Cassandra en el 9042 y a Dgraph en el 9080">
+      <defs>
+        <path id="ruta-mon" d="M160 150 C 255 150, 255 62, 352 62"/>
+        <path id="ruta-cas" d="M160 150 L 352 150"/>
+        <path id="ruta-dg" d="M160 150 C 255 150, 255 238, 352 238"/>
+      </defs>
+      <use href="#ruta-mon" class="cable"/><use href="#ruta-cas" class="cable"/><use href="#ruta-dg" class="cable"/>
+      <use href="#ruta-mon" class="flujo mon"/><use href="#ruta-cas" class="flujo cas"/><use href="#ruta-dg" class="flujo dg"/>
+      <circle r="5" class="paquete mon"><animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#ruta-mon"/></animateMotion></circle>
+      <circle r="5" class="paquete cas"><animateMotion dur="2.6s" begin="-.9s" repeatCount="indefinite"><mpath href="#ruta-cas"/></animateMotion></circle>
+      <circle r="5" class="paquete dg"><animateMotion dur="2.6s" begin="-1.7s" repeatCount="indefinite"><mpath href="#ruta-dg"/></animateMotion></circle>
+      <text x="226" y="94">27017</text><text x="232" y="142">9042</text><text x="226" y="216">9080</text>
+
+      <g transform="translate(20 104)">
+        <rect class="caja" width="140" height="92" rx="12"/>
+        <circle cx="16" cy="15" r="4" fill="#ef6b6b"/><circle cx="29" cy="15" r="4" fill="#f5c451"/><circle cx="42" cy="15" r="4" fill="#4ade80"/>
+        <text x="16" y="50" class="titulo-base">main.py</text>
+        <text x="16" y="72">connect.py</text>
+        <rect class="cursor" x="98" y="61" width="8" height="14"/>
+      </g>
+
+      <g transform="translate(360 24)">
+        <rect class="hoja" x="16" y="2" width="56" height="42" rx="6"/><rect class="hoja" x="9" y="10" width="56" height="42" rx="6"/>
+        <g class="solo-impresion"><rect class="hoja" x="2" y="18" width="56" height="42" rx="6"/><line class="renglon" x1="12" y1="31" x2="44" y2="31"/><line class="renglon" x1="12" y1="40" x2="36" y2="40"/><line class="renglon" x1="12" y1="49" x2="40" y2="49"/></g>
+        <g class="solo-pantalla"><animateTransform attributeName="transform" type="translate" values="-20 0;0 0;0 0" keyTimes="0;.3;1" calcMode="spline" keySplines=".2 .7 .2 1;0 0 1 1" dur="3.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.2;.86;1" dur="3.2s" repeatCount="indefinite"/>
+          <rect class="hoja" x="2" y="18" width="56" height="42" rx="6"/><line class="renglon" x1="12" y1="31" x2="44" y2="31"/><line class="renglon" x1="12" y1="40" x2="36" y2="40"/><line class="renglon" x1="12" y1="49" x2="40" y2="49"/></g>
+        <text x="90" y="36" class="titulo-base">MongoDB</text><text x="90" y="56">documentos</text>
+        <circle class="foco" data-base="mongo" cx="172" cy="29" r="5"/>
+      </g>
+      <g transform="translate(360 118)">
+        <circle cx="32" cy="32" r="26" class="aro"/>
+        <circle cx="32" cy="6" r="6" class="nodo-cas"/><circle cx="54.5" cy="19" r="6" class="nodo-cas"/><circle cx="54.5" cy="45" r="6" class="nodo-cas"/>
+        <circle cx="32" cy="58" r="6" class="nodo-cas"/><circle cx="9.5" cy="45" r="6" class="nodo-cas"/><circle cx="9.5" cy="19" r="6" class="nodo-cas"/>
+        <circle cx="54.5" cy="45" r="6" class="luz cas solo-pantalla" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.45;.5;.86;1" dur="3s" repeatCount="indefinite"/></circle>
+        <circle r="4" class="paquete cas" opacity="0"><animateMotion path="M32 6 A26 26 0 0 1 54.5 45" keyPoints="0;1;1" keyTimes="0;.47;1" calcMode="spline" keySplines=".45 0 .25 1;0 0 1 1" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.06;.44;.5;1" dur="3s" repeatCount="indefinite"/></circle>
+        <text x="90" y="30" class="titulo-base">Cassandra</text><text x="90" y="50">particiones</text>
+        <circle class="foco" data-base="cassandra" cx="182" cy="25" r="5"/>
+      </g>
+      <g transform="translate(360 206)">
+        <line class="arista" x1="10" y1="34" x2="32" y2="10"/><line class="arista" x1="32" y1="10" x2="56" y2="26"/><line class="arista" x1="10" y1="34" x2="36" y2="56"/>
+        <line class="arista" x1="36" y1="56" x2="56" y2="26"/><line class="arista" x1="32" y1="10" x2="36" y2="56"/>
+        <circle cx="10" cy="34" r="6" class="nodo-dg"/><circle cx="32" cy="10" r="6" class="nodo-dg"/><circle cx="56" cy="26" r="6" class="nodo-dg"/><circle cx="36" cy="56" r="6" class="nodo-dg"/>
+        <circle cx="10" cy="34" r="6" class="luz dg"/>
+        <circle cx="32" cy="10" r="6" class="luz dg solo-pantalla" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.21;0.24;.9;1" dur="3.6s" repeatCount="indefinite"/></circle><circle cx="36" cy="56" r="6" class="luz dg solo-pantalla" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.51;0.54;.9;1" dur="3.6s" repeatCount="indefinite"/></circle><circle cx="56" cy="26" r="6" class="luz dg solo-pantalla" opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.75;0.78;.9;1" dur="3.6s" repeatCount="indefinite"/></circle>
+        <circle r="3.5" class="paquete dg" opacity="0"><animateMotion path="M10 34 L32 10 L36 56 L56 26" keyPoints="0;1;1" keyTimes="0;.75;1" calcMode="linear" dur="3.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.8;.88;1" dur="3.6s" repeatCount="indefinite"/></circle>
+        <text x="90" y="30" class="titulo-base">Dgraph</text><text x="90" y="50">grafo</text>
+        <circle class="foco" data-base="dgraph" cx="162" cy="25" r="5"/>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<nav class="filtros card" aria-label="Datos de las consultas">
+  <label><span>Proyecto</span><select id="f-proyecto"></select></label>
+  <label><span>Empleado</span><select id="f-correo"></select></label>
+  <label><span>Tarea</span><select id="f-folio"></select></label>
+  <label><span>Cliente</span><select id="f-cliente"></select></label>
+  <p class="filtros-nota">Empiezan con los mismos ejemplos que <code>main.py</code> pone entre corchetes. Al cambiar uno se vuelven a correr las consultas que lo usan.</p>
+</nav>
+
+<main id="secciones"></main>
+
+<footer class="pie-pagina">
+  <span><code>python api.py</code> · corre las mismas funciones de cada <code>model.py</code> que usa <code>main.py</code></span>
+  <span>Santiago Barragán Pinzón · 740433</span>
+</footer>
+
+<dialog id="modal" class="modal" aria-labelledby="modal-titulo">
+  <div class="modal-caja" id="modal-caja"></div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>

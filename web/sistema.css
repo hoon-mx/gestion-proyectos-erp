@@ -1,0 +1,100 @@
+/* Sistema de diseño del proyecto: lo usan el front (web/) y la presentación (presentacion/recursos/sistema.css
+   es una copia de este archivo). Si cambia uno, se copia al otro para que los dos digan lo mismo. */
+
+@font-face { font-family: "Plex Sans"; src: url("fuentes/plex-sans-latin.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Plex Mono"; src: url("fuentes/plex-mono-500-latin.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+
+:root {
+  /* tinta y papel */
+  --ink: #16213b; --ink-2: #0e1628; --soft: #414a5c; --mute: #6a7282; --rule: #dfe3e9; --bg: #f3f5f8; --card: #ffffff;
+  /* una familia de color por base: fuerte, suave (fondo) y claro (sobre fondo oscuro) */
+  --cas: #2b6cb0; --cas-s: #e6eef9; --cas-c: #7fb3ee;
+  --mon: #2f7d4f; --mon-s: #e3f2e8; --mon-c: #77d39e;
+  --dg:  #7a4fb0; --dg-s:  #efe8f8; --dg-c:  #bb97ea;
+  /* marcatexto amarillo = idea clave · chip azul = archivo, función o código */
+  --hl: #ffd93d; --cd: #d6e9ff; --cd-ink: #0b3a66;
+  --sans: "Plex Sans", system-ui, sans-serif; --mono: "Plex Mono", ui-monospace, monospace;
+  --radio: 14px;
+  --sombra: 0 1px 2px rgba(22, 33, 59, .06), 0 10px 28px -14px rgba(22, 33, 59, .22);
+}
+
+/* ---------- piezas de texto ---------- */
+.sello { font-family: var(--mono); font-weight: 500; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--mute); }
+.sello.cas { color: var(--cas); } .sello.mon { color: var(--mon); } .sello.dg { color: var(--dg); }
+.k { background: var(--hl); color: var(--ink); font-weight: 700; padding: 0 5px; border-radius: 4px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+code, .c { font-family: var(--mono); font-weight: 500; font-size: .92em; background: var(--cd); color: var(--cd-ink); padding: 1px 6px; border-radius: 4px; }
+
+/* ---------- tarjeta ---------- */
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radio); box-shadow: var(--sombra); }
+.card.cas { border-top: 5px solid var(--cas); } .card.mon { border-top: 5px solid var(--mon); } .card.dg { border-top: 5px solid var(--dg); }
+
+/* ---------- el número de la opción del menú (1 a 24) ---------- */
+.num { --c: var(--ink); position: relative; display: inline-grid; place-items: center; flex: none;
+  width: 32px; height: 32px; border-radius: 50%; background: var(--c); color: #fff; border: 0;
+  font-family: var(--mono); font-weight: 500; font-size: 14px; line-height: 1; }
+.num.cas { --c: var(--cas); } .num.mon { --c: var(--mon); } .num.dg { --c: var(--dg); }
+.num.chico { width: 24px; height: 24px; font-size: 11.5px; }
+button.num { cursor: pointer; transition: transform .18s ease; }
+button.num::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--c); opacity: 0; transform: scale(.85); transition: opacity .2s, transform .2s; }
+button.num:hover { transform: scale(1.08); }
+button.num:hover::after, button.num:focus-visible::after { opacity: .45; transform: scale(1); }
+button.num:focus-visible { outline: none; }
+
+/* píldora con el nombre de la base */
+.pastilla { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-weight: 500; font-size: 13px; letter-spacing: .02em;
+  padding: 6px 13px; border-radius: 999px; color: #fff; background: var(--ink); }
+.pastilla.cas { background: var(--cas); } .pastilla.mon { background: var(--mon); } .pastilla.dg { background: var(--dg); }
+
+/* ---------- el diagrama vivo: main.py hablando con las tres bases (loop) ---------- */
+.vivo { display: block; width: 100%; height: auto; overflow: visible; }
+.vivo text { font-family: var(--mono); font-weight: 500; fill: #c9d3e3; font-size: 12px; }
+.vivo .titulo-base { font-family: var(--sans); font-weight: 700; font-size: 15px; fill: #fff; }
+.vivo .caja { fill: #1d2a47; stroke: #33436a; stroke-width: 1.5; }
+.vivo .cable { fill: none; stroke: #2b3a5e; stroke-width: 3; }
+.vivo .flujo { fill: none; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 2 14; animation: fluye 1.1s linear infinite; }
+.vivo .mon { stroke: var(--mon-c); } .vivo .cas { stroke: var(--cas-c); } .vivo .dg { stroke: var(--dg-c); }
+.vivo .paquete.mon { fill: var(--mon-c); } .vivo .paquete.cas { fill: var(--cas-c); } .vivo .paquete.dg { fill: var(--dg-c); }
+.vivo .hoja { fill: #1d2a47; stroke: var(--mon-c); stroke-width: 1.5; }
+.vivo .renglon { stroke: var(--mon-c); stroke-width: 2; stroke-linecap: round; opacity: .55; }
+/* cada glifo mueve lo que de verdad pasa en su base (SMIL dentro del SVG):
+   Cassandra = el dato viaja por el anillo al nodo dueño de su partición; Mongo = entra un documento a la colección;
+   Dgraph = un recorrido va de nodo en nodo por las relaciones y cada nodo se enciende al llegar */
+.vivo .aro { fill: none; stroke: var(--cas-c); stroke-width: 1.5; opacity: .35; }
+.vivo .nodo-cas { fill: #1d2a47; stroke: var(--cas-c); stroke-width: 2; }
+.vivo .arista { stroke: var(--dg-c); stroke-width: 1.6; opacity: .55; }
+.vivo .nodo-dg { fill: #1d2a47; stroke: var(--dg-c); stroke-width: 2; }
+.vivo .luz.cas { fill: var(--cas-c); } .vivo .luz.dg { fill: var(--dg-c); }
+.vivo .cursor { fill: var(--hl); animation: parpadea 1.1s steps(1) infinite; }
+.vivo .foco { fill: #3a4660; transition: fill .3s; } .vivo .foco.prendido { fill: #4ade80; } .vivo .foco.apagado { fill: #ef6b6b; }
+
+/* el mismo diagrama sobre fondo claro */
+.vivo.claro text { fill: var(--soft); }
+.vivo.claro .titulo-base { fill: var(--ink); }
+.vivo.claro .caja { fill: #fff; stroke: var(--rule); }
+.vivo.claro .caja.py { stroke: var(--ink); }
+.vivo.claro .caja.cas { fill: var(--cas-s); stroke: var(--cas); } .vivo.claro .caja.mon { fill: var(--mon-s); stroke: var(--mon); } .vivo.claro .caja.dg { fill: var(--dg-s); stroke: var(--dg); }
+.vivo.claro .cable { stroke: #d5dbe5; }
+.vivo.claro .mon { stroke: var(--mon); } .vivo.claro .cas { stroke: var(--cas); } .vivo.claro .dg { stroke: var(--dg); } .vivo.claro .tinta { stroke: var(--ink); }
+.vivo.claro .paquete.mon { fill: var(--mon); } .vivo.claro .paquete.cas { fill: var(--cas); } .vivo.claro .paquete.dg { fill: var(--dg); } .vivo.claro .paquete.tinta { fill: var(--ink); }
+.vivo.claro .hoja { fill: #fff; stroke: var(--mon); } .vivo.claro .renglon { stroke: var(--mon); }
+.vivo.claro .aro { stroke: var(--cas); } .vivo.claro .nodo-cas { fill: #fff; stroke: var(--cas); }
+.vivo.claro .arista { stroke: var(--dg); } .vivo.claro .nodo-dg { fill: #fff; stroke: var(--dg); }
+.vivo.claro .luz.cas { fill: var(--cas); } .vivo.claro .luz.dg { fill: var(--dg); }
+
+@keyframes fluye { to { stroke-dashoffset: -16; } }
+@keyframes parpadea { 50% { opacity: 0; } }
+/* entrada: sube 14 px y aparece */
+@keyframes entra { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* barras que crecen desde cero */
+@keyframes crece { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* lo animado tiene su versión quieta: se ve en el PDF y con "reducir movimiento" */
+.vivo .solo-impresion { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+  .vivo .paquete, .vivo .solo-pantalla { display: none; } .vivo .solo-impresion { display: inline; }
+}
+@media print {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .vivo .paquete, .vivo .solo-pantalla { display: none; } .vivo .solo-impresion { display: inline; }
+}

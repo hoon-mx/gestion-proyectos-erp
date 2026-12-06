@@ -37,7 +37,9 @@ Dgraph/        schema.dql, consultas.dql y model.py (esquema, carga en RDF y con
 data/          generar_datos.py y los datos de prueba en CSV y JSON
 connect.py     conexión a las tres bases
 populate.py    poblar, borrar o contar los datos de las tres bases
-main.py        menú con las 24 consultas
+main.py        menú con las 24 consultas, agrupadas por funcionalidad (proyectos y clientes, tareas,
+               horas y facturación, personas y equipo); cada una dice qué base la contesta
+api.py, web/   front opcional: las mismas 24 consultas en una página (python api.py)
 ```
 
 ## Flujo de ejecución
@@ -68,6 +70,13 @@ main.py        menú con las 24 consultas
 7. Para volver a empezar sin datos: `python populate.py borrar`.
 
 Los datos se pueden volver a generar con `python data/generar_datos.py` (siempre salen los mismos).
+
+### Front (opcional)
+
+Con las bases pobladas, `python api.py` y abrir http://localhost:8077. Muestra las 24 consultas con los
+mismos números y grupos del menú; cada tarjeta trae la consulta con los valores que pide y su resultado.
+`api.py` corre las mismas funciones de cada `model.py` (no las cambia) con `http.server` de Python, sin
+instalar nada más.
 
 ## Origen de los datos
 

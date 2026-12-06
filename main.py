@@ -15,43 +15,47 @@ OFICINA = (-103.4175, 20.6080)
 
 
 def print_menu():
+    # El menú va por funcionalidad, no por base: cada grupo junta las consultas de las tres bases sobre lo mismo.
+    # Cada opción conserva su número y entre corchetes dice qué base la contesta.
     mm_options = {
-        "Cassandra": {
-            1: "Historial de cambios de una tarea",
-            2: "Horas de un empleado en una quincena",
-            3: "Horas de un proyecto en un mes para facturar",
-            4: "Últimos 30 eventos de actividad de un proyecto",
-            5: "Actividad de un proyecto en un día",
-            6: "Tareas cerradas por un empleado en un mes",
-            7: "Reportes semanales de estado de un proyecto",
-            8: "Hitos alcanzados de un proyecto",
+        "Proyectos y clientes": {
+            4: "Últimos 30 eventos de actividad de un proyecto [Cassandra]",
+            5: "Actividad de un proyecto en un día [Cassandra]",
+            7: "Reportes semanales de estado de un proyecto [Cassandra]",
+            9: "Ficha completa de un proyecto por nombre [MongoDB]",
+            13: "Avance por etapa (agregación) [MongoDB]",
+            16: "Proyectos de un tipo de servicio con su plantilla [MongoDB]",
+            23: "Clientes a menos de 10 km con proyectos activos [Dgraph]",
+            24: "Proyectos que dependen de otro proyecto [Dgraph]",
         },
-        "MongoDB": {
-            9: "Ficha completa de un proyecto por nombre",
-            10: "Tablero de un proyecto por etapa",
-            11: "Tareas vencidas de un proyecto",
-            12: "Búsqueda de tareas por palabras",
-            13: "Avance por etapa (agregación)",
-            14: "Proyectos de un cliente que pasan el 80% de sus horas (agregación)",
-            15: "Carga pendiente por empleado (agregación)",
-            16: "Proyectos de un tipo de servicio con su plantilla",
+        "Tareas": {
+            1: "Historial de cambios de una tarea [Cassandra]",
+            6: "Tareas cerradas por un empleado en un mes [Cassandra]",
+            10: "Tablero de un proyecto por etapa [MongoDB]",
+            11: "Tareas vencidas de un proyecto [MongoDB]",
+            12: "Búsqueda de tareas por palabras [MongoDB]",
+            17: "Dependencias de una tarea (antes y afectadas) [Dgraph]",
+            18: "Candidatos para una tarea por habilidad y nivel [Dgraph]",
         },
-        "Dgraph": {
-            17: "Dependencias de una tarea (antes y afectadas)",
-            18: "Candidatos para una tarea por habilidad y nivel",
-            19: "Cadena de mando de un empleado",
-            20: "Ruta más corta entre dos empleados",
-            21: "Reemplazo de un empleado",
-            22: "Impacto en cadena si un empleado sale",
-            23: "Clientes a menos de 10 km con proyectos activos",
-            24: "Proyectos que dependen de otro proyecto",
+        "Horas y facturación": {
+            2: "Horas de un empleado en una quincena [Cassandra]",
+            3: "Horas de un proyecto en un mes para facturar [Cassandra]",
+            8: "Hitos alcanzados de un proyecto [Cassandra]",
+            14: "Proyectos de un cliente que pasan el 80% de sus horas (agregación) [MongoDB]",
+        },
+        "Personas y equipo": {
+            15: "Carga pendiente por empleado (agregación) [MongoDB]",
+            19: "Cadena de mando de un empleado [Dgraph]",
+            20: "Ruta más corta entre dos empleados [Dgraph]",
+            21: "Reemplazo de un empleado [Dgraph]",
+            22: "Impacto en cadena si un empleado sale [Dgraph]",
         },
     }
     print("\n" + "=" * 60)
     print("Sistema de Gestión de Proyectos Empresariales")
     print("=" * 60)
-    for base, options in mm_options.items():
-        print(f"\n--- {base} ---")
+    for grupo, options in mm_options.items():
+        print(f"\n--- {grupo} ---")
         for key, value in options.items():
             print(key, '--', value)
     print("\n0 -- Salir")

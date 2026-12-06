@@ -128,7 +128,7 @@ def nodo(identificador):
 def texto(valor):
     return json.dumps(valor, ensure_ascii=False)
 
-
+# Lee los archivos de data/, los convierte en nodos y relaciones (RDF) y los carga en Dgraph
 def load_data(client):
     log.info("Loading data into Dgraph")
     empleados = read_csv('empleados.csv')

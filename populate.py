@@ -19,19 +19,24 @@ def contar(db, session, client):
 
 
 def borrar(db, session, client):
+    # MongoDB: drop() elimina las colecciones con sus documentos y sus índices
     mongo_model.delete_all(db)
+    # Cassandra: TRUNCATE vacía las 7 tablas, pero las tablas se quedan
     cassandra_model.delete_all(session)
+    # Dgraph: drop_all elimina los datos y también el esquema
     dgraph_model.delete_all(client)
     print("Se borraron los datos de MongoDB, Cassandra y Dgraph")
 
 
 def poblar(db, session, client):
-    # MongoDB: proyectos (con su plantilla embebida) y tareas, y después los índices
+    # MongoDB: proyectos (con su plantilla embebida) y tareas; las colecciones se crean solas al insertar.
+    # Después se crean los 6 índices, porque borrar los eliminó con las colecciones.
     mongo_model.bulk_insert(db)
     mongo_model.create_indexes(db)
     # Cassandra: las 7 tablas, con sentencias preparadas y batch
     cassandra_model.bulk_insert(session)
-    # Dgraph: el esquema con sus índices y una mutación RDF con todos los nodos, relaciones y facets
+    # Dgraph: se vuelve a aplicar el esquema (atributos, relaciones, índices, @reverse y tipos), porque borrar
+    # lo eliminó, y después una mutación RDF con todos los nodos, relaciones y facets
     dgraph_model.create_schema(client)
     dgraph_model.load_data(client)
 
@@ -43,6 +48,8 @@ def main():
 
     db = connect.connect_mongo()
     session = connect.connect_cassandra()
+    # Cassandra: crea las 7 tablas si no existen (IF NOT EXISTS). Va antes de todo porque contar y borrar
+    # necesitan las tablas; borrar solo las vacía, así que se crean una vez y se quedan.
     cassandra_model.create_schema(session)
     client = connect.connect_dgraph()
 

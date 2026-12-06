@@ -18,19 +18,19 @@ def to_date(texto):
 
 def create_indexes(db):
     log.info("Creating MongoDB indexes")
-    # No visto en clase: create_index es el createIndex de mongosh escrito desde Python.
-    # R1: buscar un proyecto por su nombre.
+    # No visto en clase: create_index es el createIndex de mongosh escrito desde Python. Un índice evita revisar la colección documento por documento: Mongo va directo a los que coinciden.
+    # Índice 1 · ÚNICO en proyectos.nombre · R1 (opción 9): encuentra la ficha del proyecto por su nombre sin revisar toda la colección.
     # No visto en clase: unique=True hace que Mongo rechace un segundo proyecto con el mismo nombre.
     db.proyectos.create_index("nombre", unique=True)
-    # R2: tablero por proyecto y etapa, ya ordenado por prioridad y fecha límite
+    # Índice 2 · COMPUESTO · R2 (opción 10): primero la igualdad (proyecto y etapa) y luego el orden del tablero (prioridad -1 = mayor primero, fecha_limite 1 = la más próxima); las tareas salen ya ordenadas y Mongo no ordena en memoria.
     db.tareas.create_index([("proyecto.nombre", 1), ("etapa", 1), ("prioridad", -1), ("fecha_limite", 1)])
-    # R3, R5 y R7: tareas de un proyecto (abiertas o todas) por fecha límite
+    # Índice 3 · COMPUESTO · R3, R5 y R7 (opciones 11, 13 y 15): filtran por proyecto y por si la tarea está cerrada; en R3 también el rango fecha_limite menor a hoy.
     db.tareas.create_index([("proyecto.nombre", 1), ("cerrada", 1), ("fecha_limite", 1)])
-    # R4: búsqueda por palabras en título y descripción, en español
+    # Índice 4 · TEXTO en titulo y descripcion, en español · R4 (opción 12): sin él $text no funciona; en español "factura" también encuentra "facturas" y "facturación".
     db.tareas.create_index([("titulo", "text"), ("descripcion", "text")], default_language="spanish")
-    # R6: tareas de los proyectos activos de un cliente
+    # Índice 5 · COMPUESTO · R6 (opción 14): sirve al primer $match de la agregación, que deja solo las tareas de los proyectos activos del cliente.
     db.tareas.create_index([("proyecto.cliente", 1), ("proyecto.activo", 1)])
-    # R8: proyectos de un tipo de servicio
+    # Índice 6 · SENCILLO en proyectos.tipo_servicio · R8 (opción 16): trae los proyectos de un tipo de servicio con su plantilla.
     db.proyectos.create_index("tipo_servicio")
 
 
@@ -44,7 +44,7 @@ def count_documents(db):
     return {"proyectos": db.proyectos.count_documents({}), "tareas": db.tareas.count_documents({})}
 
 
-def bulk_insert(db):
+def bulk_insert(db):  # Lee los archivos de data/ (proyectos.json, tareas.json y empleados.csv) y los inserta en MongoDB
     with open(os.path.join(DATA_DIR, 'proyectos.json'), encoding='utf-8') as f:
         proyectos = json.load(f)
     with open(os.path.join(DATA_DIR, 'tareas.json'), encoding='utf-8') as f:
@@ -156,33 +156,33 @@ def buscar_tareas(db, nombre, palabras):
         print(f"{t['folio']}  {t['titulo']}  ({t['etapa']}, {nombres(t['asignados'])})  relevancia {t['score']:.2f}")
 
 
-# R5: Avance del proyecto por etapa (agregación)
+# R5 (opción 13): Avance del proyecto por etapa. AGREGACIÓN = pipeline de etapas; cada etapa recibe lo que dejó la anterior
 def get_avance_por_etapa(db, nombre):
     log.info(f"Aggregating progress by stage for project: {nombre}")
     pipeline = [
-        {"$match": {"proyecto.nombre": nombre}},
-        {"$group": {"_id": "$etapa", "total_tareas": {"$sum": 1}, "horas_estimadas": {"$sum": "$horas_estimadas"}}},
-        {"$sort": {"total_tareas": -1}},
+        {"$match": {"proyecto.nombre": nombre}},  # $match = FILTRO: deja solo las tareas cuyo proyecto.nombre es el proyecto pedido
+        {"$group": {"_id": "$etapa", "total_tareas": {"$sum": 1}, "horas_estimadas": {"$sum": "$horas_estimadas"}}},  # $group = AGRUPA por etapa (_id): total_tareas cuenta (+1 por tarea) y horas_estimadas suma
+        {"$sort": {"total_tareas": -1}},  # $sort = ORDENA por total_tareas, -1 = de más tareas a menos
     ]
-    resultados = db.tareas.aggregate(pipeline)
+    resultados = db.tareas.aggregate(pipeline)  # aggregate corre el pipeline sobre la colección tareas
 
     print(f"\n=== Avance por etapa de {nombre} ===")
     for r in resultados:
         print(f"{r['_id']}: {r['total_tareas']} tareas, {r['horas_estimadas']:.0f} horas estimadas")
 
 
-# R6: Proyectos activos de un cliente que consumieron más del 80% de sus horas (agregación)
+# R6 (opción 14): Proyectos activos de un cliente que consumieron más del 80% de sus horas (agregación; usa el índice 4, cliente + activo)
 def get_proyectos_consumidos(db, cliente):
     log.info(f"Aggregating hours used for client: {cliente}")
     pipeline = [
-        {"$match": {"proyecto.cliente": cliente, "proyecto.activo": True, "horas_estimadas": {"$gt": 0}}},
-        {"$group": {"_id": "$proyecto.nombre", "horas_estimadas": {"$sum": "$horas_estimadas"}, "horas_registradas": {"$sum": "$horas_registradas"}}},
-        # No visto en clase: $divide divide horas_registradas entre horas_estimadas; $multiply (visto en clase)
-        # lo multiplica por 100 para dejarlo en porcentaje.
+        {"$match": {"proyecto.cliente": cliente, "proyecto.activo": True, "horas_estimadas": {"$gt": 0}}},  # $match = FILTRO: tareas del cliente, de proyectos activos y con horas estimadas > 0 (evita dividir entre 0)
+        {"$group": {"_id": "$proyecto.nombre", "horas_estimadas": {"$sum": "$horas_estimadas"}, "horas_registradas": {"$sum": "$horas_registradas"}}},  # $group = AGRUPA por proyecto (_id) y suma horas estimadas y registradas
+        # $project = DA FORMA a la salida: renombra _id a proyecto y calcula porcentaje_consumido = registradas ÷ estimadas × 100
+        # ($divide no visto en clase: divide registradas entre estimadas; $multiply, visto en clase, lo multiplica por 100).
         {"$project": {"_id": 0, "proyecto": "$_id", "horas_estimadas": 1, "horas_registradas": 1,
                       "porcentaje_consumido": {"$multiply": [{"$divide": ["$horas_registradas", "$horas_estimadas"]}, 100]}}},
-        {"$match": {"porcentaje_consumido": {"$gt": 80}}},
-        {"$sort": {"porcentaje_consumido": -1}},
+        {"$match": {"porcentaje_consumido": {"$gt": 80}}},  # segundo $match = FILTRO sobre lo calculado: solo los que pasan del 80 %
+        {"$sort": {"porcentaje_consumido": -1}},  # $sort = ORDENA por porcentaje, -1 = el más consumido primero
     ]
     resultados = db.tareas.aggregate(pipeline)
 
@@ -191,14 +191,14 @@ def get_proyectos_consumidos(db, cliente):
         print(f"{r['proyecto']}: {r['horas_registradas']:.0f} de {r['horas_estimadas']:.0f} horas ({r['porcentaje_consumido']:.1f}%)")
 
 
-# R7: Carga pendiente por empleado en un proyecto (agregación)
+# R7 (opción 15): Carga pendiente por empleado en un proyecto (agregación)
 def get_carga_por_empleado(db, nombre):
     log.info(f"Aggregating pending work by employee for project: {nombre}")
     pipeline = [
-        {"$match": {"proyecto.nombre": nombre, "cerrada": False}},
-        {"$unwind": "$asignados"},
-        {"$group": {"_id": "$asignados.nombre", "tareas_abiertas": {"$sum": 1}, "horas_pendientes": {"$sum": "$horas_estimadas"}}},
-        {"$sort": {"horas_pendientes": -1}},
+        {"$match": {"proyecto.nombre": nombre, "cerrada": False}},  # $match = FILTRO: tareas del proyecto que siguen abiertas (cerrada: false)
+        {"$unwind": "$asignados"},  # $unwind = ABRE el arreglo asignados: una tarea con 2 personas se vuelve 2 filas, una por persona
+        {"$group": {"_id": "$asignados.nombre", "tareas_abiertas": {"$sum": 1}, "horas_pendientes": {"$sum": "$horas_estimadas"}}},  # $group = AGRUPA por persona (_id): cuenta tareas abiertas y suma horas pendientes
+        {"$sort": {"horas_pendientes": -1}},  # $sort = ORDENA por horas_pendientes, -1 = el más cargado primero
     ]
     resultados = db.tareas.aggregate(pipeline)
 

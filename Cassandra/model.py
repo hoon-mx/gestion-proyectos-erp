@@ -224,7 +224,7 @@ def execute_batch(session, stmt, data):
             batch.add(stmt, item)
         session.execute(batch)
 
-
+# Lee los archivos de data/ y los inserta en las 7 tablas de Cassandra
 def bulk_insert(session):
     # Prepare statements
     cambios_stmt = session.prepare("INSERT INTO cambios_by_tarea (folio, fecha_cambio, cambio_id, campo_modificado, valor_anterior, valor_nuevo, empleado) VALUES (?, ?, ?, ?, ?, ?, ?)")
